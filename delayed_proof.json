@@ -1,5 +1,66 @@
 [
   {
+    "detected_utc": "2026-11-30T21:22:06.355896+00:00",
+    "score": 100,
+    "company": "Netcapital Inc.",
+    "ticker": "NCPL",
+    "exchange": "Nasdaq",
+    "industry": "Finance Services",
+    "form": "8-K",
+    "file_date": "2026-11-30",
+    "accession": "0001493152-26-054650",
+    "triggers": [
+      "event of default",
+      "forbearance",
+      "going concern"
+    ],
+    "quote": "...s been paid in full, SCC shall retain all right, title, and interest in and to such Claim and all rights and remedies associated therewith. In addition, in the event of default, the Floor Price defined in Paragraph 9 may be adjusted to a market-aligned pricing model mutually agreed upon by the Company and SCC. 9. Amended Purchase Price. At SCC\u2019s sole election, the Purchase Price may be amended to equal the lower of (i) the Closing Price...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1414767/000149315226054650/ex10-1.htm",
+    "sha256_proof": "76ad77411bf1991bcd39f4a9d6524b9942f3418e903d39b276747611ed365b30"
+  },
+  {
+    "detected_utc": "2026-11-30T21:22:09.242561+00:00",
+    "score": 100,
+    "company": "Nano Nuclear Energy Inc.",
+    "ticker": "NNE",
+    "exchange": "Nasdaq",
+    "industry": "Electric Services",
+    "form": "10-K",
+    "file_date": "2026-11-30",
+    "accession": "0001493152-26-054644",
+    "triggers": [
+      "chapter 11",
+      "event of default",
+      "going concern",
+      "waiver",
+      "material weakness",
+      "delisting"
+    ],
+    "quote": "...total purchase price of $8.5 million in cash through an auction conducted pursuant to Section 363 of the U.S. Bankruptcy Code in connection with USNC\u2019s pending Chapter 11 bankruptcy proceedings. We consider this purchase price to be advantageous for us as we believe based on publicly available information that USNC raised over $120 million for the development of the KRONOS MMR\u2122 Energy System and that a major data center operator had con...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1923891/000149315226054644/form10-k.htm",
+    "sha256_proof": "74ac8aa053888278d87ee52a23063259ecb2890683ce54f9c32f9145d42b7b08"
+  },
+  {
+    "detected_utc": "2026-11-30T19:20:53.766002+00:00",
+    "score": 100,
+    "company": "SHERWIN WILLIAMS CO",
+    "ticker": "SHW",
+    "exchange": "NYSE",
+    "industry": "Retail-Building Materials, Hardware, Garden Supply",
+    "form": "8-K",
+    "file_date": "2026-11-30",
+    "accession": "0001193125-26-481490",
+    "triggers": [
+      "event of default",
+      "going concern",
+      "waiver",
+      "acceleration"
+    ],
+    "quote": "...icable jurisdictions from time to time in effect, and affecting the rights of creditors generally. \u201c Default \u201d means any event or condition that constitutes an Event of Default or which upon notice, lapse of time or both would, unless cured or waived, become an Event of Default. \u201c Defaulting Lender \u201d means, subject to Section 2.18(b), any Lender that (a) has failed to perform any of its funding obligations hereunder, including in respec...",
+    "url": "https://www.sec.gov/Archives/edgar/data/89800/000119312526481490/d157664dex41.htm",
+    "sha256_proof": "408a33d9b2e4635fdcffedb5f9d46a8b1cfb255ef360381e2bfdefd20c7fc4f3"
+  },
+  {
     "detected_utc": "2026-11-30T13:08:26.685706+00:00",
     "score": 100,
     "company": "Core Scientific, Inc./tx",
@@ -95,6 +156,24 @@
     "quote": "...ally convert into a number of identical Series A Preferred Units or Series A-1 Preferred Units equal to the principal amount divided by $1.3546 per unit. If an event of default has occurred and is continuing, then the holder of convertible notes, at its option, may cause the principal amount to convert into a number of identical Series A Preferred Units or Series A-1 Preferred Units equal to the principal amount divided by $1.3546 per u...",
     "url": "https://www.sec.gov/Archives/edgar/data/2145371/000121390026124660/ea031258801ex99-1.htm",
     "sha256_proof": "b78e3b086833a5a5117914c37bd32b462b2d390fbba0a3ec8fe2ad92a91ae10c"
+  },
+  {
+    "detected_utc": "2026-11-30T21:22:10.044162+00:00",
+    "score": 90,
+    "company": "UNIVERSAL TECHNICAL INSTITUTE INC",
+    "ticker": "UTI",
+    "exchange": "NYSE",
+    "industry": "Services-Educational Services",
+    "form": "10-K",
+    "file_date": "2026-11-30",
+    "accession": "0001261654-26-000024",
+    "triggers": [
+      "event of default",
+      "material weakness"
+    ],
+    "quote": "...ss. We are party to debt arrangements that contain restrictive covenants, and if we are unable to comply with these covenants then the lenders could declare an event of default wherein we may need to immediately repay the amounts due. Our term loans and revolving credit facility impose various restrictions and contain customary affirmative and negative covenants, including, without limitation, certain reporting obligations and certain l...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1261654/000126165426000024/uti-20260930.htm",
+    "sha256_proof": "246de9e745a0c3959eb566838e129c18c03a251526b757c50cf3b158fcaaa87b"
   },
   {
     "detected_utc": "2026-11-30T18:02:21.974829+00:00",
@@ -202,6 +281,40 @@
     "sha256_proof": "328cbb1f889265a6956f0a213a77681b6ac81c73da57ea0f82f8cf1d96b75814"
   },
   {
+    "detected_utc": "2026-11-30T21:22:05.973480+00:00",
+    "score": 55,
+    "company": "AQUABOUNTY TECHNOLOGIES INC",
+    "ticker": "AQB",
+    "exchange": "Nasdaq",
+    "industry": "Fishing, Hunting and Trapping",
+    "form": "8-K",
+    "file_date": "2026-11-30",
+    "accession": "0001603978-26-000119",
+    "triggers": [
+      "delisting"
+    ],
+    "quote": "...tion period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. o Item 3.01. Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On November 25, 2026, AquaBounty Technologies, Inc. (the \"Company\") received a letter from the Listing Qualifications Department of The Nasdaq Stock Market LLC (\"Nasdaq\") notifying the Comp...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1603978/000160397826000119/aqb-20261125x8k.htm",
+    "sha256_proof": "9eb1cb05c7420155260ed714ab803fa931d8b24012f0806d19eaceda5951fb8c"
+  },
+  {
+    "detected_utc": "2026-11-30T21:22:06.730628+00:00",
+    "score": 55,
+    "company": "FibroBiologics, Inc.",
+    "ticker": "FBLG",
+    "exchange": "Nasdaq",
+    "industry": "Pharmaceutical Preparations",
+    "form": "8-K",
+    "file_date": "2026-11-30",
+    "accession": "0001193125-26-482057",
+    "triggers": [
+      "delisting"
+    ],
+    "quote": "...ull text of the SPA and Warrant attached hereto as Exhibit 10.1 and Exhibit 4.1, respectively, which are incorporated herein by references. Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On November 23, 2026, the Company received a Staff Determination letter (the \u201cStaff Determination\u201d) from the Listing Qualifications Department of The Nasdaq Stock Market LLC (\u201cNasdaq\u201d) noti...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1958777/000119312526482057/fblg-20261123.htm",
+    "sha256_proof": "da21215d5f0bea07a1b884989538454b00cb6d5b184298e5ecddda3f556d57a1"
+  },
+  {
     "detected_utc": "2026-11-30T13:08:23.949064+00:00",
     "score": 55,
     "company": "Abacus Global Management, Inc.",
@@ -234,6 +347,23 @@
     "quote": "...ition period for complying with any new or revised financial reporting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610 Item 3.01. Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. As previously disclosed, GeoVax Labs, Inc. (the \u201cCompany\u201d) received notices from the Listing Qualifications Department (the \u201cStaff\u201d) of The Nasdaq Stock Market LLC (\u201cNasdaq\u201d) indicating tha...",
     "url": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005675/govx8k112726.htm",
     "sha256_proof": "651b5d8f12c7a4e450c64490da64dbb5c1bb9247a4594030be5d946cf3819207"
+  },
+  {
+    "detected_utc": "2026-11-30T20:18:41.714127+00:00",
+    "score": 45,
+    "company": "ESCO TECHNOLOGIES INC",
+    "ticker": "ESE",
+    "exchange": "NYSE",
+    "industry": "Communications Equipment, NEC",
+    "form": "10-K",
+    "file_date": "2026-11-30",
+    "accession": "0001104659-26-132741",
+    "triggers": [
+      "material weakness"
+    ],
+    "quote": "... was maintained in all material respects. Our audit included obtaining an understanding of internal control over financial reporting, assessing the risk that a material weakness exists, testing and evaluating the design and operating effectiveness of internal control based on the assessed risk, and performing such other procedures as we considered necessary in the circumstances. We believe that our audit provides a reasonable basis for ...",
+    "url": "https://www.sec.gov/Archives/edgar/data/866706/000110465926132741/ese-20260930x10k.htm",
+    "sha256_proof": "f0d5a20070131530b9d6a4d5bcff02ceda40ee5d39ad17124c216925f5a97890"
   },
   {
     "detected_utc": "2026-11-30T11:56:08.884316+00:00",
@@ -596,124 +726,5 @@
     "quote": "...ition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610 Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. Bin Wang, a member of the Board of Directors (the \u201cBoard\u201d) of Maison Solutions Inc. (the \u201cCompany\u201d), resigned from the Board and the Company\u2019s other committees, including the Audit Committe...",
     "url": "https://www.sec.gov/Archives/edgar/data/1892292/000121390026124552/ea0313685-8k_maison.htm",
     "sha256_proof": "b2387c76b7b1ce90d15d104d5425d83f77020f26bbece1d2334d8bfe978c7c80"
-  },
-  {
-    "detected_utc": "2026-11-30T11:56:10.851488+00:00",
-    "score": 55,
-    "company": "MILLER INDUSTRIES INC /TN/",
-    "ticker": "MLR",
-    "exchange": "NYSE",
-    "industry": "Truck & Bus Bodies",
-    "form": "8-K",
-    "file_date": "2026-11-27",
-    "accession": "0001104659-26-132489",
-    "triggers": [
-      "delisting"
-    ],
-    "quote": "...ition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u00a8 Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On November 27, 2026, Miller Industries, Inc. (the \u201cCompany\u201d) notified the New York Stock Exchange (\u201cNYSE\u201d) that Peter Jackson, a member of the Audit Committee (the \u201cAudit Committee\u201d) of th...",
-    "url": "https://www.sec.gov/Archives/edgar/data/924822/000110465926132489/tm2630701d1_8k.htm",
-    "sha256_proof": "1379f9b74d702ac313616da8afc708a758276616a54c1ad747c26b61202b4dc3"
-  },
-  {
-    "detected_utc": "2026-11-30T11:56:11.413023+00:00",
-    "score": 55,
-    "company": "Cardiff Oncology, Inc.",
-    "ticker": "CRDF",
-    "exchange": "Nasdaq",
-    "industry": "Biological Products, (No Diagnostic Substances)",
-    "form": "8-K",
-    "file_date": "2026-11-27",
-    "accession": "0001493152-26-054461",
-    "triggers": [
-      "delisting"
-    ],
-    "quote": "...ition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610 Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On November 25, 2026, Cardiff Oncology, Inc. (the \u201cCompany\u201d) received a letter from the Listing Qualifications Staff of The Nasdaq Stock Market (\u201cNasdaq\u201d) indicating that as result of the c...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1213037/000149315226054461/form8-k.htm",
-    "sha256_proof": "83f447359d2fe149ad7c0bd7a4d85a5082184912c69d6f6abe3f6cc9c7131fa7"
-  },
-  {
-    "detected_utc": "2026-11-30T11:56:11.996060+00:00",
-    "score": 55,
-    "company": "SunPower Inc.",
-    "ticker": "SPWR",
-    "exchange": "Nasdaq",
-    "industry": "Construction - Special Trade Contractors",
-    "form": "8-K",
-    "file_date": "2026-11-27",
-    "accession": "0001213900-26-124574",
-    "triggers": [
-      "delisting"
-    ],
-    "quote": "...tion period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610 Item 3.01. Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing On November 23, 2026, SunPower Inc. (the \u201cCompany\u201d) received a letter from the Listing Qualifications Staff of The Nasdaq Stock Market LLC (\u201cNasdaq\u201d) indicating that, as a result of the Comp...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1838987/000121390026124574/ea0313709-8k_sunpower.htm",
-    "sha256_proof": "f4a64222ac26dd858bbccb5d01e8d793ae925dad0eb2bc244be69ecbd73ad688"
-  },
-  {
-    "detected_utc": "2026-11-30T11:56:12.879305+00:00",
-    "score": 55,
-    "company": "enCore Energy Corp.",
-    "ticker": "EU",
-    "exchange": "Nasdaq",
-    "industry": "Miscellaneous Metal Ores",
-    "form": "8-K",
-    "file_date": "2026-11-27",
-    "accession": "0001193125-26-480288",
-    "triggers": [
-      "delisting"
-    ],
-    "quote": "...erial terms of the Amendment does not purport to be complete and is qualified in its entirety by reference to the exhibit attached hereto. Item 3.01. Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On November 20, 2026, the Company received a letter from the Listing Qualifications Staff of The Nasdaq Stock Market (\u201cNasdaq\u201d) stating that the Company was not in compliance with Nasdaq Li...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1500881/000119312526480288/d185355d8k.htm",
-    "sha256_proof": "366c203ed0f0840d3ebaee79480580dc13e43b30bea1b80660217966d00df63d"
-  },
-  {
-    "detected_utc": "2026-11-28T00:35:26.376299+00:00",
-    "score": 55,
-    "company": "Metagenomi Therapeutics, Inc.",
-    "ticker": "MGX",
-    "exchange": "Nasdaq",
-    "industry": "Biological Products, (No Diagnostic Substances)",
-    "form": "8-K",
-    "file_date": "2026-11-27",
-    "accession": "0001193125-26-479830",
-    "triggers": [
-      "delisting"
-    ],
-    "quote": "...ition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2612 Item 3.01 Notice of Delisting of Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On November 24, 2026, Metagenomi Therapeutics, Inc. (the \u201cCompany\u201d) received a letter from the Listing Qualifications Staff (the \u201cStaff\u201d) of The Nasdaq Stock Market LLC (\u201cNasdaq\u201d) indicatin...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1785279/000119312526479830/mgx-20261124.htm",
-    "sha256_proof": "e42de675fff1d67c4a2529592526ca199c2390dffd981b427aa0a6e76e2b28ea"
-  },
-  {
-    "detected_utc": "2026-11-28T00:35:26.822347+00:00",
-    "score": 55,
-    "company": "Jaguar Health, Inc.",
-    "ticker": "JAGX",
-    "exchange": "Nasdaq",
-    "industry": "Pharmaceutical Preparations",
-    "form": "8-K",
-    "file_date": "2026-11-27",
-    "accession": "0001193125-26-479783",
-    "triggers": [
-      "delisting"
-    ],
-    "quote": "...tion period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610 Item 3.01. Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On November 20, 2026, Jaguar Health, Inc. (the \u201cCompany\u201d) received a written notification (the \u201cNotice\u201d) from the staff of the Listing Qualifications Department (the \u201cStaff\u201d) of The Nasdaq ...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1585608/000119312526479783/d190435d8k.htm",
-    "sha256_proof": "b7c230dd75accc2c1ce4c69b0b3c6daff2dd41b5de9a44e4361aa7876bdadea6"
-  },
-  {
-    "detected_utc": "2026-11-28T00:35:27.692333+00:00",
-    "score": 55,
-    "company": "Eightco Holdings Inc.",
-    "ticker": "ORBS",
-    "exchange": "Nasdaq",
-    "industry": "Finance Services",
-    "form": "8-K",
-    "file_date": "2026-11-27",
-    "accession": "0001493152-26-054465",
-    "triggers": [
-      "delisting"
-    ],
-    "quote": "...ition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610 Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On November 20, 2026, Eightco Holdings Inc. (the \u201cCompany\u201d) received a written notification letter (the \u201cNotification Letter\u201d) from the Listing Qualifications Department of The Nasdaq Stock...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1892492/000149315226054465/form8-k.htm",
-    "sha256_proof": "fba681a29584e1ace1f4b83c422ac0da74f99ff848991fa2fae83f1567f1a14c"
   }
 ]
