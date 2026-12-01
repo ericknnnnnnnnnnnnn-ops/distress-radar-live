@@ -97,6 +97,41 @@
     "sha256_proof": "b78e3b086833a5a5117914c37bd32b462b2d390fbba0a3ec8fe2ad92a91ae10c"
   },
   {
+    "detected_utc": "2026-11-30T15:45:50.552532+00:00",
+    "score": 75,
+    "company": "OXO, Inc",
+    "ticker": "UNLISTED",
+    "exchange": "OTC/Private",
+    "industry": "Services-Management Consulting Services",
+    "form": "NT 10-K",
+    "file_date": "2026-11-30",
+    "accession": "0002107170-26-000002",
+    "triggers": [
+      "unable to file",
+      "unreasonable effort"
+    ],
+    "quote": "...0-K, 20-F, 11-K, 10-Q, 10-D, N-CEN, N-CSR, or the transition report or portion thereof, could not be filed within the prescribed time period. The registrant is unable to file its Annual Report on Form 10-K for the fiscal year ended August 31, 2026, within the prescribed time period without unreasonable effort or expense because the registrant requires additional time to complete its financial statements and prepare the Annual Report on ...",
+    "url": "https://www.sec.gov/Archives/edgar/data/2107170/000210717026000002/oxo_nt10k_2026.htm",
+    "sha256_proof": "695404ea2c9b3560f99ad606d74dd8a2ac4f07a69c70d1e9c49b893622907413"
+  },
+  {
+    "detected_utc": "2026-11-30T15:45:47.928596+00:00",
+    "score": 70,
+    "company": "Cycurion, Inc.",
+    "ticker": "CYCU",
+    "exchange": "Nasdaq",
+    "industry": "Services-Computer Programming Services",
+    "form": "8-K",
+    "file_date": "2026-11-30",
+    "accession": "0001628280-26-076142",
+    "triggers": [
+      "going concern"
+    ],
+    "quote": "...7.8 million in cash in operations during the first nine months of 2026. As our Form 10-Q explains, substantial doubt remains about our ability to continue as a going concern. We made progress in the third quarter of 2026. \u2022 Revenue grew 40% to $5.4 million, ahead of the Wall Street consensus estimate. \u2022 Gross margin jumped to 36%, up from 7% a year ago. \u2022 Gross profit was more than seven times the prior-year quarter's gross profit. \u2022 Op...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1868419/000162828026076142/exhibit991nov302026pressre.htm",
+    "sha256_proof": "3c91b54281ed5b529a77c6a7c46812464dcba9f52e10d1b763ef4cd43db90fa1"
+  },
+  {
     "detected_utc": "2026-11-30T14:37:03.527508+00:00",
     "score": 70,
     "company": "FF EAI Robotics Ecosystem Inc.",
@@ -679,40 +714,5 @@
     "quote": "...ion period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. [ ] Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On November 24, 2026, iQSTEL Inc. (the \u201cCompany\u201d) received a written notice (the \u201cNotice\u201d) from the Listing Qualifications Department of The Nasdaq Stock Market LLC (\u201cNasdaq\u201d) stating that,...",
     "url": "https://www.sec.gov/Archives/edgar/data/1527702/000166357726000368/iqst8k112726.htm",
     "sha256_proof": "b5db39688c52effaf45e1b682c440d1eb813bde5d57b79d2abbce817428d0844"
-  },
-  {
-    "detected_utc": "2026-11-28T00:35:29.100909+00:00",
-    "score": 55,
-    "company": "Rocky Mountain Chocolate Factory, Inc.",
-    "ticker": "RMCF",
-    "exchange": "Nasdaq",
-    "industry": "Sugar & Confectionery Products",
-    "form": "8-K",
-    "file_date": "2026-11-27",
-    "accession": "0001213900-26-124560",
-    "triggers": [
-      "delisting"
-    ],
-    "quote": "...tion period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610 Item 3.01. Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On November 24, 2026, Rocky Mountain Chocolate Factory, Inc. (the \u201cCompany\u201d) received a letter (the \u201cNasdaq Staff Deficiency Letter\u201d) from The Nasdaq Stock Market LLC (\u201cNasdaq\u201d) indicating ...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1616262/000121390026124560/ea0313622-8k_rocky.htm",
-    "sha256_proof": "bec5c0e7e67dc3be58cc4f89805a051179631007ae886649f44f178d391af2b4"
-  },
-  {
-    "detected_utc": "2026-11-27T14:27:14.100932+00:00",
-    "score": 55,
-    "company": "Zicix Corp",
-    "ticker": "ZICX",
-    "exchange": "OTC",
-    "industry": "Services-Advertising",
-    "form": "10-Q",
-    "file_date": "2026-11-27",
-    "accession": "0001683168-26-009148",
-    "triggers": [
-      "going concern",
-      "delisting"
-    ],
-    "quote": "...lieve the future adoption of any such pronouncements may be expected to cause a material impact on its financial condition or the results of its operations. 3. GOING CONCERN UNCERTAINTIES The accompanying condensed consolidated financial statements have been prepared using going concern basis of accounting, which contemplates the realization of assets and the satisfaction of liabilities in the ordinary course of business. 21 ZICIX CORPO...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1465311/000168316826009148/zicix_i10q-093026.htm",
-    "sha256_proof": "bb1754d23c02022125a0d63b61e46e58cadf82cab0bcc6c5f3e413eaef946feb"
   }
 ]
