@@ -1,5 +1,85 @@
 [
   {
+    "detected_utc": "2026-11-30T22:37:29.318398+00:00",
+    "score": 100,
+    "company": "Katapult Holdings, Inc.",
+    "ticker": "KPLT",
+    "exchange": "Nasdaq",
+    "industry": "Services-Equipment Rental & Leasing, NEC",
+    "form": "8-K",
+    "file_date": "2026-11-30",
+    "accession": "0001785424-26-000012",
+    "triggers": [
+      "event of default",
+      "going concern",
+      "waiver",
+      "acceleration"
+    ],
+    "quote": "...027, and (b) the date of the acceleration of the Outstanding Legal Balance and all other Obligations pursuant to Section 8.02(b) following the occurrence of an Event of Default. (b) Section 6.01(a)(i) of the Loan Agreement is hereby amended and restated in its entirety to read as follows: CCF Eighth Amendment to Second A&R Revolving Credit Agreement \u201c(i) As soon as available, but in any event within one hundred twenty (120) days after t...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1785424/000178542426000012/exhibit102eighthamendmentt.htm",
+    "sha256_proof": "d49bb6180c6191350d918215e328e2821c548a0214f4229d2a8cadead95ef149"
+  },
+  {
+    "detected_utc": "2026-11-30T22:37:30.677144+00:00",
+    "score": 100,
+    "company": "VistaOne, L.P.",
+    "ticker": "UNLISTED",
+    "exchange": "OTC/Private",
+    "industry": "Investment Advice",
+    "form": "8-K",
+    "file_date": "2026-11-30",
+    "accession": "0001193125-26-482182",
+    "triggers": [
+      "event of default",
+      "forbearance",
+      "going concern",
+      "waiver",
+      "acceleration"
+    ],
+    "quote": "...tions and warranties set forth in Section 4 shall be true and correct on and as of the Amendment No. 1 Effective Date. (d) No Default . No Potential Default or Event of Default shall have occurred or be continuing on the Amendment No. 1 Effective Date after giving effect to the transactions contemplated by this Amendment. 2 (e) Closing Certificate . The Administrative Agent shall have received a certificate from a Responsible Officer of...",
+    "url": "https://www.sec.gov/Archives/edgar/data/2044820/000119312526482182/ck0002044820-ex10_1.htm",
+    "sha256_proof": "d6ba41d656314b59ba0777e6fe4fa2612bca57945bb56e55b52823e2d5e2cb1a"
+  },
+  {
+    "detected_utc": "2026-11-30T22:37:32.606959+00:00",
+    "score": 100,
+    "company": "Remix Therapeutics, Inc.",
+    "ticker": "PASG",
+    "exchange": "Nasdaq",
+    "industry": "Biological Products, (No Diagnostic Substances)",
+    "form": "8-K",
+    "file_date": "2026-11-30",
+    "accession": "0001193125-26-482130",
+    "triggers": [
+      "event of default",
+      "going concern"
+    ],
+    "quote": "...alue assuming conversion into Series B preferred stock. The conversion price is $2.0880 per share for a public company-related event, certain corporate events, event of default, or maturity-related conversion, and 80% of the applicable cash price per share in a Qualified or non-Qualified Financing. See the Company\u2019s audited financial statements for the year ended December 31, 2025 for a complete description of the 2025 Notes conversion ...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1787297/000119312526482130/d191677dex992.htm",
+    "sha256_proof": "34a6528a93c1fa6479962af197ae2d4a3d93e4d8cfbb0564da21739716cac584"
+  },
+  {
+    "detected_utc": "2026-11-30T22:37:35.156230+00:00",
+    "score": 100,
+    "company": "BRIDGFORD FOODS CORP",
+    "ticker": "BRID",
+    "exchange": "Nasdaq",
+    "industry": "Sausages & Other Prepared Meat Products",
+    "form": "8-K",
+    "file_date": "2026-11-30",
+    "accession": "0001493152-26-054673",
+    "triggers": [
+      "event of default",
+      "forbearance",
+      "going concern",
+      "waiver",
+      "acceleration"
+    ],
+    "quote": "...ts 87 Section 9.19 Compliance with ERISA 88 Section 9.20 [Reserved.] 88 Section 9.21 Issuance of Equity Interests 88 LOAN AND SECURITY AGREEMENT \u2013 iv Article X EVENT OF DEFAULT 88 Section 10.1 Event of Default 88 Section 10.2 Cure Right 90 Article XI REMEDIES 91 Section 11.1 Obligations 91 Section 11.2 Collateral 91 Section 11.3 Injunctive Relief 92 Section 11.4 Setoff 92 Article XII term and TERMINATION 92 Section 12.1 Term and Termina...",
+    "url": "https://www.sec.gov/Archives/edgar/data/14177/000149315226054673/ex10-1.htm",
+    "sha256_proof": "6336d2426a23df120766417c510539d6b2839a6f311b6a1d64ac3ad79fc954f4"
+  },
+  {
     "detected_utc": "2026-11-30T21:22:06.355896+00:00",
     "score": 100,
     "company": "Netcapital Inc.",
@@ -158,6 +238,42 @@
     "sha256_proof": "b78e3b086833a5a5117914c37bd32b462b2d390fbba0a3ec8fe2ad92a91ae10c"
   },
   {
+    "detected_utc": "2026-11-30T22:37:38.357355+00:00",
+    "score": 90,
+    "company": "Arboretum Silverleaf Income Fund, L.P.",
+    "ticker": "UNLISTED",
+    "exchange": "OTC/Private",
+    "industry": "Services-Equipment Rental & Leasing, NEC",
+    "form": "10-K",
+    "file_date": "2026-11-30",
+    "accession": "0001493152-26-054678",
+    "triggers": [
+      "chapter 11",
+      "forbearance"
+    ],
+    "quote": "...nuary 2020, a group of three small creditors filed an involuntary bankruptcy petition against the company. As a result, in February 2020, the company filed for Chapter 11 bankruptcy. The lease is secured by a first priority lien against the industrial dryers. On July 20, 2020, the Partnership obtained a stay relief order from the bankruptcy court and on August 6, 2020, the Partnership entered into a settlement agreement and mutual relea...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1672773/000149315226054678/form10-k.htm",
+    "sha256_proof": "fee6aca8e5887da270d86479e58ade12bbf263d56d2ee40e3732cf49b55cfd1e"
+  },
+  {
+    "detected_utc": "2026-11-30T22:37:39.250381+00:00",
+    "score": 90,
+    "company": "MATTHEWS INTERNATIONAL CORP",
+    "ticker": "MATW",
+    "exchange": "Nasdaq",
+    "industry": "Nonferrous Foundries (Castings)",
+    "form": "10-K",
+    "file_date": "2026-11-30",
+    "accession": "0000063296-26-000154",
+    "triggers": [
+      "event of default",
+      "material weakness"
+    ],
+    "quote": "...esult in the loss of potential business opportunities, and may make it more difficult to attract and retain qualified personnel and business partners; cause an event of default under the Company's credit facilities or other agreements due to a change in control if the Company sustains a successful proxy contests; and claims made by activist shareholders in connection with a proxy contest or otherwise may harm the Company's reputation, d...",
+    "url": "https://www.sec.gov/Archives/edgar/data/63296/000006329626000154/matw-20260930.htm",
+    "sha256_proof": "2bbcf9f3ca0c50418264836294d8c444955302924192121174eeabfbe48dfb0d"
+  },
+  {
     "detected_utc": "2026-11-30T21:22:10.044162+00:00",
     "score": 90,
     "company": "UNIVERSAL TECHNICAL INSTITUTE INC",
@@ -210,6 +326,74 @@
     "quote": "...0-K, 20-F, 11-K, 10-Q, 10-D, N-CEN, N-CSR, or the transition report or portion thereof, could not be filed within the prescribed time period. The registrant is unable to file its Annual Report on Form 10-K for the fiscal year ended August 31, 2026, within the prescribed time period without unreasonable effort or expense because the registrant requires additional time to complete its financial statements and prepare the Annual Report on ...",
     "url": "https://www.sec.gov/Archives/edgar/data/2107170/000210717026000002/oxo_nt10k_2026.htm",
     "sha256_proof": "695404ea2c9b3560f99ad606d74dd8a2ac4f07a69c70d1e9c49b893622907413"
+  },
+  {
+    "detected_utc": "2026-11-30T22:37:31.486757+00:00",
+    "score": 70,
+    "company": "BriaCell Therapeutics Corp.",
+    "ticker": "BCTX",
+    "exchange": "Nasdaq",
+    "industry": "Pharmaceutical Preparations",
+    "form": "8-K",
+    "file_date": "2026-11-30",
+    "accession": "0001493152-26-054694",
+    "triggers": [
+      "going concern"
+    ],
+    "quote": "...irements. We believe that the audit evidence we have obtained is sufficient and appropriate to provide a basis for our opinion. Material Uncertainty Related to Going Concern We draw attention to Note 1 in the consolidated financial statements, which indicates that the Company incurred losses since incorporation, is currently in the pre-clinical research stage and has not commenced commercial operations. The Company expects to incur furt...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1610820/000149315226054694/ex99-1.htm",
+    "sha256_proof": "47ea4002fe79def0f02ef6bb6d3b0a34f1492e962a70dfa1948295c1ecde5288"
+  },
+  {
+    "detected_utc": "2026-11-30T22:37:32.003960+00:00",
+    "score": 70,
+    "company": "Algorhythm Holdings, Inc.",
+    "ticker": "RIME",
+    "exchange": "Nasdaq",
+    "industry": "Services-Computer Integrated Systems Design",
+    "form": "8-K/A",
+    "file_date": "2026-11-30",
+    "accession": "0001493152-26-054681",
+    "triggers": [
+      "going concern"
+    ],
+    "quote": "...2025 in accordance with accounting principles generally accepted in the United States of America. Substantial Doubt About the Entity\u2019s Ability to Continue as a Going Concern The accompanying financial statements have been prepared assuming that the Company will continue as a going concern. As discussed in Note 2 to the financial statements, the Company has suffered a net loss from operations and negative cash flows from operations which...",
+    "url": "https://www.sec.gov/Archives/edgar/data/923601/000149315226054681/ex99-1.htm",
+    "sha256_proof": "f584034295b23d9d947c560625445c6bb8fc8ec75ee58510cf27b51d554d209b"
+  },
+  {
+    "detected_utc": "2026-11-30T22:37:33.151477+00:00",
+    "score": 70,
+    "company": "Medicus Pharma Ltd.",
+    "ticker": "MDCX",
+    "exchange": "Nasdaq",
+    "industry": "Pharmaceutical Preparations",
+    "form": "8-K",
+    "file_date": "2026-11-30",
+    "accession": "0001062993-26-006335",
+    "triggers": [
+      "going concern"
+    ],
+    "quote": "...contained a separate paragraph stating that \"The accompanying consolidated financial statements have been prepared assuming that the Company will continue as a going concern. As discussed in Note 1 to the consolidated financial statements, the Company has incurred significant operating losses and cash outflows from operating activities that raise substantial doubt about its ability to continue as a going concern. Management's plans in r...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1997296/000106299326006335/form8k.htm",
+    "sha256_proof": "9e1ec422a0e2de7339ade349c1bc72c48dd4dcd1690d77f32ec77f4159e2986e"
+  },
+  {
+    "detected_utc": "2026-11-30T22:37:33.863617+00:00",
+    "score": 70,
+    "company": "ONE Nuclear Energy Inc.",
+    "ticker": "ONEN",
+    "exchange": "Nasdaq",
+    "industry": "Electric Services",
+    "form": "8-K",
+    "file_date": "2026-11-30",
+    "accession": "0001493152-26-054663",
+    "triggers": [
+      "going concern"
+    ],
+    "quote": "...y. Ann, how long does one\u2019s cash last under the current forecast, and how will you address the December 2026 note maturity? As well as how are you managing the going concern risk? 03:36 Ann Anthony Thanks, Kevin, and good morning, everyone. As Richard noted, One Nuclear is a pre-revenue independent power developer. As such, our financial results primarily reflect overhead and development costs, in addition to one-time transaction costs....",
+    "url": "https://www.sec.gov/Archives/edgar/data/1846416/000149315226054663/ex99-1.htm",
+    "sha256_proof": "024c17cdff3a39d131a291ea1b248669303c7ad88a851263d894437eae873c84"
   },
   {
     "detected_utc": "2026-11-30T15:45:47.928596+00:00",
@@ -552,179 +736,5 @@
     "quote": "...d deficit of $189 million and cash and cash equivalents of $4.6 million. These facts and conditions raised substantial doubt about our ability to continue as a going concern. However, our management believes it has a liquidity plan, as further described elsewhere in this annual report, that alleviates this substantial doubt and, if executed successfully, should provide sufficient liquidity to meet our obligations as they become due for ...",
     "url": "https://www.sec.gov/Archives/edgar/data/1333822/000119312526479479/leds-20260831.htm",
     "sha256_proof": "19c08bf6c040661132f085780cf1e19ab368d6815ddeb79f64cd5e728a29a94c"
-  },
-  {
-    "detected_utc": "2026-11-27T11:52:07.137128+00:00",
-    "score": 80,
-    "company": "American Resources Corp",
-    "ticker": "AREC",
-    "exchange": "Nasdaq",
-    "industry": "Silver Ores",
-    "form": "10-K/A",
-    "file_date": "2026-11-27",
-    "accession": "0001477932-26-007323",
-    "triggers": [
-      "going concern",
-      "material weakness"
-    ],
-    "quote": "...al statements \u2014 including recurring operating losses and limited available liquidity that raised substantial doubt about the Company's ability to continue as a going concern within one year from the issuance date of those financial statements. Our liquidity position improved significantly during 2025 primarily as a result of equity financings completed in October 2025, which generated approximately $68.3 million of aggregate net proceed...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1590715/000147793226007323/arec_10ka.htm",
-    "sha256_proof": "a52cc1dbf4a68a99eae8a0a5e102e57077c9064855c1899d47159c0900d90d5c"
-  },
-  {
-    "detected_utc": "2026-11-27T11:52:07.922915+00:00",
-    "score": 80,
-    "company": "American Resources Corp",
-    "ticker": "AREC",
-    "exchange": "Nasdaq",
-    "industry": "Silver Ores",
-    "form": "10-Q",
-    "file_date": "2026-11-27",
-    "accession": "0001477932-26-007325",
-    "triggers": [
-      "going concern",
-      "material weakness"
-    ],
-    "quote": "...d through December 26, 2025, the date the Company concluded it was no longer the primary beneficiary and deconsolidated RLMT \u2013 see Note 6 and 13. Liquidity and Going Concern The accompanying condensed consolidated financial statements have been prepared assuming the Company will continue as a going concern. Historically, the Company\u2019s primary sources of liquidity have been cash flows from debt and equity financing activities to fund ope...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1590715/000147793226007325/arec_10q.htm",
-    "sha256_proof": "a629dfa14ea04a93528feee3968d8a822a84d01661321b61ce7445bc87e55b85"
-  },
-  {
-    "detected_utc": "2026-11-27T21:38:59.650305+00:00",
-    "score": 70,
-    "company": "AUDDIA INC.",
-    "ticker": "AUUD",
-    "exchange": "Nasdaq",
-    "industry": "Services-Computer Processing & Data Preparation",
-    "form": "8-K",
-    "file_date": "2026-11-27",
-    "accession": "0001683168-26-009161",
-    "triggers": [
-      "going concern"
-    ],
-    "quote": "...urred costs of $111,304 and $50,443 for the nine months ended September 30, 2026 and 2025, respectively, for contemplating a merger with Auddia, Inc. Note 2 -- Going Concern The Company recognized net losses of $864,430 and $277,780 for the nine months ended September 30, 2026 and 2025, respectively. The Company is also pre-revenue and has no income generation. These conditions provide doubt about the entity\u2019s ability to continue as a g...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1554818/000168316826009161/auddia_ex9901.htm",
-    "sha256_proof": "37441c6fa2a81a6b4f68089f96b11927c96ec4733e87a78d5f24ee6e200fffa4"
-  },
-  {
-    "detected_utc": "2026-11-27T11:52:12.212271+00:00",
-    "score": 65,
-    "company": "PATHWARD FINANCIAL, INC.",
-    "ticker": "CASH",
-    "exchange": "Nasdaq",
-    "industry": "National Commercial Banks",
-    "form": "10-K",
-    "file_date": "2026-11-27",
-    "accession": "0000907471-26-000063",
-    "triggers": [
-      "event of default"
-    ],
-    "quote": "...he period of time between scheduled IRS payments) from when the return is accepted by the Internal Revenue Service (\"IRS\") to collect from the borrower. In the event of default, the Bank has no recourse against the taxpayer. When collection of principal becomes doubtful, the Bank will charge off the balance of a refund advance loan on September 30, with any remaining balances charged off at the end of the calendar year. The Bank may rec...",
-    "url": "https://www.sec.gov/Archives/edgar/data/907471/000090747126000063/cash-20260930.htm",
-    "sha256_proof": "1f611b4bdb73c009244e3393d7495cd87777c7a1455d9c6d9e4f8a22b6ff034b"
-  },
-  {
-    "detected_utc": "2026-11-27T22:39:31.612066+00:00",
-    "score": 60,
-    "company": "Hubilu Venture Corp",
-    "ticker": "HBUV",
-    "exchange": "OTC",
-    "industry": "Real Estate Operators (No Developers) & Lessors",
-    "form": "10-Q",
-    "file_date": "2026-11-27",
-    "accession": "0001493152-26-054524",
-    "triggers": [
-      "going concern",
-      "material weakness"
-    ],
-    "quote": "...impact of recently issued standards, which are not yet effective, will not have a material impact on the Company\u2019s financial statements upon adoption. Note 2 \u2013 Going Concern As shown in the accompanying condensed consolidated financial statements, as of September 30, 2026, the Company has incurred recurring losses from operations resulting in an accumulated deficit of $ 3,468,332 with negative working capital of $ 1,534,578 and cash on ...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1639068/000149315226054524/form10-q.htm",
-    "sha256_proof": "fccfab28ccea61ebbb42d81bca0904747eea35121d599284b8f428bc517191f3"
-  },
-  {
-    "detected_utc": "2026-11-27T11:52:10.089401+00:00",
-    "score": 60,
-    "company": "JOCOM HOLDINGS CORP.",
-    "ticker": "UNLISTED",
-    "exchange": "OTC/Private",
-    "industry": "Services-Miscellaneous Business Services",
-    "form": "10-Q",
-    "file_date": "2026-11-27",
-    "accession": "0001493152-26-054332",
-    "triggers": [
-      "going concern",
-      "material weakness"
-    ],
-    "quote": "...l inter-company accounts and transactions have been eliminated upon consolidation. Goin g Concern The accompanying financial statements have been prepared on a going concern basis, which contemplates the realization of assets and the settlement of liabilities and commitments in the normal course of business. As reflected in the accompanying financial statements, as of March 31, 2026, the Company incurred net loss of $ 50,356 and suffere...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1907425/000149315226054332/form10-q.htm",
-    "sha256_proof": "12cc8c2be34e7118b4c91dc500a9e82bcb8de3c950e08faf7d349271844a3e15"
-  },
-  {
-    "detected_utc": "2026-11-30T11:56:08.358634+00:00",
-    "score": 55,
-    "company": "60 DEGREES PHARMACEUTICALS, INC.",
-    "ticker": "SXTP",
-    "exchange": "Nasdaq",
-    "industry": "Pharmaceutical Preparations",
-    "form": "8-K",
-    "file_date": "2026-11-27",
-    "accession": "0001213900-26-124592",
-    "triggers": [
-      "delisting"
-    ],
-    "quote": "...ition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610 Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing On November 27, 2026, 60 Degrees Pharmaceuticals, Inc. (the \u201cCompany\u201d) received an additional staff determination letter (the \u201cLetter\u201d) from the Listing Qualifications Department (the \u201cStaff...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1946563/000121390026124592/ea0313765-8k_60degrees.htm",
-    "sha256_proof": "25b8bee80971be7f57e2426534a3e74ad289faf5623b716158c6d72ff7cc6a0f"
-  },
-  {
-    "detected_utc": "2026-11-30T11:56:09.414757+00:00",
-    "score": 55,
-    "company": "IP STRATEGY HOLDINGS, INC.",
-    "ticker": "IPST",
-    "exchange": "Nasdaq",
-    "industry": "Beverages",
-    "form": "8-K",
-    "file_date": "2026-11-27",
-    "accession": "0001788230-26-000098",
-    "triggers": [
-      "delisting"
-    ],
-    "quote": "...mmon stock on Nasdaq. However, if the Company fails to timely regain compliance with the Listing Rule 5250(c)(1), the Company\u2019s common stock will be subject to delisting from Nasdaq. Under the Nasdaq Listing Rules, the Company has 60 calendar days from the date of the notification, or until January 23, 2027, to submit to Nasdaq a plan to regain compliance. If Nasdaq accepts the Company\u2019s plan, Nasdaq may grant the Company an exception o...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1788230/000178823026000098/ex-991xpressreleasex202611.htm",
-    "sha256_proof": "c2ab22fd305ba276005c1312d8021ce184ee9d2ac8bf383c3668e24bd04a77b6"
-  },
-  {
-    "detected_utc": "2026-11-30T11:56:09.855639+00:00",
-    "score": 55,
-    "company": "Moleculin Biotech, Inc.",
-    "ticker": "MBRX",
-    "exchange": "Nasdaq",
-    "industry": "Pharmaceutical Preparations",
-    "form": "8-K",
-    "file_date": "2026-11-27",
-    "accession": "0001437749-26-038383",
-    "triggers": [
-      "delisting"
-    ],
-    "quote": "...we fail to comply with the Bid Price Rule during the monitoring period, we will not be afforded any compliance or cure period, and Nasdaq will promptly issue a delisting determination, which we may appeal to the Panel. Item 9.01 Financial Statements and Exhibits (d) Exhibits. Exhibit No. Description 99.1 Investor Presentation dated November 2026 104 Cover page Interactive Data File (formatted as Inline XBRL document) SIGNATURE Pursuant ...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926038383/mbrx20261127_8k.htm",
-    "sha256_proof": "b4e9161fff5a1340fae5470b652e1145ea75fef35a28973de2919f91a4862b46"
-  },
-  {
-    "detected_utc": "2026-11-30T11:56:10.361626+00:00",
-    "score": 55,
-    "company": "Maison Solutions Inc.",
-    "ticker": "MSS",
-    "exchange": "Nasdaq",
-    "industry": "Retail-Grocery Stores",
-    "form": "8-K",
-    "file_date": "2026-11-27",
-    "accession": "0001213900-26-124552",
-    "triggers": [
-      "delisting"
-    ],
-    "quote": "...ition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610 Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. Bin Wang, a member of the Board of Directors (the \u201cBoard\u201d) of Maison Solutions Inc. (the \u201cCompany\u201d), resigned from the Board and the Company\u2019s other committees, including the Audit Committe...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1892292/000121390026124552/ea0313685-8k_maison.htm",
-    "sha256_proof": "b2387c76b7b1ce90d15d104d5425d83f77020f26bbece1d2334d8bfe978c7c80"
   }
 ]
