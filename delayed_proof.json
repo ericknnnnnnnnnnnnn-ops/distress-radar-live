@@ -1,5 +1,46 @@
 [
   {
+    "detected_utc": "2026-11-30T13:08:26.685706+00:00",
+    "score": 100,
+    "company": "Core Scientific, Inc./tx",
+    "ticker": "CORZ",
+    "exchange": "Nasdaq",
+    "industry": "Finance Services",
+    "form": "8-K",
+    "file_date": "2026-11-30",
+    "accession": "0001839341-26-000033",
+    "triggers": [
+      "event of default",
+      "forbearance",
+      "going concern",
+      "waiver",
+      "acceleration"
+    ],
+    "quote": "...n Schedule\u201d shall mean the EU Bail-In Legislation Schedule published by the Loan Market Association (or any successor person), as in effect from time to time. \u201cEvent of Default\u201d shall have the meaning assigned to such term in Section 7.01. 343011656 v11 -22- \u201cExchange Act\u201d shall mean the Securities Exchange Act of 1934, as amended. \u201cExcluded Debt\u201d shall mean (a) Indebtedness, liabilities or other payment or reimbursement obligations amo...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/corescientificnovemberbr.htm",
+    "sha256_proof": "d74052048b8e40833cc69fcfeb193893578de8fe637b701c9905b4306d9fede7"
+  },
+  {
+    "detected_utc": "2026-11-30T13:08:27.633847+00:00",
+    "score": 100,
+    "company": "Powerfleet, Inc.",
+    "ticker": "AIOT",
+    "exchange": "Nasdaq",
+    "industry": "Communications Equipment, NEC",
+    "form": "8-K",
+    "file_date": "2026-11-30",
+    "accession": "0001493152-26-054572",
+    "triggers": [
+      "event of default",
+      "going concern",
+      "waiver",
+      "acceleration"
+    ],
+    "quote": "...Mexico, Australia or other applicable jurisdictions from time to time in effect, including without limitation, the Mexican Bankruptcy Law. \u201c Default \u201d means an Event of Default or any event or circumstance specified in Clause 27 ( Events of Default ) which would (with the expiry of a grace period, the giving of notice, the making of any determination under the Finance Documents or any combination of any of the foregoing) be an Event of ...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1774170/000149315226054572/ex10-1.htm",
+    "sha256_proof": "b11c3b7f14aa20ee5f3c001c4cd666ae3ff47d62e7bbeb4e6935a67eb498cbd3"
+  },
+  {
     "detected_utc": "2026-11-30T11:56:06.501741+00:00",
     "score": 100,
     "company": "Annovis Bio, Inc.",
@@ -38,6 +79,58 @@
     "sha256_proof": "92f577d379421dda957507b8fddc98c864dbf6e60817be31d67b8546b5cd2474"
   },
   {
+    "detected_utc": "2026-11-30T13:08:21.282710+00:00",
+    "score": 95,
+    "company": "Quantum Space, Inc.",
+    "ticker": "QSPC",
+    "exchange": null,
+    "industry": "Guided Missiles & Space Vehicles & Parts",
+    "form": "8-K",
+    "file_date": "2026-11-30",
+    "accession": "0001213900-26-124660",
+    "triggers": [
+      "event of default",
+      "going concern"
+    ],
+    "quote": "...ally convert into a number of identical Series A Preferred Units or Series A-1 Preferred Units equal to the principal amount divided by $1.3546 per unit. If an event of default has occurred and is continuing, then the holder of convertible notes, at its option, may cause the principal amount to convert into a number of identical Series A Preferred Units or Series A-1 Preferred Units equal to the principal amount divided by $1.3546 per u...",
+    "url": "https://www.sec.gov/Archives/edgar/data/2145371/000121390026124660/ea031258801ex99-1.htm",
+    "sha256_proof": "b78e3b086833a5a5117914c37bd32b462b2d390fbba0a3ec8fe2ad92a91ae10c"
+  },
+  {
+    "detected_utc": "2026-11-30T14:37:03.527508+00:00",
+    "score": 70,
+    "company": "FF EAI Robotics Ecosystem Inc.",
+    "ticker": "FFR",
+    "exchange": "Nasdaq",
+    "industry": "Finance Services",
+    "form": "8-K",
+    "file_date": "2026-11-30",
+    "accession": "0001493152-26-054587",
+    "triggers": [
+      "going concern"
+    ],
+    "quote": "...rate and operate the acquired business, commercialize its robotics technologies, achieve its business objectives, obtain additional financing and continue as a going concern, maintain compliance with Nasdaq listing requirements, compete effectively, manage its liquidity position and execute its strategic transition. Additional risks and uncertainties are described in FFR\u2019s filings with the U.S. Securities and Exchange Commission, includ...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1460702/000149315226054587/ex99-1.htm",
+    "sha256_proof": "451381154fb8fb7a9ca0147502405838f79637bf8aa0c07c65c437d4032a5e85"
+  },
+  {
+    "detected_utc": "2026-11-30T13:08:22.644616+00:00",
+    "score": 70,
+    "company": "Genprex, Inc.",
+    "ticker": "GNPX",
+    "exchange": "Nasdaq",
+    "industry": "Pharmaceutical Preparations",
+    "form": "8-K",
+    "file_date": "2026-11-30",
+    "accession": "0001437749-26-038407",
+    "triggers": [
+      "going concern"
+    ],
+    "quote": "... financial status, including Genprex\u2019s ability to maintain compliance with the continued listing requirements of The Nasdaq Capital Market and to continue as a going concern and to obtain capital to meet its long-term liquidity needs on acceptable terms, or at all; Genprex\u2019s commercial and strategic partnerships, including those with its third party vendors, suppliers and manufacturers and their ability to successfully perform and scale...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1595248/000143774926038407/gnpx20261124_8k.htm",
+    "sha256_proof": "1d8390ca3e603b7f044d6697e5f4a7a1338065d6d4a5990d06048707620d4ffa"
+  },
+  {
     "detected_utc": "2026-11-30T11:56:15.052738+00:00",
     "score": 60,
     "company": "Livento Group, Inc.",
@@ -54,6 +147,40 @@
     "quote": "...ther professional services. The engagement of such services is costly, and we are likely to incur losses that may adversely affect our ability to continue as a going concern. Additionally, the Sarbanes-Oxley Act of 2002 requires, among other things, that we design, implement, and maintain adequate internal controls and procedures over financial reporting. The costs of complying with the Sarbanes-Oxley Act may make it difficult for us to...",
     "url": "https://www.sec.gov/Archives/edgar/data/1593549/000149315226054542/form10-q.htm",
     "sha256_proof": "328cbb1f889265a6956f0a213a77681b6ac81c73da57ea0f82f8cf1d96b75814"
+  },
+  {
+    "detected_utc": "2026-11-30T13:08:23.949064+00:00",
+    "score": 55,
+    "company": "Abacus Global Management, Inc.",
+    "ticker": "ABX",
+    "exchange": "NYSE",
+    "industry": "Investment Advice",
+    "form": "8-K",
+    "file_date": "2026-11-30",
+    "accession": "0001628280-26-076124",
+    "triggers": [
+      "delisting"
+    ],
+    "quote": "...ition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. o Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing As previously disclosed in a Form 12b-25 Notification of Late Filing (the \u201cForm 12b-25\u201d) filed by Abacus Global Management, Inc. (the \u201cCompany\u201d) on November 17, 2026, the Company is delayed ...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1814287/000162828026076124/abl-20261125.htm",
+    "sha256_proof": "5faa170e4ef7b3898484553aa8bb4433f8a278dbb9c845baaf4766f6a3629cf5"
+  },
+  {
+    "detected_utc": "2026-11-30T13:08:24.657946+00:00",
+    "score": 55,
+    "company": "GeoVax Labs, Inc.",
+    "ticker": "GOVX",
+    "exchange": "Nasdaq",
+    "industry": "Pharmaceutical Preparations",
+    "form": "8-K",
+    "file_date": "2026-11-30",
+    "accession": "0001185185-26-005675",
+    "triggers": [
+      "delisting"
+    ],
+    "quote": "...ition period for complying with any new or revised financial reporting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610 Item 3.01. Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. As previously disclosed, GeoVax Labs, Inc. (the \u201cCompany\u201d) received notices from the Listing Qualifications Department (the \u201cStaff\u201d) of The Nasdaq Stock Market LLC (\u201cNasdaq\u201d) indicating tha...",
+    "url": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005675/govx8k112726.htm",
+    "sha256_proof": "651b5d8f12c7a4e450c64490da64dbb5c1bb9247a4594030be5d946cf3819207"
   },
   {
     "detected_utc": "2026-11-30T11:56:08.884316+00:00",
@@ -587,136 +714,5 @@
     "quote": "...lieve the future adoption of any such pronouncements may be expected to cause a material impact on its financial condition or the results of its operations. 3. GOING CONCERN UNCERTAINTIES The accompanying condensed consolidated financial statements have been prepared using going concern basis of accounting, which contemplates the realization of assets and the satisfaction of liabilities in the ordinary course of business. 21 ZICIX CORPO...",
     "url": "https://www.sec.gov/Archives/edgar/data/1465311/000168316826009148/zicix_i10q-093026.htm",
     "sha256_proof": "bb1754d23c02022125a0d63b61e46e58cadf82cab0bcc6c5f3e413eaef946feb"
-  },
-  {
-    "detected_utc": "2026-11-27T15:29:51.932184+00:00",
-    "score": 50,
-    "company": "QHSLab, Inc.",
-    "ticker": "USAQ",
-    "exchange": "OTC",
-    "industry": "Surgical & Medical Instruments & Apparatus",
-    "form": "8-K",
-    "file_date": "2026-11-27",
-    "accession": "0001493152-26-054448",
-    "triggers": [
-      "going concern"
-    ],
-    "quote": "...s, improving liquidity remains an important priority. As disclosed in our Form 10-Q, substantial doubt remains regarding the Company\u2019s ability to continue as a going concern. Our ability to continue operations depends upon achieving sustainable positive operating cash flow or obtaining additional financing, if necessary. Our objective remains to increasingly support the business through internally generated cash flow. Management\u2019s Focus...",
-    "url": "https://www.sec.gov/Archives/edgar/data/856984/000149315226054448/ex99-1.htm",
-    "sha256_proof": "b7b11bcf81713abfd8a45f27a63d8bc7ccf575cd03d1974c2c883ee4d236e733"
-  },
-  {
-    "detected_utc": "2026-11-27T11:52:05.798581+00:00",
-    "score": 100,
-    "company": "PIMCO Capital Solutions BDC Corp.",
-    "ticker": "UNLISTED",
-    "exchange": "OTC/Private",
-    "industry": "",
-    "form": "8-K",
-    "file_date": "2026-11-25",
-    "accession": "0001193125-26-477727",
-    "triggers": [
-      "chapter 11",
-      "event of default",
-      "going concern",
-      "waiver",
-      "acceleration"
-    ],
-    "quote": "...ake the benefit or advantage of, any stay or extension law wherever enacted, now or at any time hereafter in force (including filing a voluntary petition under Chapter 11 of the Bankruptcy Code and by the voluntary commencement of a proceeding or the filing of a petition seeking winding up, liquidation, reorganization or other relief under any bankruptcy, insolvency, receivership or similar law now or hereafter in effect), which may aff...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1905824/000119312526477727/d178759dex101.htm",
-    "sha256_proof": "a1be10462c2f6a0ddff93f4786529c5687c497f72d4026df842f7c6b67dea860"
-  },
-  {
-    "detected_utc": "2026-11-27T11:52:10.814157+00:00",
-    "score": 100,
-    "company": "Lexaria Bioscience Corp.",
-    "ticker": "LEXX",
-    "exchange": "Nasdaq",
-    "industry": "Pharmaceutical Preparations",
-    "form": "10-K",
-    "file_date": "2026-11-25",
-    "accession": "0001640334-26-001880",
-    "triggers": [
-      "chapter 11",
-      "going concern",
-      "delisting"
-    ],
-    "quote": "...hief Financial Officer of InVivo Therapeutics Corporation (\u201cInVivo\u201d), a Nasdaq listed company. Following a failed clinical trial, InVivo filed for relief under chapter 11 of the bankruptcy code in the state of Delaware on February 1, 2024. On July 12, 2024, a Liquidation of Trust was established and a Trustee appointed. On August 26, 2025, the Trustee filed a Notice of Satisfaction of Claims, indicating that all creditors had been paid ...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1348362/000164033426001880/lxrp_10k.htm",
-    "sha256_proof": "70da095afea349a01507e88431ecfb716f31b8417efd36c2d2fab94c4e48051c"
-  },
-  {
-    "detected_utc": "2026-11-27T11:52:19.624289+00:00",
-    "score": 100,
-    "company": "BJ's Wholesale Club Holdings, Inc.",
-    "ticker": "BJ",
-    "exchange": "NYSE",
-    "industry": "Retail-Variety Stores",
-    "form": "10-Q",
-    "file_date": "2026-11-25",
-    "accession": "0001531152-26-000086",
-    "triggers": [
-      "event of default",
-      "waiver",
-      "acceleration"
-    ],
-    "quote": "... in the aggregate, a Material Adverse Effect; and (e) immediately after giving effect to this Amendment and the transactions contemplated hereby, no Default or Event of Default is, or shall have occurred and be, continuing as of the First Amendment Effective Date. SECTION 4 Effectiveness . This Amendment shall become effective as of the date (such date, the \u201c First Amendment Effective Date \u201d) on which the Administrative Agent (or its co...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1531152/000153115226000086/exhibit101-firstamendmentt.htm",
-    "sha256_proof": "49d398f42f43e701aaa142b1b12edda2c1fc2baf645ed8cff0556089589e76f2"
-  },
-  {
-    "detected_utc": "2026-11-25T22:49:54.611537+00:00",
-    "score": 100,
-    "company": "Scilex Holding Co",
-    "ticker": "SCLX",
-    "exchange": "Nasdaq",
-    "industry": "Biological Products, (No Diagnostic Substances)",
-    "form": "8-K",
-    "file_date": "2026-11-25",
-    "accession": "0001193125-26-478695",
-    "triggers": [
-      "event of default",
-      "delisting"
-    ],
-    "quote": "... transferred to a more limited market than Nasdaq, which could affect the market price, trading volume, liquidity and resale price of such shares; \u2022 causing an event of default under the Company\u2019s existing debt instruments; \u2022 reducing the number of investors, including institutional investors, willing to hold or acquire our Common Stock, which could negatively impact our ability to raise equity; \u2022 decreasing the amount of news and analy...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1820190/000119312526478695/sclx-20261124.htm",
-    "sha256_proof": "f68da2452ae842f3fbdc7f0d7fc73f74aaf96b7d102c1333f07a4f9cc40eec82"
-  },
-  {
-    "detected_utc": "2026-11-25T21:52:28.570135+00:00",
-    "score": 100,
-    "company": "Vesicor Therapeutics Holdings, Inc.",
-    "ticker": "BKHA",
-    "exchange": "Nasdaq",
-    "industry": "Biological Products, (No Diagnostic Substances)",
-    "form": "8-K",
-    "file_date": "2026-11-25",
-    "accession": "0001829126-26-012883",
-    "triggers": [
-      "event of default",
-      "going concern",
-      "delisting"
-    ],
-    "quote": "...plicable note, reflecting a 15% original issue discount. The form of convertible promissory note provides for a 12-month maturity, 0% annual interest absent an event of default (increasing to 18% during an uncured event of default), a 7% payment premium on principal amounts paid in circumstances specified in the note, and conversion at the lower of a fixed-price formula and 95% of the lowest daily VWAP during the five trading days prece...",
-    "url": "https://www.sec.gov/Archives/edgar/data/2000775/000182912626012883/vesicorsuper_ex99-2.htm",
-    "sha256_proof": "801d6a43d394da1c1270408cc54440432813e81d45916ae680bccb4e28350b37"
-  },
-  {
-    "detected_utc": "2026-11-25T21:52:29.461910+00:00",
-    "score": 100,
-    "company": "AMERICAS CARMART INC",
-    "ticker": "CRMT",
-    "exchange": "Nasdaq",
-    "industry": "Retail-Auto Dealers & Gasoline Stations",
-    "form": "8-K/A",
-    "file_date": "2026-11-25",
-    "accession": "0001171843-26-007728",
-    "triggers": [
-      "chapter 11",
-      "delisting"
-    ],
-    "quote": "...sdaq Stock Market (\u201cNasdaq\u201d) notifying the Company that, as a result of the Company and certain of its subsidiaries filing voluntary petitions for relief under chapter 11 of title 11 of the United States Code (the \u201cBankruptcy Filings\u201d) and in accordance with Nasdaq Listing Rules 5101, 5110(b) and IM-5101-1, the Staff of Nasdaq has determined that the Company\u2019s securities will be delisted from Nasdaq. In the Delisting Notice, the Staff o...",
-    "url": "https://www.sec.gov/Archives/edgar/data/799850/000117184326007728/f8ka_112426.htm",
-    "sha256_proof": "05b1339b37d931bf04a0fe03e79badddd80dfa17a91c2593561780486fc0240a"
   }
 ]
