@@ -1,5 +1,26 @@
 [
   {
+    "detected_utc": "2026-12-01T00:42:54.927818+00:00",
+    "score": 100,
+    "company": "Cheniere Energy Partners, L.P.",
+    "ticker": "CQP",
+    "exchange": "NYSE",
+    "industry": "Natural Gas Distribution",
+    "form": "8-K",
+    "file_date": "2026-11-30",
+    "accession": "0001193125-26-482174",
+    "triggers": [
+      "event of default",
+      "forbearance",
+      "going concern",
+      "waiver",
+      "acceleration"
+    ],
+    "quote": "...tion Schedule \u201d means the EU Bail-In Legislation Schedule published by the Loan Market Association (or any successor Person), as in effect from time to time. \u201c Event of Default \u201d means each of the conditions or events set forth in Section 8.1 ( Events of Default ). 15 \u201c Excluded Subsidiary \u201d means: (a) SPL and each of its Subsidiaries; (b) Sabine Pass LNG \u2013 LP, LLC and each of its Subsidiaries; (c) any Unrestricted Subsidiary and each o...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1383650/000119312526482174/d175087dex101.htm",
+    "sha256_proof": "b3271bfe734631cdbeb621b4ef8ed83fa25b00cf1bec0a8784ef755fcd86e031"
+  },
+  {
     "detected_utc": "2026-11-30T22:37:29.318398+00:00",
     "score": 100,
     "company": "Katapult Holdings, Inc.",
@@ -465,6 +486,23 @@
     "sha256_proof": "328cbb1f889265a6956f0a213a77681b6ac81c73da57ea0f82f8cf1d96b75814"
   },
   {
+    "detected_utc": "2026-12-01T00:42:56.459739+00:00",
+    "score": 55,
+    "company": "ATLANTIC AMERICAN CORP",
+    "ticker": "AAME",
+    "exchange": "Nasdaq",
+    "industry": "Life Insurance",
+    "form": "8-K",
+    "file_date": "2026-11-30",
+    "accession": "0001140361-26-046110",
+    "triggers": [
+      "delisting"
+    ],
+    "quote": "...tion period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610 Item 3.01. Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. As previously disclosed, on October 16, 2026, Atlantic American Corporation (the \u201cCompany\u201d) received a Staff Delisting Determination (the \u201cStaff Determination\u201d) from The Nasdaq Stock Market...",
+    "url": "https://www.sec.gov/Archives/edgar/data/8177/000114036126046110/ef20086773_8k.htm",
+    "sha256_proof": "b483a2e3a83b7357cc3590eae3c13c3c2d81057a9c994bbe901bef7ca9980ce3"
+  },
+  {
     "detected_utc": "2026-11-30T21:22:05.973480+00:00",
     "score": 55,
     "company": "AQUABOUNTY TECHNOLOGIES INC",
@@ -700,41 +738,5 @@
     "quote": "...make all principal and interest payments when due if we breach certain covenants that require the maintenance of certain financial ratios or reserves without a waiver or renegotiation of that covenant; \u25cf our immediate payment of all principal and accrued interest, if any, if the debt security is payable on demand; and \u25cf our inability to obtain necessary additional financing if the debt security contains covenants restricting our ability...",
     "url": "https://www.sec.gov/Archives/edgar/data/2087450/000182912626012928/legatomerger4_10ka.htm",
     "sha256_proof": "b3dc340e0680f1435ec6667291837877b6335d189fa49945fc96bf904b9ff518"
-  },
-  {
-    "detected_utc": "2026-11-30T11:56:12.404993+00:00",
-    "score": 80,
-    "company": "ASPAC II Acquisition Corp.",
-    "ticker": "ASCBF",
-    "exchange": "OTC",
-    "industry": "Blank Checks",
-    "form": "8-K",
-    "file_date": "2026-11-27",
-    "accession": "0001213900-26-124588",
-    "triggers": [
-      "event of default",
-      "acceleration"
-    ],
-    "quote": "... in full of any late charges and finally to the reduction of the unpaid principal balance of this Note. 5. Events of Default. The following shall constitute an event of default (\u201c Event of Default \u201d): (a) Failure to Make Required Payments. Failure by Maker to (i) issue Warrants pursuant to Section 3 hereof, if so elected by the Payee or (ii) pay the principal of this Note when due (whether at maturity, because of a mandatory prepayment ...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1876716/000121390026124588/ea031370501ex10-1.htm",
-    "sha256_proof": "cee913edeacf2a5d6a64c35679070fcf9c928b8764c23cd7fc1696964d112456"
-  },
-  {
-    "detected_utc": "2026-11-27T16:39:20.816367+00:00",
-    "score": 80,
-    "company": "SemiLEDs Corp",
-    "ticker": "LEDS",
-    "exchange": "Nasdaq",
-    "industry": "Semiconductors & Related Devices",
-    "form": "10-K",
-    "file_date": "2026-11-27",
-    "accession": "0001193125-26-479479",
-    "triggers": [
-      "going concern",
-      "material weakness"
-    ],
-    "quote": "...d deficit of $189 million and cash and cash equivalents of $4.6 million. These facts and conditions raised substantial doubt about our ability to continue as a going concern. However, our management believes it has a liquidity plan, as further described elsewhere in this annual report, that alleviates this substantial doubt and, if executed successfully, should provide sufficient liquidity to meet our obligations as they become due for ...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1333822/000119312526479479/leds-20260831.htm",
-    "sha256_proof": "19c08bf6c040661132f085780cf1e19ab368d6815ddeb79f64cd5e728a29a94c"
   }
 ]
