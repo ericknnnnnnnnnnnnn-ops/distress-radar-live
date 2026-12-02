@@ -19,6 +19,40 @@
     "sha256_proof": "871f9162837603517cdc876585c973df2ed859925d91163676d0e192d91e360f"
   },
   {
+    "detected_utc": "2026-12-01T15:29:28.229775+00:00",
+    "score": 70,
+    "company": "Brand Engagement Network Inc.",
+    "ticker": "BNAI",
+    "exchange": "Nasdaq",
+    "industry": "Services-Computer Integrated Systems Design",
+    "form": "8-K",
+    "file_date": "2026-12-01",
+    "accession": "0001493152-26-054790",
+    "triggers": [
+      "going concern"
+    ],
+    "quote": "...echnology, the success of pilots and commercial launches, BEN\u2019s ability to generate revenue, the need for additional capital and BEN\u2019s ability to continue as a going concern, BEN\u2019s ability to regain and maintain compliance with Nasdaq listing requirements, and other risks described in BEN\u2019s filings with the U.S. Securities and Exchange Commission including its Annual Report on Form 10-K, as amended, and Quarterly Reports on Form 10-Q. B...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226054790/ex99-1.htm",
+    "sha256_proof": "46297543682f3e876c05616d9b4d7ba3be2fd3b9dd553b513fd4e070cfdfb52f"
+  },
+  {
+    "detected_utc": "2026-12-01T15:29:28.814376+00:00",
+    "score": 70,
+    "company": "FF EAI Robotics Ecosystem Inc.",
+    "ticker": "FFR",
+    "exchange": "Nasdaq",
+    "industry": "Finance Services",
+    "form": "8-K",
+    "file_date": "2026-12-01",
+    "accession": "0001493152-26-054777",
+    "triggers": [
+      "going concern"
+    ],
+    "quote": "...rate and operate the acquired business, commercialize its robotics technologies, achieve its business objectives, obtain additional financing and continue as a going concern, maintain compliance with Nasdaq listing requirements, compete effectively, manage its liquidity position and execute its strategic transition. Additional risks and uncertainties are described in FFR\u2019s filings with the U.S. Securities and Exchange Commission, includ...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1460702/000149315226054777/ex99-1.htm",
+    "sha256_proof": "c60c4ee4406c0846668e34e9549534376b4da3d68f063b773d4e853f85453beb"
+  },
+  {
     "detected_utc": "2026-12-01T13:07:40.596551+00:00",
     "score": 70,
     "company": "Iron Horse Acquisition II Corp.",
@@ -697,44 +731,5 @@
     "quote": "...red to pay the full Minimum Interest Amount in equal payments during the term of this Note. (c) From and after the occurrence and during the continuance of any Event of Default, the Note shall accrue interest, in lieu of interest at the Interest Rate, at a rate per annum equal to eighteen percent (18%) (the \u201c Default Interest \u201d), provided , however , that in no event shall the Default Interest exceed the maximum rate permitted by applic...",
     "url": "https://www.sec.gov/Archives/edgar/data/1517681/000149315226054492/ex4-1.htm",
     "sha256_proof": "6ff3a22e668eddb68cb12c5ba520b904307e8ca8fd076be06872749a15aa2fea"
-  },
-  {
-    "detected_utc": "2026-11-27T19:43:36.102699+00:00",
-    "score": 100,
-    "company": "VisionWave Holdings, Inc.",
-    "ticker": "VWAV",
-    "exchange": "Nasdaq",
-    "industry": "Services-Prepackaged Software",
-    "form": "8-K",
-    "file_date": "2026-11-27",
-    "accession": "0001731122-26-001493",
-    "triggers": [
-      "event of default",
-      "forbearance",
-      "waiver"
-    ],
-    "quote": "...stered direct offering, including common stock, pre-funded warrants, and warrants, with Aegis Capital Corp. (the \u201c Aegis Offering \u201d), and waives any default or Event of Default under the Notes or the transaction documents related thereto arising from the Company\u2019s entry into the Aegis Offering, including any amendments or subsequent registrations related to the Aegis Offering that may occur from time to time, and any sales pursuant to t...",
-    "url": "https://www.sec.gov/Archives/edgar/data/2038439/000173112226001493/e8093_ex10-2.htm",
-    "sha256_proof": "71ca62f6d692c89813b082b9e02e7b908f6a0d86364966b1697cf9fe57d760c1"
-  },
-  {
-    "detected_utc": "2026-11-27T11:52:11.379337+00:00",
-    "score": 100,
-    "company": "StoneX Group Inc.",
-    "ticker": "SNEX",
-    "exchange": "Nasdaq",
-    "industry": "Security & Commodity Brokers, Dealers, Exchanges & Services",
-    "form": "10-K",
-    "file_date": "2026-11-27",
-    "accession": "0000913760-26-000049",
-    "triggers": [
-      "event of default",
-      "forbearance",
-      "waiver",
-      "acceleration"
-    ],
-    "quote": "...e ratio set forth in the documents evidencing the SCS Credit Facility for the fiscal quarter ended September 30, 2026, which such non-compliance constitutes an event of default under such credit facility (the \u201cSCS Default\u201d ). Upon the Effective Date, the cross Event of Default occurring under Section 9.1(f) of the Credit Agreement as a result of the SCS Default shall be deemed waived (such Event of Default shall be referred to herein as...",
-    "url": "https://www.sec.gov/Archives/edgar/data/913760/000091376026000049/ex1024fifthamendandannex_i.htm",
-    "sha256_proof": "03738a6f2bf16b55c6a5e6384029bce70d866574b9336ef9e9f65b86a3bf7476"
   }
 ]
