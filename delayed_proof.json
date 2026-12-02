@@ -1,5 +1,58 @@
 [
   {
+    "detected_utc": "2026-12-01T13:07:42.137575+00:00",
+    "score": 100,
+    "company": "Stratum Holdings Corp.",
+    "ticker": "SRTM",
+    "exchange": "Nasdaq",
+    "industry": "Real Estate Agents & Managers (For Others)",
+    "form": "10-Q",
+    "file_date": "2026-12-01",
+    "accession": "0001437749-26-038491",
+    "triggers": [
+      "going concern",
+      "waiver",
+      "delisting"
+    ],
+    "quote": "...e opinion of management, necessary to provide a fair statement of results for the interim periods presented, which contemplate continuation of the Company as a going concern and realization of assets and satisfaction of liabilities in the normal course of business and do not include any adjustments that might result from the outcome of any uncertainties related to the Company\u2019s going concern assessment. The carrying amounts of assets an...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1879403/000143774926038491/lrhc20260930_10q.htm",
+    "sha256_proof": "871f9162837603517cdc876585c973df2ed859925d91163676d0e192d91e360f"
+  },
+  {
+    "detected_utc": "2026-12-01T13:07:40.596551+00:00",
+    "score": 70,
+    "company": "Iron Horse Acquisition II Corp.",
+    "ticker": "IRHO",
+    "exchange": "Nasdaq",
+    "industry": "Services-Business Services, NEC",
+    "form": "8-K",
+    "file_date": "2026-12-01",
+    "accession": "0001213900-26-125191",
+    "triggers": [
+      "going concern"
+    ],
+    "quote": "... commercialize new platform capabilities on anticipated timelines; (ix) the substantial doubt about each of ELECTRA\u2019s and Iron Horse\u2019s ability to continue as a going concern; (x) ELECTRA\u2019s need for additional financing, and the terms of its outstanding indebtedness, including the obligation to repay its senior secured convertible notes in cash at a premium upon closing; (xi) the ability to recognize the anticipated benefits of the Busin...",
+    "url": "https://www.sec.gov/Archives/edgar/data/2051985/000121390026125191/ea031379001ex99-1.htm",
+    "sha256_proof": "b8cf7c34c2a99798b158ea112ada3a8a1b3740502d57956d8a987a1bead4e551"
+  },
+  {
+    "detected_utc": "2026-12-01T13:07:43.888080+00:00",
+    "score": 45,
+    "company": "Vestis Corp",
+    "ticker": "VSTS",
+    "exchange": "NYSE",
+    "industry": "Wholesale-Miscellaneous Nondurable Goods",
+    "form": "10-K",
+    "file_date": "2026-12-01",
+    "accession": "0001628280-26-076330",
+    "triggers": [
+      "material weakness"
+    ],
+    "quote": "... was maintained in all material respects. Our audit included obtaining an understanding of internal control over financial reporting, assessing the risk that a material weakness exists, testing and evaluating the design and operating effectiveness of internal control based on the assessed risk, and performing such other procedures as we considered necessary in the circumstances. We believe that our audit provides a reasonable basis for ...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1967649/000162828026076330/vsts-20261002.htm",
+    "sha256_proof": "0a21a1239e4fc277d5829f6ba6b8d9f60888d66f01a659f707088dfce677b695"
+  },
+  {
     "detected_utc": "2026-12-01T00:42:54.927818+00:00",
     "score": 100,
     "company": "Cheniere Energy Partners, L.P.",
@@ -683,60 +736,5 @@
     "quote": "...e ratio set forth in the documents evidencing the SCS Credit Facility for the fiscal quarter ended September 30, 2026, which such non-compliance constitutes an event of default under such credit facility (the \u201cSCS Default\u201d ). Upon the Effective Date, the cross Event of Default occurring under Section 9.1(f) of the Credit Agreement as a result of the SCS Default shall be deemed waived (such Event of Default shall be referred to herein as...",
     "url": "https://www.sec.gov/Archives/edgar/data/913760/000091376026000049/ex1024fifthamendandannex_i.htm",
     "sha256_proof": "03738a6f2bf16b55c6a5e6384029bce70d866574b9336ef9e9f65b86a3bf7476"
-  },
-  {
-    "detected_utc": "2026-11-27T16:39:18.420838+00:00",
-    "score": 95,
-    "company": "Picard Medical, Inc.",
-    "ticker": "PMI",
-    "exchange": "NYSE",
-    "industry": "Surgical & Medical Instruments & Apparatus",
-    "form": "8-K",
-    "file_date": "2026-11-27",
-    "accession": "0001437749-26-038355",
-    "triggers": [
-      "going concern",
-      "material weakness"
-    ],
-    "quote": "...fied or modified as to uncertainty, audit scope, or accounting principles, except for an explanatory paragraph regarding the Company\u2019s ability to continue as a going concern in MaloneBailey\u2019s report for the fiscal years ended December 31, 2025 and 2024. During the Company\u2019s two most recent fiscal years ended December 31, 2025 and December 31, 2024, and the subsequent interim period through November 23, 2026, there were no disagreements ...",
-    "url": "https://www.sec.gov/Archives/edgar/data/2030617/000143774926038355/pmi20260831_8k.htm",
-    "sha256_proof": "2fa2794238d792cf2916a1c80418817621e52a7567f0bf1ab23bd6c5916e5d98"
-  },
-  {
-    "detected_utc": "2026-11-27T22:39:27.783381+00:00",
-    "score": 90,
-    "company": "Vivos Therapeutics, Inc.",
-    "ticker": "VVOS",
-    "exchange": "Nasdaq",
-    "industry": "Surgical & Medical Instruments & Apparatus",
-    "form": "8-K",
-    "file_date": "2026-11-27",
-    "accession": "0001493152-26-054507",
-    "triggers": [
-      "going concern",
-      "delisting"
-    ],
-    "quote": "...rsely affects the Company\u2019s business, financial condition and liquidity; (v) the Company does not have sufficient cash to fund its operations and continue as a going concern; and (vi) the other risks described in the Company\u2019s filings with the SEC, including its most recent Annual Report on Form 10-K and Quarterly Reports on Form 10-Q. Forward-looking statements speak only as of the date of this Current Report on Form 8-K, and the Compa...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1716166/000149315226054507/form8-k.htm",
-    "sha256_proof": "64e16b635e34bd9f374d4440518200713888f2df63490a511e210b52a7280ae6"
-  },
-  {
-    "detected_utc": "2026-11-27T21:39:01.924973+00:00",
-    "score": 90,
-    "company": "Legato Merger Corp. IV",
-    "ticker": "LEGO",
-    "exchange": "NYSE",
-    "industry": "Blank Checks",
-    "form": "10-K/A",
-    "file_date": "2026-11-27",
-    "accession": "0001829126-26-012928",
-    "triggers": [
-      "waiver",
-      "material weakness",
-      "acceleration"
-    ],
-    "quote": "...make all principal and interest payments when due if we breach certain covenants that require the maintenance of certain financial ratios or reserves without a waiver or renegotiation of that covenant; \u25cf our immediate payment of all principal and accrued interest, if any, if the debt security is payable on demand; and \u25cf our inability to obtain necessary additional financing if the debt security contains covenants restricting our ability...",
-    "url": "https://www.sec.gov/Archives/edgar/data/2087450/000182912626012928/legatomerger4_10ka.htm",
-    "sha256_proof": "b3dc340e0680f1435ec6667291837877b6335d189fa49945fc96bf904b9ff518"
   }
 ]
