@@ -1,5 +1,42 @@
 [
   {
+    "detected_utc": "2026-12-01T21:27:30.921392+00:00",
+    "score": 100,
+    "company": "MARINEMAX INC",
+    "ticker": "HZO",
+    "exchange": "NYSE",
+    "industry": "Retail-Auto & Home Supply Stores",
+    "form": "8-K",
+    "file_date": "2026-12-01",
+    "accession": "0001193125-26-483675",
+    "triggers": [
+      "event of default",
+      "delisting"
+    ],
+    "quote": "... (i) the consent of the required lenders, the Administrative Agent and the Floor Plan Agent to the Merger, which would otherwise constitute a change in control event of default under the Credit Agreement, (ii) the addition of certain affiliates of Blackstone Infrastructure as \u201cpermitted holders\u201d under the Credit Agreement, which excludes certain affiliates of Blackstone Infrastructure from the group of persons whose acquisition of benef...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1057060/000119312526483675/d194454d8k.htm",
+    "sha256_proof": "970a80645cab0ab995c9b5514bdd719b8f21ed9813e72ce083cd75c0b640258c"
+  },
+  {
+    "detected_utc": "2026-12-01T21:27:32.360081+00:00",
+    "score": 100,
+    "company": "Aedis Energy Inc.",
+    "ticker": "ALCE",
+    "exchange": null,
+    "industry": "Electric & Other Services Combined",
+    "form": "10-Q",
+    "file_date": "2026-12-01",
+    "accession": "0001437749-26-038558",
+    "triggers": [
+      "forbearance",
+      "going concern",
+      "waiver"
+    ],
+    "quote": "...as they come due and comply with the covenants in the agreements governing our indebtedness or, if it fails to do so, to (i) negotiate and obtain waivers of or forbearances with respect to any defaults that occur with respect to indebtedness, (ii) amend, replace, refinance, or restructure any or all of the agreements governing the Company\u2019s indebtedness, and/or (iii) otherwise secure additional capital. However, the Company cannot provi...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1883984/000143774926038558/alce20260930_10q.htm",
+    "sha256_proof": "2e9b3ebc1610a07ba5a3ea8ed4eef6b9bfd86899492092db2336ed99445702bb"
+  },
+  {
     "detected_utc": "2026-12-01T13:07:42.137575+00:00",
     "score": 100,
     "company": "Stratum Holdings Corp.",
@@ -68,6 +105,23 @@
     "quote": "... commercialize new platform capabilities on anticipated timelines; (ix) the substantial doubt about each of ELECTRA\u2019s and Iron Horse\u2019s ability to continue as a going concern; (x) ELECTRA\u2019s need for additional financing, and the terms of its outstanding indebtedness, including the obligation to repay its senior secured convertible notes in cash at a premium upon closing; (xi) the ability to recognize the anticipated benefits of the Busin...",
     "url": "https://www.sec.gov/Archives/edgar/data/2051985/000121390026125191/ea031379001ex99-1.htm",
     "sha256_proof": "b8cf7c34c2a99798b158ea112ada3a8a1b3740502d57956d8a987a1bead4e551"
+  },
+  {
+    "detected_utc": "2026-12-01T21:27:35.696016+00:00",
+    "score": 65,
+    "company": "HEALTHEQUITY, INC.",
+    "ticker": "HQY",
+    "exchange": "Nasdaq",
+    "industry": "Services-Business Services, NEC",
+    "form": "10-Q",
+    "file_date": "2026-12-01",
+    "accession": "0001428336-26-000049",
+    "triggers": [
+      "event of default"
+    ],
+    "quote": "...31, 2026 and for the period then ended. -14- Table of Contents The repayment obligation under the Credit Agreement may be accelerated upon the occurrence of an event of default thereunder, including, among other things, failure to pay principal, interest or fees on a timely basis, material inaccuracy of any representation or warranty, failure to comply with covenants, cross-default to other material debt, material judgments, change of c...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1428336/000142833626000049/hqy-20261031.htm",
+    "sha256_proof": "479180943b44b9f1623d47d82fe04b20771b21a1ded9c2a414fc6c8f808a6003"
   },
   {
     "detected_utc": "2026-12-01T13:07:43.888080+00:00",
@@ -673,63 +727,5 @@
     "quote": "... was maintained in all material respects. Our audit included obtaining an understanding of internal control over financial reporting, assessing the risk that a material weakness exists, testing and evaluating the design and operating effectiveness of internal control based on the assessed risk, and performing such other procedures as we considered necessary in the circumstances. We believe that our audit provides a reasonable basis for ...",
     "url": "https://www.sec.gov/Archives/edgar/data/866706/000110465926132741/ese-20260930x10k.htm",
     "sha256_proof": "f0d5a20070131530b9d6a4d5bcff02ceda40ee5d39ad17124c216925f5a97890"
-  },
-  {
-    "detected_utc": "2026-11-30T11:56:08.884316+00:00",
-    "score": 100,
-    "company": "Flyte Aviation, Inc.",
-    "ticker": "VJET",
-    "exchange": "NYSE",
-    "industry": "Surgical & Medical Instruments & Apparatus",
-    "form": "8-K",
-    "file_date": "2026-11-27",
-    "accession": "0001437749-26-038392",
-    "triggers": [
-      "event of default",
-      "acceleration"
-    ],
-    "quote": "...ecome immediately due and payable at the closing of such transaction and shall be paid out of the proceeds thereof. Failure to make such payment when due is an Event of Default under the Restated Note. 3. LATE PAYMENT STRUCTURE; EVENTS OF DEFAULT The Parties intend that this Section 3 and Sections 2 through 6 of the Restated Note constitute the notice and cure provisions for missed payments contemplated by the Parties. Accordingly, the ...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1716621/000143774926038392/ex_1051522.htm",
-    "sha256_proof": "6e70dc56162f05d34b82d269dc5ae2b906d091b583e1fe111be9fdb21f690bf4"
-  },
-  {
-    "detected_utc": "2026-11-28T00:35:33.289099+00:00",
-    "score": 100,
-    "company": "XFLH Capital Corp",
-    "ticker": "XFLH",
-    "exchange": "NYSE",
-    "industry": "Blank Checks",
-    "form": "10-K",
-    "file_date": "2026-11-27",
-    "accession": "0001185185-26-005654",
-    "triggers": [
-      "going concern",
-      "waiver",
-      "acceleration",
-      "delisting"
-    ],
-    "quote": "...rom unaffiliated parties necessary to fund our expenses. Any such event in the future may negatively impact the analysis regarding our ability to continue as a going concern at such time. We believe that, upon the closing of the initial public offering, the funds available to us outside of the trust account, will be sufficient to allow us to operate for at least the next 15 months; however, we cannot assure you that our estimate is accu...",
-    "url": "https://www.sec.gov/Archives/edgar/data/2088103/000118518526005654/xflh10k083126.htm",
-    "sha256_proof": "ff4f29b66fc3575e85b51de8344c686e29173abdced25bd8b24dd6e70db73c94"
-  },
-  {
-    "detected_utc": "2026-11-27T21:38:58.894194+00:00",
-    "score": 100,
-    "company": "Propanc Biopharma, Inc.",
-    "ticker": "PPCB",
-    "exchange": "Nasdaq",
-    "industry": "Pharmaceutical Preparations",
-    "form": "8-K",
-    "file_date": "2026-11-27",
-    "accession": "0001493152-26-054492",
-    "triggers": [
-      "event of default",
-      "waiver",
-      "acceleration",
-      "delisting"
-    ],
-    "quote": "...red to pay the full Minimum Interest Amount in equal payments during the term of this Note. (c) From and after the occurrence and during the continuance of any Event of Default, the Note shall accrue interest, in lieu of interest at the Interest Rate, at a rate per annum equal to eighteen percent (18%) (the \u201c Default Interest \u201d), provided , however , that in no event shall the Default Interest exceed the maximum rate permitted by applic...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1517681/000149315226054492/ex4-1.htm",
-    "sha256_proof": "6ff3a22e668eddb68cb12c5ba520b904307e8ca8fd076be06872749a15aa2fea"
   }
 ]
