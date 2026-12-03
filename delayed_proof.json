@@ -1,5 +1,26 @@
 [
   {
+    "detected_utc": "2026-12-02T21:31:48.766361+00:00",
+    "score": 100,
+    "company": "Southwest Gas Holdings, Inc.",
+    "ticker": "SWX",
+    "exchange": "NYSE",
+    "industry": "Natural Gas Transmisison & Distribution",
+    "form": "8-K",
+    "file_date": "2026-12-02",
+    "accession": "0001193125-26-485260",
+    "triggers": [
+      "event of default",
+      "forbearance",
+      "waiver",
+      "acceleration",
+      "delisting"
+    ],
+    "quote": "...tion, association, company, joint stock company or business trust. \u201c Default \u201d means any event that is, or after notice or passage of time or both would be, an Event of Default. \u201c DTC \u201d means The Depository Trust Company, its nominees and their respective successors and assigns. \u201c Exchange Act \u201d means the Securities Exchange Act of 1934, as amended, and the rules and regulations promulgated by the SEC thereunder. \u201c GAAP \u201d means generall...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1692115/000119312526485260/d97465dex41.htm",
+    "sha256_proof": "6a4e46756304aec21ede191ff9589015bb6fd5c1800e7d6cbdaa9d642c600f03"
+  },
+  {
     "detected_utc": "2026-12-02T13:00:04.848197+00:00",
     "score": 90,
     "company": "EXICURE, INC.",
@@ -18,6 +39,24 @@
     "sha256_proof": "ef67c1bb165beb0a1b0613f452f0132cddfd24b7a3b5b7636333f5625b00edfb"
   },
   {
+    "detected_utc": "2026-12-02T21:31:57.782614+00:00",
+    "score": 85,
+    "company": "RGC RESOURCES INC",
+    "ticker": "RGCO",
+    "exchange": "Nasdaq",
+    "industry": "Natural Gas Transmisison & Distribution",
+    "form": "10-K",
+    "file_date": "2026-12-02",
+    "accession": "0001437749-26-038672",
+    "triggers": [
+      "event of default",
+      "acceleration"
+    ],
+    "quote": "...nts. The Company's long-term debt obligations and bank line-of-credit contain financial covenants. Noncompliance with any of these covenants could result in an event of default which, if not cured or waived, could accelerate payment on outstanding debt obligations or cause prepayment penalties. In such an event, the Company may not be able to refinance or repay all of its indebtedness, pay dividends or have sufficient liquidity to meet ...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1069533/000143774926038672/rgco20260930_10k.htm",
+    "sha256_proof": "b1d0a1936d58e2a725b69bdf84b42fac434881f37ef5c91a12412926b4f4d337"
+  },
+  {
     "detected_utc": "2026-12-02T15:18:31.948044+00:00",
     "score": 70,
     "company": "SOBR Safe, Inc.",
@@ -34,6 +73,41 @@
     "quote": "...ope or accounting principles, except that the report included an explanatory paragraph regarding substantial doubt about the Company\u2019s ability to continue as a going concern. During the Company\u2019s two most recent fiscal years and the subsequent period from January 1, 2026 through November 30, 2026, there were (i) no disagreements (as defined in Item 304(a)(1)(iv) of Regulation S-K and the related instructions thereto) with Haynie on any ...",
     "url": "https://www.sec.gov/Archives/edgar/data/1425627/000147793226007363/sobr_8k.htm",
     "sha256_proof": "ac531d4f58e0cbcfec3b149f05581414772efbda21086c52908540b24cb01037"
+  },
+  {
+    "detected_utc": "2026-12-02T21:31:54.728015+00:00",
+    "score": 65,
+    "company": "Blue Bird Corp",
+    "ticker": "BLBD",
+    "exchange": "Nasdaq",
+    "industry": "Truck & Bus Bodies",
+    "form": "10-K",
+    "file_date": "2026-12-02",
+    "accession": "0001589526-26-000070",
+    "triggers": [
+      "event of default"
+    ],
+    "quote": "...date Letter or as otherwise agreed in writing by the Borrower. (ii) Since September 27, 2025, there has not been a Material Adverse Effect; (iii) No Default or Event of Default shall have occurred and be continuing on the date hereof, both immediately before and after giving effect to the Loans to be made, and any Letters of Credit to be issued, on the date hereof; (iv) Each of the representations and warranties contained in Section 5 a...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1589526/000158952626000070/a2026ex44secondamendmentto.htm",
+    "sha256_proof": "8d2898bfaf60ce3acf691e4c9da3b84eea4ea3ff213883c2ef659dfd9174395d"
+  },
+  {
+    "detected_utc": "2026-12-02T21:31:52.124180+00:00",
+    "score": 60,
+    "company": "Kinetic Seas Inc.",
+    "ticker": "KSEZ",
+    "exchange": "OTC",
+    "industry": "Blank Checks",
+    "form": "10-Q",
+    "file_date": "2026-12-02",
+    "accession": "0001683168-26-009237",
+    "triggers": [
+      "going concern",
+      "material weakness"
+    ],
+    "quote": "...e fiscal year ended December 31, 2024 as filed with the SEC on April 24, 2025, that are of significance, or potential significance, to the Company. 13 NOTE 3 \u2013 GOING CONCERN The accompanying unaudited financial statements have been prepared assuming that Kinetic Seas Incorporated (the \u201cCompany\u201d) will continue as a going concern. As of September 30, 2026, the Company reported an accumulated deficit of $ 12,705,937 , a working capital def...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1945619/000168316826009237/kinetic_i10q-093026.htm",
+    "sha256_proof": "65a5dfcbb043a22271283d39b39c83cf53cc67588497661507a5f3ebdf4fa40a"
   },
   {
     "detected_utc": "2026-12-02T19:26:58.547739+00:00",
@@ -663,74 +737,5 @@
     "quote": "...y. Ann, how long does one\u2019s cash last under the current forecast, and how will you address the December 2026 note maturity? As well as how are you managing the going concern risk? 03:36 Ann Anthony Thanks, Kevin, and good morning, everyone. As Richard noted, One Nuclear is a pre-revenue independent power developer. As such, our financial results primarily reflect overhead and development costs, in addition to one-time transaction costs....",
     "url": "https://www.sec.gov/Archives/edgar/data/1846416/000149315226054663/ex99-1.htm",
     "sha256_proof": "024c17cdff3a39d131a291ea1b248669303c7ad88a851263d894437eae873c84"
-  },
-  {
-    "detected_utc": "2026-11-30T15:45:47.928596+00:00",
-    "score": 70,
-    "company": "Cycurion, Inc.",
-    "ticker": "CYCU",
-    "exchange": "Nasdaq",
-    "industry": "Services-Computer Programming Services",
-    "form": "8-K",
-    "file_date": "2026-11-30",
-    "accession": "0001628280-26-076142",
-    "triggers": [
-      "going concern"
-    ],
-    "quote": "...7.8 million in cash in operations during the first nine months of 2026. As our Form 10-Q explains, substantial doubt remains about our ability to continue as a going concern. We made progress in the third quarter of 2026. \u2022 Revenue grew 40% to $5.4 million, ahead of the Wall Street consensus estimate. \u2022 Gross margin jumped to 36%, up from 7% a year ago. \u2022 Gross profit was more than seven times the prior-year quarter's gross profit. \u2022 Op...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1868419/000162828026076142/exhibit991nov302026pressre.htm",
-    "sha256_proof": "3c91b54281ed5b529a77c6a7c46812464dcba9f52e10d1b763ef4cd43db90fa1"
-  },
-  {
-    "detected_utc": "2026-11-30T14:37:03.527508+00:00",
-    "score": 70,
-    "company": "FF EAI Robotics Ecosystem Inc.",
-    "ticker": "FFR",
-    "exchange": "Nasdaq",
-    "industry": "Finance Services",
-    "form": "8-K",
-    "file_date": "2026-11-30",
-    "accession": "0001493152-26-054587",
-    "triggers": [
-      "going concern"
-    ],
-    "quote": "...rate and operate the acquired business, commercialize its robotics technologies, achieve its business objectives, obtain additional financing and continue as a going concern, maintain compliance with Nasdaq listing requirements, compete effectively, manage its liquidity position and execute its strategic transition. Additional risks and uncertainties are described in FFR\u2019s filings with the U.S. Securities and Exchange Commission, includ...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1460702/000149315226054587/ex99-1.htm",
-    "sha256_proof": "451381154fb8fb7a9ca0147502405838f79637bf8aa0c07c65c437d4032a5e85"
-  },
-  {
-    "detected_utc": "2026-11-30T13:08:22.644616+00:00",
-    "score": 70,
-    "company": "Genprex, Inc.",
-    "ticker": "GNPX",
-    "exchange": "Nasdaq",
-    "industry": "Pharmaceutical Preparations",
-    "form": "8-K",
-    "file_date": "2026-11-30",
-    "accession": "0001437749-26-038407",
-    "triggers": [
-      "going concern"
-    ],
-    "quote": "... financial status, including Genprex\u2019s ability to maintain compliance with the continued listing requirements of The Nasdaq Capital Market and to continue as a going concern and to obtain capital to meet its long-term liquidity needs on acceptable terms, or at all; Genprex\u2019s commercial and strategic partnerships, including those with its third party vendors, suppliers and manufacturers and their ability to successfully perform and scale...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1595248/000143774926038407/gnpx20261124_8k.htm",
-    "sha256_proof": "1d8390ca3e603b7f044d6697e5f4a7a1338065d6d4a5990d06048707620d4ffa"
-  },
-  {
-    "detected_utc": "2026-11-30T11:56:15.052738+00:00",
-    "score": 60,
-    "company": "Livento Group, Inc.",
-    "ticker": "UNLISTED",
-    "exchange": "OTC/Private",
-    "industry": "Services-Prepackaged Software",
-    "form": "10-Q",
-    "file_date": "2026-11-30",
-    "accession": "0001493152-26-054542",
-    "triggers": [
-      "going concern",
-      "material weakness"
-    ],
-    "quote": "...ther professional services. The engagement of such services is costly, and we are likely to incur losses that may adversely affect our ability to continue as a going concern. Additionally, the Sarbanes-Oxley Act of 2002 requires, among other things, that we design, implement, and maintain adequate internal controls and procedures over financial reporting. The costs of complying with the Sarbanes-Oxley Act may make it difficult for us to...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1593549/000149315226054542/form10-q.htm",
-    "sha256_proof": "328cbb1f889265a6956f0a213a77681b6ac81c73da57ea0f82f8cf1d96b75814"
   }
 ]
