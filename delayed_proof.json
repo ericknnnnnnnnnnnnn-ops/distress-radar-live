@@ -18,6 +18,24 @@
     "sha256_proof": "ef67c1bb165beb0a1b0613f452f0132cddfd24b7a3b5b7636333f5625b00edfb"
   },
   {
+    "detected_utc": "2026-12-02T15:18:31.948044+00:00",
+    "score": 70,
+    "company": "SOBR Safe, Inc.",
+    "ticker": "SOBR",
+    "exchange": "OTC",
+    "industry": "Periodicals: Publishing or  Publishing & Printing",
+    "form": "8-K",
+    "file_date": "2026-12-02",
+    "accession": "0001477932-26-007363",
+    "triggers": [
+      "going concern",
+      "delisting"
+    ],
+    "quote": "...ope or accounting principles, except that the report included an explanatory paragraph regarding substantial doubt about the Company\u2019s ability to continue as a going concern. During the Company\u2019s two most recent fiscal years and the subsequent period from January 1, 2026 through November 30, 2026, there were (i) no disagreements (as defined in Item 304(a)(1)(iv) of Regulation S-K and the related instructions thereto) with Haynie on any ...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1425627/000147793226007363/sobr_8k.htm",
+    "sha256_proof": "ac531d4f58e0cbcfec3b149f05581414772efbda21086c52908540b24cb01037"
+  },
+  {
     "detected_utc": "2026-12-02T13:00:06.287907+00:00",
     "score": 50,
     "company": "LUDWIG ENTERPRISES, INC.",
@@ -713,22 +731,5 @@
     "quote": "...tion period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610 Item 3.01. Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. As previously disclosed, on October 16, 2026, Atlantic American Corporation (the \u201cCompany\u201d) received a Staff Delisting Determination (the \u201cStaff Determination\u201d) from The Nasdaq Stock Market...",
     "url": "https://www.sec.gov/Archives/edgar/data/8177/000114036126046110/ef20086773_8k.htm",
     "sha256_proof": "b483a2e3a83b7357cc3590eae3c13c3c2d81057a9c994bbe901bef7ca9980ce3"
-  },
-  {
-    "detected_utc": "2026-11-30T21:22:05.973480+00:00",
-    "score": 55,
-    "company": "AQUABOUNTY TECHNOLOGIES INC",
-    "ticker": "AQB",
-    "exchange": "Nasdaq",
-    "industry": "Fishing, Hunting and Trapping",
-    "form": "8-K",
-    "file_date": "2026-11-30",
-    "accession": "0001603978-26-000119",
-    "triggers": [
-      "delisting"
-    ],
-    "quote": "...tion period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. o Item 3.01. Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On November 25, 2026, AquaBounty Technologies, Inc. (the \"Company\") received a letter from the Listing Qualifications Department of The Nasdaq Stock Market LLC (\"Nasdaq\") notifying the Comp...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1603978/000160397826000119/aqb-20261125x8k.htm",
-    "sha256_proof": "9eb1cb05c7420155260ed714ab803fa931d8b24012f0806d19eaceda5951fb8c"
   }
 ]
