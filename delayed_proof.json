@@ -1,5 +1,65 @@
 [
   {
+    "detected_utc": "2026-12-02T23:36:17.439324+00:00",
+    "score": 100,
+    "company": "Net Power Inc.",
+    "ticker": "NPWR",
+    "exchange": "NYSE",
+    "industry": "Electrical Industrial Apparatus",
+    "form": "8-K",
+    "file_date": "2026-12-02",
+    "accession": "0001104659-26-133820",
+    "triggers": [
+      "event of default",
+      "delisting"
+    ],
+    "quote": "... obligations under the rules of the Securities and Exchange Commission (the \u201cSEC\u201d), and the Company believes that the Notice does not conflict with or cause an event of default under any of the Company\u2019s material agreements. Under Section 802.01C, the Company has six months following its receipt of the Notice to regain compliance with the Price Criteria. The Company can regain compliance at any time during that period if, on the last tr...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1845437/000110465926133820/tm2631054d1_8k.htm",
+    "sha256_proof": "ea639f8c57ffa0392fe4df0b284bd81e7e0c4b5b529142f54c535559b3c7420d"
+  },
+  {
+    "detected_utc": "2026-12-02T23:36:26.426051+00:00",
+    "score": 100,
+    "company": "Golub Capital Private Income Fund S",
+    "ticker": "UNLISTED",
+    "exchange": "OTC/Private",
+    "industry": "",
+    "form": "10-K",
+    "file_date": "2026-12-02",
+    "accession": "0002082557-26-000081",
+    "triggers": [
+      "chapter 11",
+      "event of default",
+      "waiver",
+      "material weakness",
+      "acceleration"
+    ],
+    "quote": "...itors or shareholders. We could be required to defend allegations of lender liability from time to time. Loans to companies operating in workout modes or under Chapter 11 of the U.S. Bankruptcy Code are, in certain circumstances, subject to certain potential liabilities that could exceed the amount of such loan purchased by us. Under common law principles that in some cases form the basis for lender liability claims, if a lender or bond...",
+    "url": "https://www.sec.gov/Archives/edgar/data/2082557/000208255726000081/gpifs-20260930.htm",
+    "sha256_proof": "a4f7111c50da1d8942c70afe0e7548f9adf29ce5d4d276131b35e82811cf39c1"
+  },
+  {
+    "detected_utc": "2026-12-02T23:36:27.534243+00:00",
+    "score": 100,
+    "company": "Golub Capital Private Income Fund I",
+    "ticker": "UNLISTED",
+    "exchange": "OTC/Private",
+    "industry": "",
+    "form": "10-K",
+    "file_date": "2026-12-02",
+    "accession": "0002082559-26-000107",
+    "triggers": [
+      "chapter 11",
+      "event of default",
+      "waiver",
+      "material weakness",
+      "acceleration"
+    ],
+    "quote": "...itors or shareholders. We could be required to defend allegations of lender liability from time to time. Loans to companies operating in workout modes or under Chapter 11 of the U.S. Bankruptcy Code are, in certain circumstances, subject to certain potential liabilities that could exceed the amount of such loan purchased by us. Under common law principles that in some cases form the basis for lender liability claims, if a lender or bond...",
+    "url": "https://www.sec.gov/Archives/edgar/data/2082559/000208255926000107/gpifi-20260930.htm",
+    "sha256_proof": "d5302658fba0e9821e5ca2c91a1503fb45c746a6644a7d71986a40f62bf1bbcd"
+  },
+  {
     "detected_utc": "2026-12-02T21:31:48.766361+00:00",
     "score": 100,
     "company": "Southwest Gas Holdings, Inc.",
@@ -55,6 +115,24 @@
     "quote": "...nts. The Company's long-term debt obligations and bank line-of-credit contain financial covenants. Noncompliance with any of these covenants could result in an event of default which, if not cured or waived, could accelerate payment on outstanding debt obligations or cause prepayment penalties. In such an event, the Company may not be able to refinance or repay all of its indebtedness, pay dividends or have sufficient liquidity to meet ...",
     "url": "https://www.sec.gov/Archives/edgar/data/1069533/000143774926038672/rgco20260930_10k.htm",
     "sha256_proof": "b1d0a1936d58e2a725b69bdf84b42fac434881f37ef5c91a12412926b4f4d337"
+  },
+  {
+    "detected_utc": "2026-12-02T23:36:18.108421+00:00",
+    "score": 80,
+    "company": "NEXTNRG, INC.",
+    "ticker": "NXXT",
+    "exchange": "OTC",
+    "industry": "Retail-Auto Dealers & Gasoline Stations",
+    "form": "8-K",
+    "file_date": "2026-12-02",
+    "accession": "0001493152-26-055068",
+    "triggers": [
+      "event of default",
+      "delisting"
+    ],
+    "quote": "...ailure to register or list any securities, a failure to agree on the Pilot Site (as defined in the Contribution Agreement), any breach of any agreement, or any event of default; provided that nothing in this Section 8(c) limits Section 8(d). (d) Cancellation Under Contribution Agreement. Shares of Series E Preferred Stock issued under the Contribution Agreement or any definitive agreement entered into upon exercise of the Additional Tur...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1817004/000149315226055068/ex3-1.htm",
+    "sha256_proof": "27f84385ff426bca2f77c3a06a6cf35f185f4f6335ea0a864d90ffa81bed7559"
   },
   {
     "detected_utc": "2026-12-02T15:18:31.948044+00:00",
@@ -669,73 +747,5 @@
     "quote": "...0-K, 20-F, 11-K, 10-Q, 10-D, N-CEN, N-CSR, or the transition report or portion thereof, could not be filed within the prescribed time period. The registrant is unable to file its Annual Report on Form 10-K for the fiscal year ended August 31, 2026, within the prescribed time period without unreasonable effort or expense because the registrant requires additional time to complete its financial statements and prepare the Annual Report on ...",
     "url": "https://www.sec.gov/Archives/edgar/data/2107170/000210717026000002/oxo_nt10k_2026.htm",
     "sha256_proof": "695404ea2c9b3560f99ad606d74dd8a2ac4f07a69c70d1e9c49b893622907413"
-  },
-  {
-    "detected_utc": "2026-11-30T22:37:31.486757+00:00",
-    "score": 70,
-    "company": "BriaCell Therapeutics Corp.",
-    "ticker": "BCTX",
-    "exchange": "Nasdaq",
-    "industry": "Pharmaceutical Preparations",
-    "form": "8-K",
-    "file_date": "2026-11-30",
-    "accession": "0001493152-26-054694",
-    "triggers": [
-      "going concern"
-    ],
-    "quote": "...irements. We believe that the audit evidence we have obtained is sufficient and appropriate to provide a basis for our opinion. Material Uncertainty Related to Going Concern We draw attention to Note 1 in the consolidated financial statements, which indicates that the Company incurred losses since incorporation, is currently in the pre-clinical research stage and has not commenced commercial operations. The Company expects to incur furt...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1610820/000149315226054694/ex99-1.htm",
-    "sha256_proof": "47ea4002fe79def0f02ef6bb6d3b0a34f1492e962a70dfa1948295c1ecde5288"
-  },
-  {
-    "detected_utc": "2026-11-30T22:37:32.003960+00:00",
-    "score": 70,
-    "company": "Algorhythm Holdings, Inc.",
-    "ticker": "RIME",
-    "exchange": "Nasdaq",
-    "industry": "Services-Computer Integrated Systems Design",
-    "form": "8-K/A",
-    "file_date": "2026-11-30",
-    "accession": "0001493152-26-054681",
-    "triggers": [
-      "going concern"
-    ],
-    "quote": "...2025 in accordance with accounting principles generally accepted in the United States of America. Substantial Doubt About the Entity\u2019s Ability to Continue as a Going Concern The accompanying financial statements have been prepared assuming that the Company will continue as a going concern. As discussed in Note 2 to the financial statements, the Company has suffered a net loss from operations and negative cash flows from operations which...",
-    "url": "https://www.sec.gov/Archives/edgar/data/923601/000149315226054681/ex99-1.htm",
-    "sha256_proof": "f584034295b23d9d947c560625445c6bb8fc8ec75ee58510cf27b51d554d209b"
-  },
-  {
-    "detected_utc": "2026-11-30T22:37:33.151477+00:00",
-    "score": 70,
-    "company": "Medicus Pharma Ltd.",
-    "ticker": "MDCX",
-    "exchange": "Nasdaq",
-    "industry": "Pharmaceutical Preparations",
-    "form": "8-K",
-    "file_date": "2026-11-30",
-    "accession": "0001062993-26-006335",
-    "triggers": [
-      "going concern"
-    ],
-    "quote": "...contained a separate paragraph stating that \"The accompanying consolidated financial statements have been prepared assuming that the Company will continue as a going concern. As discussed in Note 1 to the consolidated financial statements, the Company has incurred significant operating losses and cash outflows from operating activities that raise substantial doubt about its ability to continue as a going concern. Management's plans in r...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1997296/000106299326006335/form8k.htm",
-    "sha256_proof": "9e1ec422a0e2de7339ade349c1bc72c48dd4dcd1690d77f32ec77f4159e2986e"
-  },
-  {
-    "detected_utc": "2026-11-30T22:37:33.863617+00:00",
-    "score": 70,
-    "company": "ONE Nuclear Energy Inc.",
-    "ticker": "ONEN",
-    "exchange": "Nasdaq",
-    "industry": "Electric Services",
-    "form": "8-K",
-    "file_date": "2026-11-30",
-    "accession": "0001493152-26-054663",
-    "triggers": [
-      "going concern"
-    ],
-    "quote": "...y. Ann, how long does one\u2019s cash last under the current forecast, and how will you address the December 2026 note maturity? As well as how are you managing the going concern risk? 03:36 Ann Anthony Thanks, Kevin, and good morning, everyone. As Richard noted, One Nuclear is a pre-revenue independent power developer. As such, our financial results primarily reflect overhead and development costs, in addition to one-time transaction costs....",
-    "url": "https://www.sec.gov/Archives/edgar/data/1846416/000149315226054663/ex99-1.htm",
-    "sha256_proof": "024c17cdff3a39d131a291ea1b248669303c7ad88a851263d894437eae873c84"
   }
 ]
