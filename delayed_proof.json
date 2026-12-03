@@ -1,5 +1,40 @@
 [
   {
+    "detected_utc": "2026-12-02T13:00:04.848197+00:00",
+    "score": 90,
+    "company": "EXICURE, INC.",
+    "ticker": "XCUR",
+    "exchange": "Nasdaq",
+    "industry": "Pharmaceutical Preparations",
+    "form": "8-K",
+    "file_date": "2026-12-02",
+    "accession": "0001193125-26-484116",
+    "triggers": [
+      "going concern",
+      "delisting"
+    ],
+    "quote": "...hat continued operating losses prevent the Company from evidencing compliance in its next periodic report, the Company\u2019s liquidity and ability to continue as a going concern, and the Company\u2019s ability to maintain the listing of its common stock on Nasdaq, as well as the risks described under \u201c Risk Factors \u201d in the Company\u2019s Annual Report on Form 10-K for the year ended December 31, 2025, filed with the U.S. Securities and Exchange Comm...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1698530/000119312526484116/xcur-ex99_1.htm",
+    "sha256_proof": "ef67c1bb165beb0a1b0613f452f0132cddfd24b7a3b5b7636333f5625b00edfb"
+  },
+  {
+    "detected_utc": "2026-12-02T13:00:06.287907+00:00",
+    "score": 50,
+    "company": "LUDWIG ENTERPRISES, INC.",
+    "ticker": "UNLISTED",
+    "exchange": "OTC/Private",
+    "industry": "Services-Medical Laboratories",
+    "form": "8-K",
+    "file_date": "2026-12-02",
+    "accession": "0001960262-26-000015",
+    "triggers": [
+      "going concern"
+    ],
+    "quote": "...y; June 1, 2027, or 30 days after the director leaves the Board, subject to delay if making the payment would jeopardize the Company\u2019s ability to continue as a going concern, as reasonably determined by the Board (except for a payment due upon or after a change in control). Item 9.01. Financial Statements and Exhibits. (d) Exhibits. Exhibit No. Description 104 Cover Page Interactive Data File (embedded within the Inline XBRL document) S...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1960262/000196026226000015/ludg-20261123.htm",
+    "sha256_proof": "f35885f6693669a2561e58e73be75a6a3049cc807e83fb973d325021b3cf1b98"
+  },
+  {
     "detected_utc": "2026-12-01T21:27:30.921392+00:00",
     "score": 100,
     "company": "MARINEMAX INC",
@@ -695,39 +730,5 @@
     "quote": "...tion period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. o Item 3.01. Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On November 25, 2026, AquaBounty Technologies, Inc. (the \"Company\") received a letter from the Listing Qualifications Department of The Nasdaq Stock Market LLC (\"Nasdaq\") notifying the Comp...",
     "url": "https://www.sec.gov/Archives/edgar/data/1603978/000160397826000119/aqb-20261125x8k.htm",
     "sha256_proof": "9eb1cb05c7420155260ed714ab803fa931d8b24012f0806d19eaceda5951fb8c"
-  },
-  {
-    "detected_utc": "2026-11-30T21:22:06.730628+00:00",
-    "score": 55,
-    "company": "FibroBiologics, Inc.",
-    "ticker": "FBLG",
-    "exchange": "Nasdaq",
-    "industry": "Pharmaceutical Preparations",
-    "form": "8-K",
-    "file_date": "2026-11-30",
-    "accession": "0001193125-26-482057",
-    "triggers": [
-      "delisting"
-    ],
-    "quote": "...ull text of the SPA and Warrant attached hereto as Exhibit 10.1 and Exhibit 4.1, respectively, which are incorporated herein by references. Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On November 23, 2026, the Company received a Staff Determination letter (the \u201cStaff Determination\u201d) from the Listing Qualifications Department of The Nasdaq Stock Market LLC (\u201cNasdaq\u201d) noti...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1958777/000119312526482057/fblg-20261123.htm",
-    "sha256_proof": "da21215d5f0bea07a1b884989538454b00cb6d5b184298e5ecddda3f556d57a1"
-  },
-  {
-    "detected_utc": "2026-11-30T13:08:23.949064+00:00",
-    "score": 55,
-    "company": "Abacus Global Management, Inc.",
-    "ticker": "ABX",
-    "exchange": "NYSE",
-    "industry": "Investment Advice",
-    "form": "8-K",
-    "file_date": "2026-11-30",
-    "accession": "0001628280-26-076124",
-    "triggers": [
-      "delisting"
-    ],
-    "quote": "...ition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. o Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing As previously disclosed in a Form 12b-25 Notification of Late Filing (the \u201cForm 12b-25\u201d) filed by Abacus Global Management, Inc. (the \u201cCompany\u201d) on November 17, 2026, the Company is delayed ...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1814287/000162828026076124/abl-20261125.htm",
-    "sha256_proof": "5faa170e4ef7b3898484553aa8bb4433f8a278dbb9c845baaf4766f6a3629cf5"
   }
 ]
