@@ -36,6 +36,24 @@
     "sha256_proof": "ac531d4f58e0cbcfec3b149f05581414772efbda21086c52908540b24cb01037"
   },
   {
+    "detected_utc": "2026-12-02T19:26:58.547739+00:00",
+    "score": 60,
+    "company": "ACRO BIOMEDICAL CO., LTD.",
+    "ticker": "UNLISTED",
+    "exchange": "OTC/Private",
+    "industry": "Services-Amusement & Recreation Services",
+    "form": "10-Q",
+    "file_date": "2026-12-02",
+    "accession": "0001640334-26-001890",
+    "triggers": [
+      "going concern",
+      "material weakness"
+    ],
+    "quote": "...e the future adoption of any such pronouncements may be expected to cause a material impact on the Company\u2019s financial statements. 9 Table of Contents NOTE 3 \u2013 GOING CONCERN The accompanying financial statements have been prepared assuming that the Company will continue as a going concern, which contemplates the realization of assets and the liquidation of liabilities in the normal course of business. The Company had minimal cash at Sep...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1622996/000164033426001890/acbm_10q.htm",
+    "sha256_proof": "01d9fcc96cda9fddfdcc59ca44afb3d2e3d8562b019e13960969a4a15927fa70"
+  },
+  {
     "detected_utc": "2026-12-02T13:00:06.287907+00:00",
     "score": 50,
     "company": "LUDWIG ENTERPRISES, INC.",
@@ -714,22 +732,5 @@
     "quote": "...ther professional services. The engagement of such services is costly, and we are likely to incur losses that may adversely affect our ability to continue as a going concern. Additionally, the Sarbanes-Oxley Act of 2002 requires, among other things, that we design, implement, and maintain adequate internal controls and procedures over financial reporting. The costs of complying with the Sarbanes-Oxley Act may make it difficult for us to...",
     "url": "https://www.sec.gov/Archives/edgar/data/1593549/000149315226054542/form10-q.htm",
     "sha256_proof": "328cbb1f889265a6956f0a213a77681b6ac81c73da57ea0f82f8cf1d96b75814"
-  },
-  {
-    "detected_utc": "2026-12-01T00:42:56.459739+00:00",
-    "score": 55,
-    "company": "ATLANTIC AMERICAN CORP",
-    "ticker": "AAME",
-    "exchange": "Nasdaq",
-    "industry": "Life Insurance",
-    "form": "8-K",
-    "file_date": "2026-11-30",
-    "accession": "0001140361-26-046110",
-    "triggers": [
-      "delisting"
-    ],
-    "quote": "...tion period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610 Item 3.01. Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. As previously disclosed, on October 16, 2026, Atlantic American Corporation (the \u201cCompany\u201d) received a Staff Delisting Determination (the \u201cStaff Determination\u201d) from The Nasdaq Stock Market...",
-    "url": "https://www.sec.gov/Archives/edgar/data/8177/000114036126046110/ef20086773_8k.htm",
-    "sha256_proof": "b483a2e3a83b7357cc3590eae3c13c3c2d81057a9c994bbe901bef7ca9980ce3"
   }
 ]
