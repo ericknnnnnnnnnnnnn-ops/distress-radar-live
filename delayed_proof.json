@@ -1,5 +1,26 @@
 [
   {
+    "detected_utc": "2026-12-03T19:55:57.612492+00:00",
+    "score": 100,
+    "company": "America Great Health",
+    "ticker": "UNLISTED",
+    "exchange": "OTC/Private",
+    "industry": "Pharmaceutical Preparations",
+    "form": "10-K",
+    "file_date": "2026-12-03",
+    "accession": "0001185185-26-005757",
+    "triggers": [
+      "forbearance",
+      "going concern",
+      "waiver",
+      "material weakness",
+      "acceleration"
+    ],
+    "quote": "... 24, 2021 Payment Default 60,000 62,236 Scheduled principal & interest payment missed Late fee of 0.1% per day on overdue amount Total 700,000 690,032 Waivers, Forbearance, and Debt Restructuring Negotiations: Waivers and Forbearance: As of June 30, 2026, and through the date these consolidated financial statements were issued, the Company has not obtained any formal waivers or forbearance agreements from the respective creditors regard...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1098009/000118518526005757/aagh10k063026.htm",
+    "sha256_proof": "cc5f3623bf184c496de009cf36c9eae7f5007411c9e9c6b8468aecefa7dd1bfc"
+  },
+  {
     "detected_utc": "2026-12-03T17:59:10.804465+00:00",
     "score": 100,
     "company": "NEXT-ChemX Corporation.",
@@ -727,25 +748,5 @@
     "quote": "...n Schedule\u201d shall mean the EU Bail-In Legislation Schedule published by the Loan Market Association (or any successor person), as in effect from time to time. \u201cEvent of Default\u201d shall have the meaning assigned to such term in Section 7.01. 343011656 v11 -22- \u201cExchange Act\u201d shall mean the Securities Exchange Act of 1934, as amended. \u201cExcluded Debt\u201d shall mean (a) Indebtedness, liabilities or other payment or reimbursement obligations amo...",
     "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/corescientificnovemberbr.htm",
     "sha256_proof": "d74052048b8e40833cc69fcfeb193893578de8fe637b701c9905b4306d9fede7"
-  },
-  {
-    "detected_utc": "2026-11-30T13:08:27.633847+00:00",
-    "score": 100,
-    "company": "Powerfleet, Inc.",
-    "ticker": "AIOT",
-    "exchange": "Nasdaq",
-    "industry": "Communications Equipment, NEC",
-    "form": "8-K",
-    "file_date": "2026-11-30",
-    "accession": "0001493152-26-054572",
-    "triggers": [
-      "event of default",
-      "going concern",
-      "waiver",
-      "acceleration"
-    ],
-    "quote": "...Mexico, Australia or other applicable jurisdictions from time to time in effect, including without limitation, the Mexican Bankruptcy Law. \u201c Default \u201d means an Event of Default or any event or circumstance specified in Clause 27 ( Events of Default ) which would (with the expiry of a grace period, the giving of notice, the making of any determination under the Finance Documents or any combination of any of the foregoing) be an Event of ...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1774170/000149315226054572/ex10-1.htm",
-    "sha256_proof": "b11c3b7f14aa20ee5f3c001c4cd666ae3ff47d62e7bbeb4e6935a67eb498cbd3"
   }
 ]
