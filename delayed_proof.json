@@ -1,5 +1,76 @@
 [
   {
+    "detected_utc": "2026-12-03T13:15:38.441149+00:00",
+    "score": 95,
+    "company": "Artificial Intelligence Technology Solutions Inc.",
+    "ticker": "AITX",
+    "exchange": "OTC",
+    "industry": "Services-Prepackaged Software",
+    "form": "8-K",
+    "file_date": "2026-12-03",
+    "accession": "0001493152-26-055110",
+    "triggers": [
+      "event of default",
+      "going concern"
+    ],
+    "quote": "...d Reinharz. Separately, Trillium holds a $700,000 convertible promissory note issued by the Company in May 2026. On November 4, 2026, Trillium asserted that an event of default occurred under the note because the Company did not make monthly redemption payments due in August, September and October 2026, and it claims a default amount of approximately $1.08 million plus collection costs. The Company disputes the claim, has reserved all o...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1498148/000149315226055110/ex99-1.htm",
+    "sha256_proof": "6210696ad852fb51c03d87b42e85ea3865a531124458d61479ca1f8e66389cb2"
+  },
+  {
+    "detected_utc": "2026-12-03T13:15:44.207244+00:00",
+    "score": 75,
+    "company": "ALEXANDER TECH CORP",
+    "ticker": "UNLISTED",
+    "exchange": "OTC/Private",
+    "industry": "Blank Checks",
+    "form": "NT 10-Q",
+    "file_date": "2026-12-03",
+    "accession": "0002159541-26-000035",
+    "triggers": [
+      "unable to file",
+      "unreasonable effort"
+    ],
+    "quote": "...N, N-CSR, or the transition report or portion thereof, could not be filed within the prescribed time period. (Attach extra Sheets if Needed) The Registrant was unable to file its Quarterly Report on Form 10-Q for the quarter ended July 31, 2026 by the prescribed due date because the Company had not completed its quarter-end closing process / additional time was required to compile and review information relating to July 31 st 2026 / the...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1347491/000215954126000035/atc-nt10q.htm",
+    "sha256_proof": "dba9f039052680888e7eaeca2eddc60c8507f251c4820d90934a3c1bc5b4342f"
+  },
+  {
+    "detected_utc": "2026-12-03T13:15:39.851437+00:00",
+    "score": 60,
+    "company": "VIVIC CORP.",
+    "ticker": "VIVC",
+    "exchange": "OTC",
+    "industry": "Services-Miscellaneous Amusement & Recreation",
+    "form": "10-Q",
+    "file_date": "2026-12-03",
+    "accession": "0001493152-26-055119",
+    "triggers": [
+      "going concern",
+      "material weakness"
+    ],
+    "quote": "...e guidance, if currently adopted, will have a material impact on the Company\u2019s condensed consolidated financial statement presentation or disclosures. NOTE 3 \u2013 GOING CONCERN UNCERTAINTIES The accompanying consolidated financial statements have been prepared using the going concern basis of accounting, which contemplates the realization of assets and the satisfaction of liabilities in the normal course of business. 15 The Company had $ 1...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1703073/000149315226055119/form10-q.htm",
+    "sha256_proof": "588f760a1d34909c0fe6bb7db9cbe898a8506c8a351875f9a9ef19f2d93de1ea"
+  },
+  {
+    "detected_utc": "2026-12-03T13:15:39.146096+00:00",
+    "score": 50,
+    "company": "RHINO BITCOIN INC.",
+    "ticker": "RHNO",
+    "exchange": "OTC",
+    "industry": "Construction - Special Trade Contractors",
+    "form": "8-K/A",
+    "file_date": "2026-12-03",
+    "accession": "0001493152-26-055085",
+    "triggers": [
+      "going concern"
+    ],
+    "quote": "...ount - $ 2,017,678 Rhino Digital Inc. Notes to the Financial Statements For the six months ended June 30, 2025 and 2024 (Unaudited) 1. NATURE OF OPERATIONS AND GOING CONCERN Rhino Digital Inc. (the \u201cCompany\u201d) was originally incorporated as Endz Meet, Inc. on November 27, 2019, in the State of Nevada. The Company changed its name to Rhino Digital Inc. on February 24, 2021. The Company developed a comprehensive financial App that allows u...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1785493/000149315226055085/ex99-4.htm",
+    "sha256_proof": "53b6a993a0306e6f43c1a8f131de84820541b742cef11b793168d3790911edba"
+  },
+  {
     "detected_utc": "2026-12-02T23:36:17.439324+00:00",
     "score": 100,
     "company": "Net Power Inc.",
@@ -675,77 +746,5 @@
     "quote": "...nuary 2020, a group of three small creditors filed an involuntary bankruptcy petition against the company. As a result, in February 2020, the company filed for Chapter 11 bankruptcy. The lease is secured by a first priority lien against the industrial dryers. On July 20, 2020, the Partnership obtained a stay relief order from the bankruptcy court and on August 6, 2020, the Partnership entered into a settlement agreement and mutual relea...",
     "url": "https://www.sec.gov/Archives/edgar/data/1672773/000149315226054678/form10-k.htm",
     "sha256_proof": "fee6aca8e5887da270d86479e58ade12bbf263d56d2ee40e3732cf49b55cfd1e"
-  },
-  {
-    "detected_utc": "2026-11-30T22:37:39.250381+00:00",
-    "score": 90,
-    "company": "MATTHEWS INTERNATIONAL CORP",
-    "ticker": "MATW",
-    "exchange": "Nasdaq",
-    "industry": "Nonferrous Foundries (Castings)",
-    "form": "10-K",
-    "file_date": "2026-11-30",
-    "accession": "0000063296-26-000154",
-    "triggers": [
-      "event of default",
-      "material weakness"
-    ],
-    "quote": "...esult in the loss of potential business opportunities, and may make it more difficult to attract and retain qualified personnel and business partners; cause an event of default under the Company's credit facilities or other agreements due to a change in control if the Company sustains a successful proxy contests; and claims made by activist shareholders in connection with a proxy contest or otherwise may harm the Company's reputation, d...",
-    "url": "https://www.sec.gov/Archives/edgar/data/63296/000006329626000154/matw-20260930.htm",
-    "sha256_proof": "2bbcf9f3ca0c50418264836294d8c444955302924192121174eeabfbe48dfb0d"
-  },
-  {
-    "detected_utc": "2026-11-30T21:22:10.044162+00:00",
-    "score": 90,
-    "company": "UNIVERSAL TECHNICAL INSTITUTE INC",
-    "ticker": "UTI",
-    "exchange": "NYSE",
-    "industry": "Services-Educational Services",
-    "form": "10-K",
-    "file_date": "2026-11-30",
-    "accession": "0001261654-26-000024",
-    "triggers": [
-      "event of default",
-      "material weakness"
-    ],
-    "quote": "...ss. We are party to debt arrangements that contain restrictive covenants, and if we are unable to comply with these covenants then the lenders could declare an event of default wherein we may need to immediately repay the amounts due. Our term loans and revolving credit facility impose various restrictions and contain customary affirmative and negative covenants, including, without limitation, certain reporting obligations and certain l...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1261654/000126165426000024/uti-20260930.htm",
-    "sha256_proof": "246de9e745a0c3959eb566838e129c18c03a251526b757c50cf3b158fcaaa87b"
-  },
-  {
-    "detected_utc": "2026-11-30T18:02:21.974829+00:00",
-    "score": 75,
-    "company": "AI Era Corp.",
-    "ticker": "AERA",
-    "exchange": "OTC",
-    "industry": "Patent Owners & Lessors",
-    "form": "NT 10-K",
-    "file_date": "2026-11-30",
-    "accession": "0001663577-26-000373",
-    "triggers": [
-      "unable to file",
-      "unreasonable effort"
-    ],
-    "quote": "...od. The Company was unable to timely prepare and finalize the necessary financial information required to prepare a complete filing. Thus, the Company would be unable to file the annual report in a timely manner without unreasonable effort or expense. The Company expects to file within the extension period. Part IV - Other Information (1) Name and telephone number of person to contract in regard to this notification. Chiyuan Deng (917) ...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1605331/000166357726000373/aera_nt10k.htm",
-    "sha256_proof": "27faad833eea99665bcf76c0133d6b41a359bd0e5251d24d3e676e25073f74ea"
-  },
-  {
-    "detected_utc": "2026-11-30T15:45:50.552532+00:00",
-    "score": 75,
-    "company": "OXO, Inc",
-    "ticker": "UNLISTED",
-    "exchange": "OTC/Private",
-    "industry": "Services-Management Consulting Services",
-    "form": "NT 10-K",
-    "file_date": "2026-11-30",
-    "accession": "0002107170-26-000002",
-    "triggers": [
-      "unable to file",
-      "unreasonable effort"
-    ],
-    "quote": "...0-K, 20-F, 11-K, 10-Q, 10-D, N-CEN, N-CSR, or the transition report or portion thereof, could not be filed within the prescribed time period. The registrant is unable to file its Annual Report on Form 10-K for the fiscal year ended August 31, 2026, within the prescribed time period without unreasonable effort or expense because the registrant requires additional time to complete its financial statements and prepare the Annual Report on ...",
-    "url": "https://www.sec.gov/Archives/edgar/data/2107170/000210717026000002/oxo_nt10k_2026.htm",
-    "sha256_proof": "695404ea2c9b3560f99ad606d74dd8a2ac4f07a69c70d1e9c49b893622907413"
   }
 ]
