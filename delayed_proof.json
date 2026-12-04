@@ -1,5 +1,24 @@
 [
   {
+    "detected_utc": "2026-12-03T15:58:42.702512+00:00",
+    "score": 100,
+    "company": "Innventure, Inc.",
+    "ticker": "INV",
+    "exchange": "Nasdaq",
+    "industry": "Blank Checks",
+    "form": "8-K",
+    "file_date": "2026-12-03",
+    "accession": "0002001557-26-000209",
+    "triggers": [
+      "chapter 11",
+      "event of default",
+      "going concern"
+    ],
+    "quote": "...ture Management Services, LLC (together with the Company, the \u201cDebtors\u201d), filed voluntary petitions for relief (collectively, the \u201cBankruptcy Petitions\u201d) under chapter 11 of title 11 of the United States Code (the \u201cBankruptcy Code\u201d) in the United States Bankruptcy Court for the District of Delaware (the \u201cCourt\u201d). The Debtors have requested that their chapter 11 cases (the \u201cChapter 11 Cases\u201d) be jointly administered under the caption In ...",
+    "url": "https://www.sec.gov/Archives/edgar/data/2001557/000200155726000209/innv-20261202.htm",
+    "sha256_proof": "a01369cd760d2ac598103a3ffa7652d681f17b99e3231bd42202e9b2525a1a51"
+  },
+  {
     "detected_utc": "2026-12-03T13:15:38.441149+00:00",
     "score": 95,
     "company": "Artificial Intelligence Technology Solutions Inc.",
@@ -16,6 +35,24 @@
     "quote": "...d Reinharz. Separately, Trillium holds a $700,000 convertible promissory note issued by the Company in May 2026. On November 4, 2026, Trillium asserted that an event of default occurred under the note because the Company did not make monthly redemption payments due in August, September and October 2026, and it claims a default amount of approximately $1.08 million plus collection costs. The Company disputes the claim, has reserved all o...",
     "url": "https://www.sec.gov/Archives/edgar/data/1498148/000149315226055110/ex99-1.htm",
     "sha256_proof": "6210696ad852fb51c03d87b42e85ea3865a531124458d61479ca1f8e66389cb2"
+  },
+  {
+    "detected_utc": "2026-12-03T15:58:43.126996+00:00",
+    "score": 90,
+    "company": "Teamshares Inc",
+    "ticker": "TMS",
+    "exchange": "Nasdaq",
+    "industry": "Retail-Miscellaneous Retail",
+    "form": "8-K",
+    "file_date": "2026-12-03",
+    "accession": "0002048951-26-000058",
+    "triggers": [
+      "going concern",
+      "delisting"
+    ],
+    "quote": "... or at all; the effect of the issuance of shares of Common Stock in the exchange on the trading price of the Common Stock; Teamshares\u2019 ability to continue as a going concern and to repay or refinance its indebtedness; Teamshares\u2019 ability to identify, acquire and integrate small and medium-sized businesses; and general economic and market conditions. These forward-looking statements are also affected by the risk factors, forward-looking ...",
+    "url": "https://www.sec.gov/Archives/edgar/data/2048951/000204895126000058/teamshares_20261203pressre.htm",
+    "sha256_proof": "2c9329c74bffbe053d35675f0f7398543005c6c270a1d65715231c1dc4666985"
   },
   {
     "detected_utc": "2026-12-03T13:15:44.207244+00:00",
@@ -710,41 +747,5 @@
     "quote": "...bilities of the Borrower 106 SECTION 8.06 Servicing Fee 106 ARTICLE IX EVENTS OF DEFAULT 106 SECTION 9.01 Events of Default 106 SECTION 9.02 Consequences of an Event of Default 109 ARTICLE X THE ADMINISTRATIVE AGENT 111 SECTION 10.01 Appointment and Authority 111 SECTION 10.02 Rights as a Lender 111 SECTION 10.03 Exculpatory Provisions 112 SECTION 10.04 Reliance by Administrative Agent 113 SECTION 10.05 Delegation of Duties 113 SECTION ...",
     "url": "https://www.sec.gov/Archives/edgar/data/1552275/000119312526480465/d177062dex101.htm",
     "sha256_proof": "92f577d379421dda957507b8fddc98c864dbf6e60817be31d67b8546b5cd2474"
-  },
-  {
-    "detected_utc": "2026-11-30T13:08:21.282710+00:00",
-    "score": 95,
-    "company": "Quantum Space, Inc.",
-    "ticker": "QSPC",
-    "exchange": null,
-    "industry": "Guided Missiles & Space Vehicles & Parts",
-    "form": "8-K",
-    "file_date": "2026-11-30",
-    "accession": "0001213900-26-124660",
-    "triggers": [
-      "event of default",
-      "going concern"
-    ],
-    "quote": "...ally convert into a number of identical Series A Preferred Units or Series A-1 Preferred Units equal to the principal amount divided by $1.3546 per unit. If an event of default has occurred and is continuing, then the holder of convertible notes, at its option, may cause the principal amount to convert into a number of identical Series A Preferred Units or Series A-1 Preferred Units equal to the principal amount divided by $1.3546 per u...",
-    "url": "https://www.sec.gov/Archives/edgar/data/2145371/000121390026124660/ea031258801ex99-1.htm",
-    "sha256_proof": "b78e3b086833a5a5117914c37bd32b462b2d390fbba0a3ec8fe2ad92a91ae10c"
-  },
-  {
-    "detected_utc": "2026-11-30T22:37:38.357355+00:00",
-    "score": 90,
-    "company": "Arboretum Silverleaf Income Fund, L.P.",
-    "ticker": "UNLISTED",
-    "exchange": "OTC/Private",
-    "industry": "Services-Equipment Rental & Leasing, NEC",
-    "form": "10-K",
-    "file_date": "2026-11-30",
-    "accession": "0001493152-26-054678",
-    "triggers": [
-      "chapter 11",
-      "forbearance"
-    ],
-    "quote": "...nuary 2020, a group of three small creditors filed an involuntary bankruptcy petition against the company. As a result, in February 2020, the company filed for Chapter 11 bankruptcy. The lease is secured by a first priority lien against the industrial dryers. On July 20, 2020, the Partnership obtained a stay relief order from the bankruptcy court and on August 6, 2020, the Partnership entered into a settlement agreement and mutual relea...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1672773/000149315226054678/form10-k.htm",
-    "sha256_proof": "fee6aca8e5887da270d86479e58ade12bbf263d56d2ee40e3732cf49b55cfd1e"
   }
 ]
