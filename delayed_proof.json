@@ -1,5 +1,25 @@
 [
   {
+    "detected_utc": "2026-12-03T17:59:10.804465+00:00",
+    "score": 100,
+    "company": "NEXT-ChemX Corporation.",
+    "ticker": "UNLISTED",
+    "exchange": "OTC/Private",
+    "industry": "Miscellaneous Chemical Products",
+    "form": "10-Q/A",
+    "file_date": "2026-12-03",
+    "accession": "0001493152-26-055203",
+    "triggers": [
+      "chapter 7",
+      "forbearance",
+      "going concern",
+      "material weakness"
+    ],
+    "quote": "...king statements contained herein to reflect future events or developments. Overview The Company was organized on August 13, 2014, as a Nevada corporation under Chapter 78 of the Nevada Revised Statutes. The Company\u2019s registered address is 1100 South 10 th Street, Las Vegas, NV, 89104, USA. Overview of the Business Since April 27, 2021, the Company has changed its business entirely with the acquisition of intellectual property assets rel...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1657045/000149315226055203/form10-qa.htm",
+    "sha256_proof": "17308a80838ab800efbd44170dc1009477be48b0809f7237da4eb13d09aa65eb"
+  },
+  {
     "detected_utc": "2026-12-03T15:58:42.702512+00:00",
     "score": 100,
     "company": "Innventure, Inc.",
@@ -71,6 +91,24 @@
     "quote": "...N, N-CSR, or the transition report or portion thereof, could not be filed within the prescribed time period. (Attach extra Sheets if Needed) The Registrant was unable to file its Quarterly Report on Form 10-Q for the quarter ended July 31, 2026 by the prescribed due date because the Company had not completed its quarter-end closing process / additional time was required to compile and review information relating to July 31 st 2026 / the...",
     "url": "https://www.sec.gov/Archives/edgar/data/1347491/000215954126000035/atc-nt10q.htm",
     "sha256_proof": "dba9f039052680888e7eaeca2eddc60c8507f251c4820d90934a3c1bc5b4342f"
+  },
+  {
+    "detected_utc": "2026-12-03T17:59:14.691668+00:00",
+    "score": 60,
+    "company": "Radiant Strategies Corp",
+    "ticker": "RDSC",
+    "exchange": "OTC",
+    "industry": "Services-Management Consulting Services",
+    "form": "10-Q",
+    "file_date": "2026-12-03",
+    "accession": "0001493152-26-055197",
+    "triggers": [
+      "going concern",
+      "material weakness"
+    ],
+    "quote": "...luation techniques that require inputs that are both significant to the fair value measurement and unobservable (supported by little or no market activity). 3. GOING CONCERN UNCERTAINTIES The accompanying financial statements have been prepared assuming that the Company will continue as a going concern. The Company incurred a net loss and accumulated deficit of $ 16,434 and $ 41,498 for the six months ended October 31, 2026 and a workin...",
+    "url": "https://www.sec.gov/Archives/edgar/data/2056016/000149315226055197/form10-q.htm",
+    "sha256_proof": "ea2408e49aed52fc596fe485dda1a50acf0fe51cbf7b74b205e7f59e852c7bb8"
   },
   {
     "detected_utc": "2026-12-03T13:15:39.851437+00:00",
@@ -709,43 +747,5 @@
     "quote": "...Mexico, Australia or other applicable jurisdictions from time to time in effect, including without limitation, the Mexican Bankruptcy Law. \u201c Default \u201d means an Event of Default or any event or circumstance specified in Clause 27 ( Events of Default ) which would (with the expiry of a grace period, the giving of notice, the making of any determination under the Finance Documents or any combination of any of the foregoing) be an Event of ...",
     "url": "https://www.sec.gov/Archives/edgar/data/1774170/000149315226054572/ex10-1.htm",
     "sha256_proof": "b11c3b7f14aa20ee5f3c001c4cd666ae3ff47d62e7bbeb4e6935a67eb498cbd3"
-  },
-  {
-    "detected_utc": "2026-11-30T11:56:06.501741+00:00",
-    "score": 100,
-    "company": "Annovis Bio, Inc.",
-    "ticker": "ANVS",
-    "exchange": "NYSE",
-    "industry": "Pharmaceutical Preparations",
-    "form": "8-K",
-    "file_date": "2026-11-30",
-    "accession": "0001104659-26-132551",
-    "triggers": [
-      "event of default",
-      "delisting"
-    ],
-    "quote": "...s not affect the Company\u2019s business operations or its reporting obligations with the Securities and Exchange Commission, and does not conflict with or cause an event of default under any of the Company\u2019s material debt or other agreements. On November 27, 2026, the Company issued a press release announcing its receipt of the Notice, as required by Section 802.01C. A copy of the press release is attached as Exhibit 99.1 to this Current Re...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1477845/000110465926132551/tm2630781d1_8k.htm",
-    "sha256_proof": "192eb4b4cbaf0d7b8fa556ed8ac0e49343314390cb368aa922a4e1c0df6b1c4f"
-  },
-  {
-    "detected_utc": "2026-11-30T11:56:07.777512+00:00",
-    "score": 100,
-    "company": "Sunoco LP",
-    "ticker": "SUN",
-    "exchange": "TXSE",
-    "industry": "Petroleum Refining",
-    "form": "8-K",
-    "file_date": "2026-11-30",
-    "accession": "0001193125-26-480465",
-    "triggers": [
-      "event of default",
-      "going concern",
-      "waiver",
-      "acceleration"
-    ],
-    "quote": "...bilities of the Borrower 106 SECTION 8.06 Servicing Fee 106 ARTICLE IX EVENTS OF DEFAULT 106 SECTION 9.01 Events of Default 106 SECTION 9.02 Consequences of an Event of Default 109 ARTICLE X THE ADMINISTRATIVE AGENT 111 SECTION 10.01 Appointment and Authority 111 SECTION 10.02 Rights as a Lender 111 SECTION 10.03 Exculpatory Provisions 112 SECTION 10.04 Reliance by Administrative Agent 113 SECTION 10.05 Delegation of Duties 113 SECTION ...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1552275/000119312526480465/d177062dex101.htm",
-    "sha256_proof": "92f577d379421dda957507b8fddc98c864dbf6e60817be31d67b8546b5cd2474"
   }
 ]
