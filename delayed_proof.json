@@ -1,5 +1,69 @@
 [
   {
+    "detected_utc": "2026-12-03T21:50:10.155855+00:00",
+    "score": 100,
+    "company": "AMERICAS CARMART INC",
+    "ticker": "CRMT",
+    "exchange": "Nasdaq",
+    "industry": "Retail-Auto Dealers & Gasoline Stations",
+    "form": "8-K",
+    "file_date": "2026-12-03",
+    "accession": "0001171843-26-007890",
+    "triggers": [
+      "chapter 11",
+      "chapter 7",
+      "event of default",
+      "forbearance",
+      "going concern",
+      "waiver",
+      "acceleration"
+    ],
+    "quote": "...e recitals shall have the respective meanings set forth for such terms in Section 1.1 hereof; WHEREAS, the Credit Parties have commenced voluntary cases (the \u201c Chapter 11 Cases \u201d) under Chapter 11 of the Bankruptcy Code in the United States Bankruptcy Court for the Southern District of Texas, Houston Division (the \u201c Bankruptcy Court \u201d), and the Credit Parties continue to operate their businesses and manage their properties as debtors-in...",
+    "url": "https://www.sec.gov/Archives/edgar/data/799850/000117184326007890/exh_101.htm",
+    "sha256_proof": "dafa9ddf970ec1da5a84a595cff3dbffdae6815d53eabd2fe8687438d8fe6af4"
+  },
+  {
+    "detected_utc": "2026-12-03T21:50:10.648450+00:00",
+    "score": 100,
+    "company": "Nordicus Partners Corp",
+    "ticker": "NORD",
+    "exchange": "Nasdaq",
+    "industry": "Biological Products, (No Diagnostic Substances)",
+    "form": "10-Q",
+    "file_date": "2026-12-03",
+    "accession": "0001493152-26-055234",
+    "triggers": [
+      "event of default",
+      "going concern",
+      "waiver",
+      "material weakness",
+      "acceleration"
+    ],
+    "quote": "...as not received written notice of the breach from the Lender. If the Lender provides written notice and the Company does not cure the breach within 10 days, an event of default occurs. Upon an event of default, the Lender may require payment of the Default Sum, which includes principal, accrued interest, default interest at an additional 5.0 % per annum and collection costs. The Lender may also convert amounts outstanding into common st...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1011060/000149315226055234/form10-q.htm",
+    "sha256_proof": "1f9b68d300a06d807095c33eacb6a0e7e477ec087224c4d8f25d827a2ba283c8"
+  },
+  {
+    "detected_utc": "2026-12-03T21:50:11.292567+00:00",
+    "score": 100,
+    "company": "TECHPRECISION CORP",
+    "ticker": "TPCS",
+    "exchange": "Nasdaq",
+    "industry": "Fabricated Structural Metal Products",
+    "form": "10-Q",
+    "file_date": "2026-12-03",
+    "accession": "0001104659-26-134346",
+    "triggers": [
+      "event of default",
+      "going concern",
+      "waiver",
+      "acceleration"
+    ],
+    "quote": "...undrawn capacity under our revolver loan. There was $ 4,027 outstanding under the Loan Agreement on September 30, 2026. The Company acknowledges that a certain event of default has occurred under the Loan Agreement as a result of the Company\u2019s failure to satisfy certain financial debt covenants as of September 30, 2026 and March 31, 2026. 7 Table of Contents \u200b The Bank reserved any and all rights and remedies available to it under the L...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1328792/000110465926134346/tpcs-20260930x10q.htm",
+    "sha256_proof": "5753a0942e001226c6126bfc039e5138d5f2d1fc9dd6c66176a6217d9a16e16a"
+  },
+  {
     "detected_utc": "2026-12-03T19:55:57.612492+00:00",
     "score": 100,
     "company": "America Great Health",
@@ -112,6 +176,23 @@
     "quote": "...N, N-CSR, or the transition report or portion thereof, could not be filed within the prescribed time period. (Attach extra Sheets if Needed) The Registrant was unable to file its Quarterly Report on Form 10-Q for the quarter ended July 31, 2026 by the prescribed due date because the Company had not completed its quarter-end closing process / additional time was required to compile and review information relating to July 31 st 2026 / the...",
     "url": "https://www.sec.gov/Archives/edgar/data/1347491/000215954126000035/atc-nt10q.htm",
     "sha256_proof": "dba9f039052680888e7eaeca2eddc60c8507f251c4820d90934a3c1bc5b4342f"
+  },
+  {
+    "detected_utc": "2026-12-03T21:50:16.653159+00:00",
+    "score": 65,
+    "company": "FIVE BELOW, INC",
+    "ticker": "FIVE",
+    "exchange": "Nasdaq",
+    "industry": "Retail-Variety Stores",
+    "form": "10-Q",
+    "file_date": "2026-12-03",
+    "accession": "0001177609-26-000086",
+    "triggers": [
+      "event of default"
+    ],
+    "quote": "...at is calculated based on Lender commitments or Company assets, as the case may be, but which minimum shall not be less than $ 37.5 million. If there exists an event of default or availability under the Revolving Credit Facility is less than 12.5 % of the loan cap for five consecutive business days, amounts in any of the Loan Parties\u2019 or subsidiary guarantors' designated deposit accounts will be transferred daily into a blocked account ...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1177609/000117760926000086/five-20261031.htm",
+    "sha256_proof": "491dc8e4eff665552b2d7f6af8bdc1a49e43ffde96f49ad4bc8132697ff7f99f"
   },
   {
     "detected_utc": "2026-12-03T17:59:14.691668+00:00",
@@ -666,87 +747,5 @@
     "quote": "...ts 87 Section 9.19 Compliance with ERISA 88 Section 9.20 [Reserved.] 88 Section 9.21 Issuance of Equity Interests 88 LOAN AND SECURITY AGREEMENT \u2013 iv Article X EVENT OF DEFAULT 88 Section 10.1 Event of Default 88 Section 10.2 Cure Right 90 Article XI REMEDIES 91 Section 11.1 Obligations 91 Section 11.2 Collateral 91 Section 11.3 Injunctive Relief 92 Section 11.4 Setoff 92 Article XII term and TERMINATION 92 Section 12.1 Term and Termina...",
     "url": "https://www.sec.gov/Archives/edgar/data/14177/000149315226054673/ex10-1.htm",
     "sha256_proof": "6336d2426a23df120766417c510539d6b2839a6f311b6a1d64ac3ad79fc954f4"
-  },
-  {
-    "detected_utc": "2026-11-30T21:22:06.355896+00:00",
-    "score": 100,
-    "company": "Netcapital Inc.",
-    "ticker": "NCPL",
-    "exchange": "Nasdaq",
-    "industry": "Finance Services",
-    "form": "8-K",
-    "file_date": "2026-11-30",
-    "accession": "0001493152-26-054650",
-    "triggers": [
-      "event of default",
-      "forbearance",
-      "going concern"
-    ],
-    "quote": "...s been paid in full, SCC shall retain all right, title, and interest in and to such Claim and all rights and remedies associated therewith. In addition, in the event of default, the Floor Price defined in Paragraph 9 may be adjusted to a market-aligned pricing model mutually agreed upon by the Company and SCC. 9. Amended Purchase Price. At SCC\u2019s sole election, the Purchase Price may be amended to equal the lower of (i) the Closing Price...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1414767/000149315226054650/ex10-1.htm",
-    "sha256_proof": "76ad77411bf1991bcd39f4a9d6524b9942f3418e903d39b276747611ed365b30"
-  },
-  {
-    "detected_utc": "2026-11-30T21:22:09.242561+00:00",
-    "score": 100,
-    "company": "Nano Nuclear Energy Inc.",
-    "ticker": "NNE",
-    "exchange": "Nasdaq",
-    "industry": "Electric Services",
-    "form": "10-K",
-    "file_date": "2026-11-30",
-    "accession": "0001493152-26-054644",
-    "triggers": [
-      "chapter 11",
-      "event of default",
-      "going concern",
-      "waiver",
-      "material weakness",
-      "delisting"
-    ],
-    "quote": "...total purchase price of $8.5 million in cash through an auction conducted pursuant to Section 363 of the U.S. Bankruptcy Code in connection with USNC\u2019s pending Chapter 11 bankruptcy proceedings. We consider this purchase price to be advantageous for us as we believe based on publicly available information that USNC raised over $120 million for the development of the KRONOS MMR\u2122 Energy System and that a major data center operator had con...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1923891/000149315226054644/form10-k.htm",
-    "sha256_proof": "74ac8aa053888278d87ee52a23063259ecb2890683ce54f9c32f9145d42b7b08"
-  },
-  {
-    "detected_utc": "2026-11-30T19:20:53.766002+00:00",
-    "score": 100,
-    "company": "SHERWIN WILLIAMS CO",
-    "ticker": "SHW",
-    "exchange": "NYSE",
-    "industry": "Retail-Building Materials, Hardware, Garden Supply",
-    "form": "8-K",
-    "file_date": "2026-11-30",
-    "accession": "0001193125-26-481490",
-    "triggers": [
-      "event of default",
-      "going concern",
-      "waiver",
-      "acceleration"
-    ],
-    "quote": "...icable jurisdictions from time to time in effect, and affecting the rights of creditors generally. \u201c Default \u201d means any event or condition that constitutes an Event of Default or which upon notice, lapse of time or both would, unless cured or waived, become an Event of Default. \u201c Defaulting Lender \u201d means, subject to Section 2.18(b), any Lender that (a) has failed to perform any of its funding obligations hereunder, including in respec...",
-    "url": "https://www.sec.gov/Archives/edgar/data/89800/000119312526481490/d157664dex41.htm",
-    "sha256_proof": "408a33d9b2e4635fdcffedb5f9d46a8b1cfb255ef360381e2bfdefd20c7fc4f3"
-  },
-  {
-    "detected_utc": "2026-11-30T13:08:26.685706+00:00",
-    "score": 100,
-    "company": "Core Scientific, Inc./tx",
-    "ticker": "CORZ",
-    "exchange": "Nasdaq",
-    "industry": "Finance Services",
-    "form": "8-K",
-    "file_date": "2026-11-30",
-    "accession": "0001839341-26-000033",
-    "triggers": [
-      "event of default",
-      "forbearance",
-      "going concern",
-      "waiver",
-      "acceleration"
-    ],
-    "quote": "...n Schedule\u201d shall mean the EU Bail-In Legislation Schedule published by the Loan Market Association (or any successor person), as in effect from time to time. \u201cEvent of Default\u201d shall have the meaning assigned to such term in Section 7.01. 343011656 v11 -22- \u201cExchange Act\u201d shall mean the Securities Exchange Act of 1934, as amended. \u201cExcluded Debt\u201d shall mean (a) Indebtedness, liabilities or other payment or reimbursement obligations amo...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/corescientificnovemberbr.htm",
-    "sha256_proof": "d74052048b8e40833cc69fcfeb193893578de8fe637b701c9905b4306d9fede7"
   }
 ]
