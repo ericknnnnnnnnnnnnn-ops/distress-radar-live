@@ -1,5 +1,115 @@
 [
   {
+    "detected_utc": "2026-12-07T11:53:19.535993+00:00",
+    "score": 100,
+    "company": "HAWAIIAN ELECTRIC INDUSTRIES INC",
+    "ticker": "HE",
+    "exchange": "NYSE",
+    "industry": "Electric Services",
+    "form": "8-K",
+    "file_date": "2026-12-07",
+    "accession": "0000354707-26-000090",
+    "triggers": [
+      "event of default",
+      "going concern",
+      "waiver",
+      "acceleration"
+    ],
+    "quote": "...HEI\u2019s and the Utilities\u2019 ability to continue as a going concern prior to the issuance of their respective annual financial statements, which could result in an event of default and an acceleration of the Company\u2019s and the Utilities\u2019 debt and lead to filing for bankruptcy protection if waivers from lenders are not received; \u2022 extreme weather events, including windstorms and other natural disasters, particularly those driven or exacerbate...",
+    "url": "https://www.sec.gov/Archives/edgar/data/354707/000035470726000090/heidecemberinvestorprese.htm",
+    "sha256_proof": "f44c969cceee18813330a8a0a90a25ee08aea24b419d8d86e59deb508483a9bb"
+  },
+  {
+    "detected_utc": "2026-12-07T11:53:17.337977+00:00",
+    "score": 70,
+    "company": "TruGolf Holdings, Inc.",
+    "ticker": "TRUG",
+    "exchange": "Nasdaq",
+    "industry": "Sporting & Athletic Goods, NEC",
+    "form": "8-K/A",
+    "file_date": "2026-12-07",
+    "accession": "0001493152-26-055477",
+    "triggers": [
+      "going concern"
+    ],
+    "quote": "...ements include the accounts of the Company and its wholly owned subsidiaries. All intercompany transactions and accounts have been eliminated in consolidation. Going concern The accompanying consolidated financial statements have been prepared by management on a going concern basis, which assumes that the Company will be able to realize its assets and discharge its liabilities in the normal course of business for the foreseeable future....",
+    "url": "https://www.sec.gov/Archives/edgar/data/1857086/000149315226055477/ex99-1.htm",
+    "sha256_proof": "1f78eefbd3ce5e6738b8bed8ab054a0c27a6e37733f83a58197174a5ae7247ee"
+  },
+  {
+    "detected_utc": "2026-12-07T11:53:17.801127+00:00",
+    "score": 70,
+    "company": "Blaize Holdings, Inc.",
+    "ticker": "BZAI",
+    "exchange": "Nasdaq",
+    "industry": "Semiconductors & Related Devices",
+    "form": "8-K",
+    "file_date": "2026-12-07",
+    "accession": "0001871638-26-000097",
+    "triggers": [
+      "going concern"
+    ],
+    "quote": "...rially from the forward-looking statements in this press release, including but not limited to: (i) the Company\u2019s ability to obtain financing and continue as a going concern, as to which, as disclosed in the Company\u2019s filings with the Securities and Exchange Commission (SEC), there is substantial doubt; (ii) the outcome of the Company\u2019s review of its previously issued financial statements, including the restatement and the identificatio...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1871638/000187163826000097/ex991-blaizexpressreleaser.htm",
+    "sha256_proof": "3e6658f054ba170f69793a4ddfed275d3bcaeb8df96b87bba0a227c30c67a13e"
+  },
+  {
+    "detected_utc": "2026-12-07T11:53:22.308174+00:00",
+    "score": 50,
+    "company": "Artificial Intelligence Technology Solutions Inc.",
+    "ticker": "AITX",
+    "exchange": "OTC",
+    "industry": "Services-Prepackaged Software",
+    "form": "8-K",
+    "file_date": "2026-12-07",
+    "accession": "0001493152-26-055484",
+    "triggers": [
+      "going concern"
+    ],
+    "quote": "...nancing disputes; its history of operating losses, negative working capital and stockholders\u2019 deficit; substantial doubt regarding its ability to continue as a going concern; and the other risks described in the Company\u2019s most recent Annual Report on Form 10-K, subsequent Quarterly Reports on Form 10-Q, amendments and other filings with the Securities and Exchange Commission, available at www.sec.gov . The daytime and nighttime promotio...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1498148/000149315226055484/ex99-1.htm",
+    "sha256_proof": "a771e6904560853297d555bf221c81e046ff8910596907f11ad3fb3f7eaa9174"
+  },
+  {
+    "detected_utc": "2026-12-07T11:53:20.148162+00:00",
+    "score": 100,
+    "company": "CHARLES RIVER LABORATORIES INTERNATIONAL, INC.",
+    "ticker": "CRL",
+    "exchange": "NYSE",
+    "industry": "Services-Commercial Physical & Biological Research",
+    "form": "8-K",
+    "file_date": "2026-12-04",
+    "accession": "0000950103-26-018875",
+    "triggers": [
+      "event of default",
+      "going concern",
+      "waiver",
+      "acceleration",
+      "delisting"
+    ],
+    "quote": "...y or Material Adverse Effect) or in any respect (if so qualified) on and as of the First Amendment Effective Date after giving effect hereto; (b) no Default or Event of Default has occurred and is continuing on and as of the First Amendment Effective Date after giving effect hereto; (c) each Loan Party has the corporate power and authority, and the legal right, to make, deliver and perform this Amendment. Each Loan Party has taken all n...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1100682/000095010326018875/dp258188_ex1001.htm",
+    "sha256_proof": "2445c6cc2795641049700e720243c953ff3bf9da427bfa08e5a810a1c87eef37"
+  },
+  {
+    "detected_utc": "2026-12-07T11:53:21.798853+00:00",
+    "score": 100,
+    "company": "CENTURY CASINOS INC /CO/",
+    "ticker": "CNTY",
+    "exchange": "Nasdaq",
+    "industry": "Hotels & Motels",
+    "form": "8-K",
+    "file_date": "2026-12-04",
+    "accession": "0000911147-26-000063",
+    "triggers": [
+      "event of default",
+      "waiver"
+    ],
+    "quote": "... delivers to Landlord a \u201c Renewal Notice \u201d stating that it is irrevocably exercising its right to extend this Lease for one (1) Renewal Term; and (b) no Tenant Event of Default shall have occurred and is continuing on the date Landlord receives the Renewal Notice or on the last day of the then current Term (other than a Tenant Event of Default that is in the process of being cured by a Permitted Leasehold Mortgagee in compliance in all ...",
+    "url": "https://www.sec.gov/Archives/edgar/data/911147/000091114726000063/cnty-20261130xex10_2.htm",
+    "sha256_proof": "3296a368ba120f711ddfcb3a3feb601a461064a12f2e5a2b3f7423b156c306f1"
+  },
+  {
     "detected_utc": "2026-12-05T00:06:17.042082+00:00",
     "score": 100,
     "company": "Innventure, Inc.",
@@ -237,6 +347,24 @@
     "sha256_proof": "37cb9997aad7ce150468b6898547f711671dcc90fee6085eba46e0471164929a"
   },
   {
+    "detected_utc": "2026-12-07T11:53:23.763172+00:00",
+    "score": 90,
+    "company": "DOCUSIGN, INC.",
+    "ticker": "DOCU",
+    "exchange": "Nasdaq",
+    "industry": "Services-Prepackaged Software",
+    "form": "10-Q",
+    "file_date": "2026-12-04",
+    "accession": "0001261333-26-000112",
+    "triggers": [
+      "event of default",
+      "material weakness"
+    ],
+    "quote": "...ntrol. Our failure to comply with the covenants or payment requirements, or the occurrence of other events specified in our credit facility, could result in an event of default under the credit facility, which would give our lenders the right to terminate their commitments to provide additional loans under the credit facility and to declare all borrowings outstanding, together with accrued and unpaid interest and fees, to be immediately...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000112/docu-20261031.htm",
+    "sha256_proof": "53b63c59245855174d7b591aae10f0d4a6f1c653120e8aaae1dd0794be03f12b"
+  },
+  {
     "detected_utc": "2026-12-04T11:58:17.447851+00:00",
     "score": 90,
     "company": "Guidewire Software, Inc.",
@@ -255,6 +383,75 @@
     "sha256_proof": "1af885a24938f267abeffaba05a9cac58d0cb0ef0076cc5a2a52dfd258435f3f"
   },
   {
+    "detected_utc": "2026-12-07T11:53:25.824471+00:00",
+    "score": 85,
+    "company": "PVH CORP. /DE/",
+    "ticker": "PVH",
+    "exchange": "NYSE",
+    "industry": "Men's & Boys' Furnishgs, Work Clothg, & Allied Garments",
+    "form": "10-Q",
+    "file_date": "2026-12-04",
+    "accession": "0000078239-26-000069",
+    "triggers": [
+      "event of default",
+      "acceleration"
+    ],
+    "quote": "...forth in the terms of the 2026 facilities. A breach of any of these operating or financial covenants would result in a default under the 2026 facilities. If an event of default occurs and is continuing, the lenders could elect to declare all amounts then outstanding, together with accrued interest, to be immediately due and payable, which would result in acceleration of the Company\u2019s other debt. 2022 Senior Unsecured Credit Facilities O...",
+    "url": "https://www.sec.gov/Archives/edgar/data/78239/000007823926000069/pvh-20261101.htm",
+    "sha256_proof": "cb85adf9c92cb8a6489bf7dc92b3276ff8c1b28ec4759af09d2d927a8fdd495f"
+  },
+  {
+    "detected_utc": "2026-12-07T11:53:20.643973+00:00",
+    "score": 75,
+    "company": "KUSTOM ENTERTAINMENT, INC.",
+    "ticker": "KUST",
+    "exchange": "Nasdaq",
+    "industry": "Services-Miscellaneous Amusement & Recreation",
+    "form": "8-K",
+    "file_date": "2026-12-04",
+    "accession": "0001493152-26-055441",
+    "triggers": [
+      "forbearance"
+    ],
+    "quote": "...hat could have been asserted in the Notice of Breach), permit the Company to proceed with the Permitted Financings (as defined herein), and provide for Aegis\u2019s forbearance from enforcing the ROFR with respect to the Permitted Financings during the Tolling Period, the tolling of the ELOC Fees during the Tolling Period, and for the termination of the ROFR and the ELOC Fees upon Aegis\u2019s receipt of the Settlement Amount and the Legal Fee Pa...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1342958/000149315226055441/ex10-1.htm",
+    "sha256_proof": "771482eb2d74c6521b0f3a3fe44320772a072904bddfd842ed3fbbcbb3c42abf"
+  },
+  {
+    "detected_utc": "2026-12-07T11:53:18.341136+00:00",
+    "score": 70,
+    "company": "AMASS BRANDS",
+    "ticker": "AMSS",
+    "exchange": "Nasdaq",
+    "industry": "Beverages",
+    "form": "8-K",
+    "file_date": "2026-12-04",
+    "accession": "0001575872-26-000825",
+    "triggers": [
+      "going concern"
+    ],
+    "quote": "...y brand partners; the regulatory treatment of alcohol beverages containing electrolytes; the substantial doubt regarding the Company's ability to continue as a going concern; the Company's need for additional capital; and the factors described under \"Risk Factors\" in the Company's Prospectus dated June 29, 2026 (File No.: 333-297139), its Quarterly Report on Form 10-Q for the quarter ended September 30, 2026 and its other subsequent SEC...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1851491/000157587226000825/amass056_ex99-1.htm",
+    "sha256_proof": "2797d973e54332468e560a70fc8e71f6b5425d0f7f99f0aaefde32188c56b126"
+  },
+  {
+    "detected_utc": "2026-12-07T11:53:18.985481+00:00",
+    "score": 70,
+    "company": "Nexalin Technology, Inc.",
+    "ticker": "NXL",
+    "exchange": "Nasdaq",
+    "industry": "Electromedical & Electrotherapeutic Apparatus",
+    "form": "8-K",
+    "file_date": "2026-12-04",
+    "accession": "0001829126-26-013154",
+    "triggers": [
+      "going concern"
+    ],
+    "quote": "...t obtained or that the proposals are not approved at the reconvened Special Meeting; the Company\u2019s need for additional capital and its ability to continue as a going concern; the Company\u2019s ability to maintain its Nasdaq listing; and the trading price of the Company\u2019s common stock and general market conditions. Additional risks and uncertainties are described under the heading \u201cRisk Factors\u201d in the Company\u2019s most recent Annual Report on ...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626013154/nexalintech_ex99-1.htm",
+    "sha256_proof": "a812b12189022df81794e8e97d704c797134c6ed9dd9b769ccd16fc1b52d68b3"
+  },
+  {
     "detected_utc": "2026-12-05T00:06:19.222211+00:00",
     "score": 70,
     "company": "Exodus Movement, Inc.",
@@ -270,6 +467,40 @@
     "quote": "...whether due to fraud or error. In preparing the consolidated financial statements, management is responsible for assessing the Company\u2019s ability to continue as going concern, disclosing, as applicable matters related to going concern, and using the going concern basis of accounting unless management either intends to liquidate the Company or to cease operations, or has no realistic alternative but to do so. MONAVATE HOLDINGS LIMITED IND...",
     "url": "https://www.sec.gov/Archives/edgar/data/1821534/000119312526488546/d191129dex991.htm",
     "sha256_proof": "68ae27b2487a7e5aa3ca5c8161c908a370539ca1cf1675fe10d95401cb675860"
+  },
+  {
+    "detected_utc": "2026-12-07T11:53:24.467531+00:00",
+    "score": 65,
+    "company": "OOMA INC",
+    "ticker": "OOMA",
+    "exchange": "NYSE",
+    "industry": "Services-Computer Processing & Data Preparation",
+    "form": "10-Q",
+    "file_date": "2026-12-04",
+    "accession": "0001327688-26-000025",
+    "triggers": [
+      "event of default"
+    ],
+    "quote": "... a forward-looking rate published by CME Group Benchmark Administration Limited plus a 0.10 % adjustment, subject to a floor of zero. Upon the occurrence of an event of default, the interest rate on outstanding borrowings increases by 5.00 % per annum. The Company is required to pay a commitment fee on the unused portion of the secured revolving credit facility of 0.35 % per annum. The Credit Agreement includes customary covenants, incl...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1327688/000132768826000025/ooma-20261031.htm",
+    "sha256_proof": "0d9879da718b9093029f8cfad9bc2e3ffa30ffccf24191693be8272fadd09a38"
+  },
+  {
+    "detected_utc": "2026-12-07T11:53:21.138391+00:00",
+    "score": 55,
+    "company": "reAlpha Tech Corp.",
+    "ticker": "AIRE",
+    "exchange": "Nasdaq",
+    "industry": "Real Estate",
+    "form": "8-K",
+    "file_date": "2026-12-04",
+    "accession": "0001213900-26-126938",
+    "triggers": [
+      "delisting"
+    ],
+    "quote": "...ition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610 Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On November 30, 2026, reAlpha Tech Corp. (the \u201cCompany\u201d) received a letter (the \u201cNotice\u201d) from the Listing Qualifications Department (the \u201cStaff\u201d) of The Nasdaq Stock Market LLC (\u201cNasdaq\u201d) ...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1859199/000121390026126938/ea0314585-8k_realpha.htm",
+    "sha256_proof": "4ff322e816db823b00070f78f8ffc4ef883e35f03ff6461fa35c4d4cb297dc42"
   },
   {
     "detected_utc": "2026-12-04T23:07:24.436753+00:00",
@@ -355,6 +586,40 @@
     "quote": "...Energy HRS & CETY Europe (Heat Recovery Solutions), CETY Renewables (Waste to Energy), Engineering & Manufacturing services, and CETY HK (Natural Gas trading). Going Concern The financial statements have been prepared on a going concern basis, which contemplates continuity of operations, realization of assets and liquidation of liabilities in the normal course of business. The Company had a total stockholder\u2019s equity of $ 5,162,792 and ...",
     "url": "https://www.sec.gov/Archives/edgar/data/1329606/000149315226055325/form10-q.htm",
     "sha256_proof": "607660b4d19c49fe5615c3a81f3fd30442f866ebb4dc3ee8321717ea99349ebe"
+  },
+  {
+    "detected_utc": "2026-12-07T11:53:25.247394+00:00",
+    "score": 45,
+    "company": "DILLARD'S, INC.",
+    "ticker": "DDS",
+    "exchange": "TXSE",
+    "industry": "Retail-Department Stores",
+    "form": "10-Q",
+    "file_date": "2026-12-04",
+    "accession": "0000028917-26-000032",
+    "triggers": [
+      "event of default"
+    ],
+    "quote": "...to the participating banks. There are no financial covenant requirements under the credit agreement provided availability exceeds $ 80 million and no specified event of default has occurred or is continuing. In March 2025, the Company amended and extended the credit agreement (the \"2025 amendment\"), replacing the Company\u2019s previous amended credit agreement. The 2025 amendment continues to have the 0.10 % per annum credit spread adjustme...",
+    "url": "https://www.sec.gov/Archives/edgar/data/28917/000002891726000032/dds-20261031x10q.htm",
+    "sha256_proof": "832898c2858e2f67630433d8771e774b421cc582b397a8944d031c05958910d1"
+  },
+  {
+    "detected_utc": "2026-12-07T11:53:29.186308+00:00",
+    "score": 45,
+    "company": "HP INC",
+    "ticker": "HPQ",
+    "exchange": "NYSE",
+    "industry": "Computer & office Equipment",
+    "form": "10-K",
+    "file_date": "2026-12-04",
+    "accession": "0000047217-26-000057",
+    "triggers": [
+      "material weakness"
+    ],
+    "quote": "... was maintained in all material respects. Our audit included obtaining an understanding of internal control over financial reporting, assessing the risk that a material weakness exists, testing and evaluating the design and operating effectiveness of internal control based on the assessed risk, and performing such other procedures as we considered necessary in the circumstances. We believe that our audit provides a reasonable basis for ...",
+    "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm",
+    "sha256_proof": "89da62839dfb149969225a2f5b10a99a04115c823007f16ecd67c8a8fb4119ba"
   },
   {
     "detected_utc": "2026-12-03T21:50:10.155855+00:00",
@@ -479,275 +744,5 @@
     "quote": "...ture Management Services, LLC (together with the Company, the \u201cDebtors\u201d), filed voluntary petitions for relief (collectively, the \u201cBankruptcy Petitions\u201d) under chapter 11 of title 11 of the United States Code (the \u201cBankruptcy Code\u201d) in the United States Bankruptcy Court for the District of Delaware (the \u201cCourt\u201d). The Debtors have requested that their chapter 11 cases (the \u201cChapter 11 Cases\u201d) be jointly administered under the caption In ...",
     "url": "https://www.sec.gov/Archives/edgar/data/2001557/000200155726000209/innv-20261202.htm",
     "sha256_proof": "a01369cd760d2ac598103a3ffa7652d681f17b99e3231bd42202e9b2525a1a51"
-  },
-  {
-    "detected_utc": "2026-12-03T13:15:38.441149+00:00",
-    "score": 95,
-    "company": "Artificial Intelligence Technology Solutions Inc.",
-    "ticker": "AITX",
-    "exchange": "OTC",
-    "industry": "Services-Prepackaged Software",
-    "form": "8-K",
-    "file_date": "2026-12-03",
-    "accession": "0001493152-26-055110",
-    "triggers": [
-      "event of default",
-      "going concern"
-    ],
-    "quote": "...d Reinharz. Separately, Trillium holds a $700,000 convertible promissory note issued by the Company in May 2026. On November 4, 2026, Trillium asserted that an event of default occurred under the note because the Company did not make monthly redemption payments due in August, September and October 2026, and it claims a default amount of approximately $1.08 million plus collection costs. The Company disputes the claim, has reserved all o...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1498148/000149315226055110/ex99-1.htm",
-    "sha256_proof": "6210696ad852fb51c03d87b42e85ea3865a531124458d61479ca1f8e66389cb2"
-  },
-  {
-    "detected_utc": "2026-12-03T15:58:43.126996+00:00",
-    "score": 90,
-    "company": "Teamshares Inc",
-    "ticker": "TMS",
-    "exchange": "Nasdaq",
-    "industry": "Retail-Miscellaneous Retail",
-    "form": "8-K",
-    "file_date": "2026-12-03",
-    "accession": "0002048951-26-000058",
-    "triggers": [
-      "going concern",
-      "delisting"
-    ],
-    "quote": "... or at all; the effect of the issuance of shares of Common Stock in the exchange on the trading price of the Common Stock; Teamshares\u2019 ability to continue as a going concern and to repay or refinance its indebtedness; Teamshares\u2019 ability to identify, acquire and integrate small and medium-sized businesses; and general economic and market conditions. These forward-looking statements are also affected by the risk factors, forward-looking ...",
-    "url": "https://www.sec.gov/Archives/edgar/data/2048951/000204895126000058/teamshares_20261203pressre.htm",
-    "sha256_proof": "2c9329c74bffbe053d35675f0f7398543005c6c270a1d65715231c1dc4666985"
-  },
-  {
-    "detected_utc": "2026-12-03T13:15:44.207244+00:00",
-    "score": 75,
-    "company": "ALEXANDER TECH CORP",
-    "ticker": "UNLISTED",
-    "exchange": "OTC/Private",
-    "industry": "Blank Checks",
-    "form": "NT 10-Q",
-    "file_date": "2026-12-03",
-    "accession": "0002159541-26-000035",
-    "triggers": [
-      "unable to file",
-      "unreasonable effort"
-    ],
-    "quote": "...N, N-CSR, or the transition report or portion thereof, could not be filed within the prescribed time period. (Attach extra Sheets if Needed) The Registrant was unable to file its Quarterly Report on Form 10-Q for the quarter ended July 31, 2026 by the prescribed due date because the Company had not completed its quarter-end closing process / additional time was required to compile and review information relating to July 31 st 2026 / the...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1347491/000215954126000035/atc-nt10q.htm",
-    "sha256_proof": "dba9f039052680888e7eaeca2eddc60c8507f251c4820d90934a3c1bc5b4342f"
-  },
-  {
-    "detected_utc": "2026-12-04T01:45:27.365452+00:00",
-    "score": 70,
-    "company": "CITIUS ONCOLOGY, INC.",
-    "ticker": "CTOR",
-    "exchange": "Nasdaq",
-    "industry": "Pharmaceutical Preparations",
-    "form": "8-K",
-    "file_date": "2026-12-03",
-    "accession": "0001213900-26-126483",
-    "triggers": [
-      "going concern"
-    ],
-    "quote": "...endar year-end; our need for substantial additional funds and our ability to raise additional money to fund our operations for at least the next 12 months as a going concern; our cash resources are expected to fund operations only into the near term, and we may not satisfy the net revenue and liquidity milestones required to draw additional term loan tranches; our ability to successfully commercialize LYMPHIR and establish a sustainable...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1851484/000121390026126483/ea031442301ex99-1.htm",
-    "sha256_proof": "8703b114c9588ee37e6349924c2c9ba6c130b41c4139600c904662b29d40d3fe"
-  },
-  {
-    "detected_utc": "2026-12-04T01:45:28.019835+00:00",
-    "score": 70,
-    "company": "Bionano Genomics, Inc.",
-    "ticker": "BNGO",
-    "exchange": "Nasdaq",
-    "industry": "Laboratory Analytical Instruments",
-    "form": "8-K",
-    "file_date": "2026-12-03",
-    "accession": "0001411690-26-000062",
-    "triggers": [
-      "going concern"
-    ],
-    "quote": "... the private placement; our ability to improve our margins, extend our cash runway and reach a potential pathway to profitability; our ability to continue as a going concern as disclosed in our filings with the SEC, which requires us to manage costs and obtain significant additional financing to fund our strategic plans and commercialization efforts; our ability to execute on our strategy and achieve our objectives; the impact and utili...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000062/bngo-ex99_1.htm",
-    "sha256_proof": "7a531d6723d8bff676de78ccdbc8359e5e96525eddcda6ef9134b68389849832"
-  },
-  {
-    "detected_utc": "2026-12-04T01:45:28.482946+00:00",
-    "score": 70,
-    "company": "Citius Pharmaceuticals, Inc.",
-    "ticker": "CTXR",
-    "exchange": "Nasdaq",
-    "industry": "Pharmaceutical Preparations",
-    "form": "8-K",
-    "file_date": "2026-12-03",
-    "accession": "0001213900-26-126487",
-    "triggers": [
-      "going concern"
-    ],
-    "quote": "...endar year-end; our need for substantial additional funds and our ability to raise additional money to fund our operations for at least the next 12 months as a going concern; our cash resources are expected to fund operations only into the near term, and we may not satisfy the net revenue and liquidity milestones required to draw additional term loan tranches; our ability to successfully commercialize LYMPHIR and establish a sustainable...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1506251/000121390026126487/ea031442401ex99-1.htm",
-    "sha256_proof": "e58607fb4dae6d307bc81afc9aed3ad908ce1b3e044c56cc259555b2921d0dee"
-  },
-  {
-    "detected_utc": "2026-12-04T01:45:29.078038+00:00",
-    "score": 70,
-    "company": "Iron Horse Acquisition II Corp.",
-    "ticker": "IRHO",
-    "exchange": "Nasdaq",
-    "industry": "Services-Business Services, NEC",
-    "form": "8-K",
-    "file_date": "2026-12-03",
-    "accession": "0001213900-26-126243",
-    "triggers": [
-      "going concern"
-    ],
-    "quote": "... commercialize new platform capabilities on anticipated timelines; (ix) the substantial doubt about each of ELECTRA\u2019s and Iron Horse\u2019s ability to continue as a going concern; (x) ELECTRA\u2019s need for additional financing, and the terms of its outstanding indebtedness, including the obligation to repay its senior secured convertible notes in cash at a premium upon closing; (xi) the ability to recognize the anticipated benefits of the Busin...",
-    "url": "https://www.sec.gov/Archives/edgar/data/2051985/000121390026126243/ea031432301ex99-1.htm",
-    "sha256_proof": "28b778d7fcb75de3dfae6879fe6efc1fce20b38fd99880e0a2f491b3f86fb048"
-  },
-  {
-    "detected_utc": "2026-12-04T01:45:34.725020+00:00",
-    "score": 65,
-    "company": "ChargePoint Holdings, Inc.",
-    "ticker": "CHPT",
-    "exchange": "NYSE",
-    "industry": "Miscellaneous Electrical Machinery, Equipment & Supplies",
-    "form": "10-Q",
-    "file_date": "2026-12-03",
-    "accession": "0001628280-26-077173",
-    "triggers": [
-      "material weakness",
-      "acceleration"
-    ],
-    "quote": "... reduced demand for EVs or other adverse effects on the EV market or our business; \u2022 data security breaches or other network outages; \u2022 ChargePoint identifying material weaknesses in its internal control over financial reporting; \u2022 ChargePoint\u2019s success in retaining or recruiting, or changes in its officers, key employees or directors; \u2022 changes in applicable laws or regulations; \u2022 the impact of actual or threatened litigation; \u2022 Charge...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1777393/000162828026077173/chpt-20261031.htm",
-    "sha256_proof": "0e47c8bb8f8241cbaca8ce1a3bae5f742f809c0071de50338856657cec7ca177"
-  },
-  {
-    "detected_utc": "2026-12-03T21:50:16.653159+00:00",
-    "score": 65,
-    "company": "FIVE BELOW, INC",
-    "ticker": "FIVE",
-    "exchange": "Nasdaq",
-    "industry": "Retail-Variety Stores",
-    "form": "10-Q",
-    "file_date": "2026-12-03",
-    "accession": "0001177609-26-000086",
-    "triggers": [
-      "event of default"
-    ],
-    "quote": "...at is calculated based on Lender commitments or Company assets, as the case may be, but which minimum shall not be less than $ 37.5 million. If there exists an event of default or availability under the Revolving Credit Facility is less than 12.5 % of the loan cap for five consecutive business days, amounts in any of the Loan Parties\u2019 or subsidiary guarantors' designated deposit accounts will be transferred daily into a blocked account ...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1177609/000117760926000086/five-20261031.htm",
-    "sha256_proof": "491dc8e4eff665552b2d7f6af8bdc1a49e43ffde96f49ad4bc8132697ff7f99f"
-  },
-  {
-    "detected_utc": "2026-12-03T17:59:14.691668+00:00",
-    "score": 60,
-    "company": "Radiant Strategies Corp",
-    "ticker": "RDSC",
-    "exchange": "OTC",
-    "industry": "Services-Management Consulting Services",
-    "form": "10-Q",
-    "file_date": "2026-12-03",
-    "accession": "0001493152-26-055197",
-    "triggers": [
-      "going concern",
-      "material weakness"
-    ],
-    "quote": "...luation techniques that require inputs that are both significant to the fair value measurement and unobservable (supported by little or no market activity). 3. GOING CONCERN UNCERTAINTIES The accompanying financial statements have been prepared assuming that the Company will continue as a going concern. The Company incurred a net loss and accumulated deficit of $ 16,434 and $ 41,498 for the six months ended October 31, 2026 and a workin...",
-    "url": "https://www.sec.gov/Archives/edgar/data/2056016/000149315226055197/form10-q.htm",
-    "sha256_proof": "ea2408e49aed52fc596fe485dda1a50acf0fe51cbf7b74b205e7f59e852c7bb8"
-  },
-  {
-    "detected_utc": "2026-12-03T13:15:39.851437+00:00",
-    "score": 60,
-    "company": "VIVIC CORP.",
-    "ticker": "VIVC",
-    "exchange": "OTC",
-    "industry": "Services-Miscellaneous Amusement & Recreation",
-    "form": "10-Q",
-    "file_date": "2026-12-03",
-    "accession": "0001493152-26-055119",
-    "triggers": [
-      "going concern",
-      "material weakness"
-    ],
-    "quote": "...e guidance, if currently adopted, will have a material impact on the Company\u2019s condensed consolidated financial statement presentation or disclosures. NOTE 3 \u2013 GOING CONCERN UNCERTAINTIES The accompanying consolidated financial statements have been prepared using the going concern basis of accounting, which contemplates the realization of assets and the satisfaction of liabilities in the normal course of business. 15 The Company had $ 1...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1703073/000149315226055119/form10-q.htm",
-    "sha256_proof": "588f760a1d34909c0fe6bb7db9cbe898a8506c8a351875f9a9ef19f2d93de1ea"
-  },
-  {
-    "detected_utc": "2026-12-03T13:15:39.146096+00:00",
-    "score": 50,
-    "company": "RHINO BITCOIN INC.",
-    "ticker": "RHNO",
-    "exchange": "OTC",
-    "industry": "Construction - Special Trade Contractors",
-    "form": "8-K/A",
-    "file_date": "2026-12-03",
-    "accession": "0001493152-26-055085",
-    "triggers": [
-      "going concern"
-    ],
-    "quote": "...ount - $ 2,017,678 Rhino Digital Inc. Notes to the Financial Statements For the six months ended June 30, 2025 and 2024 (Unaudited) 1. NATURE OF OPERATIONS AND GOING CONCERN Rhino Digital Inc. (the \u201cCompany\u201d) was originally incorporated as Endz Meet, Inc. on November 27, 2019, in the State of Nevada. The Company changed its name to Rhino Digital Inc. on February 24, 2021. The Company developed a comprehensive financial App that allows u...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1785493/000149315226055085/ex99-4.htm",
-    "sha256_proof": "53b6a993a0306e6f43c1a8f131de84820541b742cef11b793168d3790911edba"
-  },
-  {
-    "detected_utc": "2026-12-02T23:36:17.439324+00:00",
-    "score": 100,
-    "company": "Net Power Inc.",
-    "ticker": "NPWR",
-    "exchange": "NYSE",
-    "industry": "Electrical Industrial Apparatus",
-    "form": "8-K",
-    "file_date": "2026-12-02",
-    "accession": "0001104659-26-133820",
-    "triggers": [
-      "event of default",
-      "delisting"
-    ],
-    "quote": "... obligations under the rules of the Securities and Exchange Commission (the \u201cSEC\u201d), and the Company believes that the Notice does not conflict with or cause an event of default under any of the Company\u2019s material agreements. Under Section 802.01C, the Company has six months following its receipt of the Notice to regain compliance with the Price Criteria. The Company can regain compliance at any time during that period if, on the last tr...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1845437/000110465926133820/tm2631054d1_8k.htm",
-    "sha256_proof": "ea639f8c57ffa0392fe4df0b284bd81e7e0c4b5b529142f54c535559b3c7420d"
-  },
-  {
-    "detected_utc": "2026-12-02T23:36:26.426051+00:00",
-    "score": 100,
-    "company": "Golub Capital Private Income Fund S",
-    "ticker": "UNLISTED",
-    "exchange": "OTC/Private",
-    "industry": "",
-    "form": "10-K",
-    "file_date": "2026-12-02",
-    "accession": "0002082557-26-000081",
-    "triggers": [
-      "chapter 11",
-      "event of default",
-      "waiver",
-      "material weakness",
-      "acceleration"
-    ],
-    "quote": "...itors or shareholders. We could be required to defend allegations of lender liability from time to time. Loans to companies operating in workout modes or under Chapter 11 of the U.S. Bankruptcy Code are, in certain circumstances, subject to certain potential liabilities that could exceed the amount of such loan purchased by us. Under common law principles that in some cases form the basis for lender liability claims, if a lender or bond...",
-    "url": "https://www.sec.gov/Archives/edgar/data/2082557/000208255726000081/gpifs-20260930.htm",
-    "sha256_proof": "a4f7111c50da1d8942c70afe0e7548f9adf29ce5d4d276131b35e82811cf39c1"
-  },
-  {
-    "detected_utc": "2026-12-02T23:36:27.534243+00:00",
-    "score": 100,
-    "company": "Golub Capital Private Income Fund I",
-    "ticker": "UNLISTED",
-    "exchange": "OTC/Private",
-    "industry": "",
-    "form": "10-K",
-    "file_date": "2026-12-02",
-    "accession": "0002082559-26-000107",
-    "triggers": [
-      "chapter 11",
-      "event of default",
-      "waiver",
-      "material weakness",
-      "acceleration"
-    ],
-    "quote": "...itors or shareholders. We could be required to defend allegations of lender liability from time to time. Loans to companies operating in workout modes or under Chapter 11 of the U.S. Bankruptcy Code are, in certain circumstances, subject to certain potential liabilities that could exceed the amount of such loan purchased by us. Under common law principles that in some cases form the basis for lender liability claims, if a lender or bond...",
-    "url": "https://www.sec.gov/Archives/edgar/data/2082559/000208255926000107/gpifi-20260930.htm",
-    "sha256_proof": "d5302658fba0e9821e5ca2c91a1503fb45c746a6644a7d71986a40f62bf1bbcd"
   }
 ]
