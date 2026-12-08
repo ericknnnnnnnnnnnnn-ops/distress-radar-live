@@ -77,6 +77,23 @@
     "sha256_proof": "2d184a4ee935c371664d3a73e7b4bef81ac1724fbbd0eb5ccf4015e88005bddb"
   },
   {
+    "detected_utc": "2026-12-07T21:43:47.583820+00:00",
+    "score": 70,
+    "company": "BioStem Technologies, Inc.",
+    "ticker": "BSEM",
+    "exchange": "Nasdaq",
+    "industry": "Biological Products, (No Diagnostic Substances)",
+    "form": "8-K",
+    "file_date": "2026-12-07",
+    "accession": "0001193125-26-489704",
+    "triggers": [
+      "going concern"
+    ],
+    "quote": "...mpany's sales and commercial operations; the Company's ability to obtain financing on terms acceptable to it, or at all; the Company's ability to continue as a going concern; the Company's ability to maintain compliance with Nasdaq's continued listing standards; and the possibility that the Company may be adversely affected by other general economic, business, and/or competitive factors. Additional factors are described under \"Risk Fact...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1658678/000119312526489704/bsem-20261204.htm",
+    "sha256_proof": "9c02b673bf3a1c3b26a0ff697b901875253540971d57c82019ac35b1451ccadc"
+  },
+  {
     "detected_utc": "2026-12-07T11:53:17.337977+00:00",
     "score": 70,
     "company": "TruGolf Holdings, Inc.",
@@ -109,6 +126,23 @@
     "quote": "...rially from the forward-looking statements in this press release, including but not limited to: (i) the Company\u2019s ability to obtain financing and continue as a going concern, as to which, as disclosed in the Company\u2019s filings with the Securities and Exchange Commission (SEC), there is substantial doubt; (ii) the outcome of the Company\u2019s review of its previously issued financial statements, including the restatement and the identificatio...",
     "url": "https://www.sec.gov/Archives/edgar/data/1871638/000187163826000097/ex991-blaizexpressreleaser.htm",
     "sha256_proof": "3e6658f054ba170f69793a4ddfed275d3bcaeb8df96b87bba0a227c30c67a13e"
+  },
+  {
+    "detected_utc": "2026-12-07T21:43:50.589118+00:00",
+    "score": 65,
+    "company": "STAR GROUP, L.P.",
+    "ticker": "SGU",
+    "exchange": "NYSE",
+    "industry": "Retail-Retail Stores, NEC",
+    "form": "10-K",
+    "file_date": "2026-12-07",
+    "accession": "0001193125-26-489707",
+    "triggers": [
+      "event of default"
+    ],
+    "quote": "...ip purposes; \u2022 have a material adverse effect on us if we fail to comply with financial and affirmative and restrictive covenants in our debt agreements and an event of default occurs that is not cured or waived; \u2022 expose us to interest rate risk because a significant portion of our borrowings are at variable rates of interest; and \u2022 limit our flexibility in planning for, or reacting to, changes in our business and the industry in which...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1002590/000119312526489707/sgu-20260930.htm",
+    "sha256_proof": "a742b042d1fb7ef8a6d73dc72448a7a1d052f2d00c433ed25cd15dbbaf74638d"
   },
   {
     "detected_utc": "2026-12-07T19:39:13.255910+00:00",
@@ -695,39 +729,5 @@
     "quote": "...Energy HRS & CETY Europe (Heat Recovery Solutions), CETY Renewables (Waste to Energy), Engineering & Manufacturing services, and CETY HK (Natural Gas trading). Going Concern The financial statements have been prepared on a going concern basis, which contemplates continuity of operations, realization of assets and liquidation of liabilities in the normal course of business. The Company had a total stockholder\u2019s equity of $ 5,162,792 and ...",
     "url": "https://www.sec.gov/Archives/edgar/data/1329606/000149315226055325/form10-q.htm",
     "sha256_proof": "607660b4d19c49fe5615c3a81f3fd30442f866ebb4dc3ee8321717ea99349ebe"
-  },
-  {
-    "detected_utc": "2026-12-07T11:53:25.247394+00:00",
-    "score": 45,
-    "company": "DILLARD'S, INC.",
-    "ticker": "DDS",
-    "exchange": "TXSE",
-    "industry": "Retail-Department Stores",
-    "form": "10-Q",
-    "file_date": "2026-12-04",
-    "accession": "0000028917-26-000032",
-    "triggers": [
-      "event of default"
-    ],
-    "quote": "...to the participating banks. There are no financial covenant requirements under the credit agreement provided availability exceeds $ 80 million and no specified event of default has occurred or is continuing. In March 2025, the Company amended and extended the credit agreement (the \"2025 amendment\"), replacing the Company\u2019s previous amended credit agreement. The 2025 amendment continues to have the 0.10 % per annum credit spread adjustme...",
-    "url": "https://www.sec.gov/Archives/edgar/data/28917/000002891726000032/dds-20261031x10q.htm",
-    "sha256_proof": "832898c2858e2f67630433d8771e774b421cc582b397a8944d031c05958910d1"
-  },
-  {
-    "detected_utc": "2026-12-07T11:53:29.186308+00:00",
-    "score": 45,
-    "company": "HP INC",
-    "ticker": "HPQ",
-    "exchange": "NYSE",
-    "industry": "Computer & office Equipment",
-    "form": "10-K",
-    "file_date": "2026-12-04",
-    "accession": "0000047217-26-000057",
-    "triggers": [
-      "material weakness"
-    ],
-    "quote": "... was maintained in all material respects. Our audit included obtaining an understanding of internal control over financial reporting, assessing the risk that a material weakness exists, testing and evaluating the design and operating effectiveness of internal control based on the assessed risk, and performing such other procedures as we considered necessary in the circumstances. We believe that our audit provides a reasonable basis for ...",
-    "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm",
-    "sha256_proof": "89da62839dfb149969225a2f5b10a99a04115c823007f16ecd67c8a8fb4119ba"
   }
 ]
