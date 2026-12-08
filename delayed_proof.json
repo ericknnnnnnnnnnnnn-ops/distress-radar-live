@@ -162,6 +162,24 @@
     "sha256_proof": "53b21cb7df180b6c9bebc33d9e673a6e0be6097b3b4cce086810e8aa150dfa2e"
   },
   {
+    "detected_utc": "2026-12-07T22:46:46.274978+00:00",
+    "score": 60,
+    "company": "TEG OVERSEAS, INC.",
+    "ticker": "TEGO",
+    "exchange": "OTC",
+    "industry": "Services-Computer Processing & Data Preparation",
+    "form": "10-K",
+    "file_date": "2026-12-07",
+    "accession": "0001213900-26-127325",
+    "triggers": [
+      "going concern",
+      "material weakness"
+    ],
+    "quote": "... of TEG SPV LLC, which has become the Company\u2019s principal business. NOTE 2 \u2013 BASIS OF PREPARATION The accompanying financial statements have been prepared on a going concern basis. At September 30, 2026, the Company had limited operations and an accumulated deficit of $ 198,088 . During the year, the Company raised $ 250,000 through the issuance of 1,000,000 shares of common stock. A related party also forgave a loan of $ 218,311 , whic...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1999261/000121390026127325/ea0314150-10k_tegoverseas.htm",
+    "sha256_proof": "9d20c8c3d64d9cbe8617c1ce85e84ed4ebe2cbe936361d176e8c849bfc0466bc"
+  },
+  {
     "detected_utc": "2026-12-07T14:34:29.017964+00:00",
     "score": 60,
     "company": "Birdie Win Corp",
@@ -712,22 +730,5 @@
     "quote": "... through December 26, 2025, the date the Company concluded it was no longer the primary beneficiary and deconsolidated RLMT \u2013 see Notes 6 and 14. Liquidity and Going Concern The accompanying consolidated financial statements have been prepared assuming the Company will continue as a going concern. Historically, the Company\u2019s primary sources of liquidity have been cash flows from debt and equity financing activities to fund operations. F...",
     "url": "https://www.sec.gov/Archives/edgar/data/1590715/000147793226007420/arec_10q.htm",
     "sha256_proof": "46ba7213f8442fb2f516f6c498ac4e6610c911fe444cd75f5678fc71afc8ab6c"
-  },
-  {
-    "detected_utc": "2026-12-04T11:58:17.003292+00:00",
-    "score": 55,
-    "company": "Clean Energy Technologies, Inc.",
-    "ticker": "CETY",
-    "exchange": "Nasdaq",
-    "industry": "Natural Gas Distribution",
-    "form": "10-Q",
-    "file_date": "2026-12-04",
-    "accession": "0001493152-26-055325",
-    "triggers": [
-      "going concern"
-    ],
-    "quote": "...Energy HRS & CETY Europe (Heat Recovery Solutions), CETY Renewables (Waste to Energy), Engineering & Manufacturing services, and CETY HK (Natural Gas trading). Going Concern The financial statements have been prepared on a going concern basis, which contemplates continuity of operations, realization of assets and liquidation of liabilities in the normal course of business. The Company had a total stockholder\u2019s equity of $ 5,162,792 and ...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1329606/000149315226055325/form10-q.htm",
-    "sha256_proof": "607660b4d19c49fe5615c3a81f3fd30442f866ebb4dc3ee8321717ea99349ebe"
   }
 ]
