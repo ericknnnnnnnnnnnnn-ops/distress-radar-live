@@ -59,6 +59,24 @@
     "sha256_proof": "f44c969cceee18813330a8a0a90a25ee08aea24b419d8d86e59deb508483a9bb"
   },
   {
+    "detected_utc": "2026-12-07T18:02:36.792259+00:00",
+    "score": 75,
+    "company": "Purebase Corp",
+    "ticker": "UNLISTED",
+    "exchange": "OTC/Private",
+    "industry": "Agricultural Chemicals",
+    "form": "8-K",
+    "file_date": "2026-12-07",
+    "accession": "0001493152-26-055550",
+    "triggers": [
+      "going concern",
+      "material weakness"
+    ],
+    "quote": "...tainty, audit scope or accounting principles, except that such reports included an explanatory paragraph with respect to the Company\u2019s ability to continue as a going concern. During the years ended November 30, 2025 and November 30, 2024, and the subsequent interim periods through the date of this report, there were no (a) disagreements (as defined in Item 304(a)(1)(iv) of Regulation S-K and the related instructions) with Turner Stone o...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1575858/000149315226055550/form8-k.htm",
+    "sha256_proof": "2d184a4ee935c371664d3a73e7b4bef81ac1724fbbd0eb5ccf4015e88005bddb"
+  },
+  {
     "detected_utc": "2026-12-07T11:53:17.337977+00:00",
     "score": 70,
     "company": "TruGolf Holdings, Inc.",
@@ -721,25 +739,5 @@
     "quote": "...as not received written notice of the breach from the Lender. If the Lender provides written notice and the Company does not cure the breach within 10 days, an event of default occurs. Upon an event of default, the Lender may require payment of the Default Sum, which includes principal, accrued interest, default interest at an additional 5.0 % per annum and collection costs. The Lender may also convert amounts outstanding into common st...",
     "url": "https://www.sec.gov/Archives/edgar/data/1011060/000149315226055234/form10-q.htm",
     "sha256_proof": "1f9b68d300a06d807095c33eacb6a0e7e477ec087224c4d8f25d827a2ba283c8"
-  },
-  {
-    "detected_utc": "2026-12-03T21:50:11.292567+00:00",
-    "score": 100,
-    "company": "TECHPRECISION CORP",
-    "ticker": "TPCS",
-    "exchange": "Nasdaq",
-    "industry": "Fabricated Structural Metal Products",
-    "form": "10-Q",
-    "file_date": "2026-12-03",
-    "accession": "0001104659-26-134346",
-    "triggers": [
-      "event of default",
-      "going concern",
-      "waiver",
-      "acceleration"
-    ],
-    "quote": "...undrawn capacity under our revolver loan. There was $ 4,027 outstanding under the Loan Agreement on September 30, 2026. The Company acknowledges that a certain event of default has occurred under the Loan Agreement as a result of the Company\u2019s failure to satisfy certain financial debt covenants as of September 30, 2026 and March 31, 2026. 7 Table of Contents \u200b The Bank reserved any and all rights and remedies available to it under the L...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1328792/000110465926134346/tpcs-20260930x10q.htm",
-    "sha256_proof": "5753a0942e001226c6126bfc039e5138d5f2d1fc9dd6c66176a6217d9a16e16a"
   }
 ]
