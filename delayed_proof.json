@@ -163,6 +163,23 @@
     "sha256_proof": "a771e6904560853297d555bf221c81e046ff8910596907f11ad3fb3f7eaa9174"
   },
   {
+    "detected_utc": "2026-12-07T20:45:09.615076+00:00",
+    "score": 40,
+    "company": "SENTIENT BRANDS HOLDINGS INC.",
+    "ticker": "SNBH",
+    "exchange": "OTC",
+    "industry": "Retail-Computer & Computer Software Stores",
+    "form": "8-K",
+    "file_date": "2026-12-07",
+    "accession": "0001493152-26-055592",
+    "triggers": [
+      "material weakness"
+    ],
+    "quote": "...uld have caused it to refer to the matter in its report, within the meaning of Item 304(a)(1)(iv) of Regulation S-K. During that period, Cathedral communicated material weaknesses in internal control over financial reporting, a reportable event under Item 304(a)(1)(v)(A). The Company\u2019s September 30, 2026 Form 10-Q describes three continuing weaknesses. (i) Insufficient written documentation of internal control policies and procedures. (...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1358633/000149315226055592/form8-k.htm",
+    "sha256_proof": "31a4e14e591e0a636a5dd94f445b748bf083631928ccce8cfb2274c81b59c89f"
+  },
+  {
     "detected_utc": "2026-12-07T11:53:20.148162+00:00",
     "score": 100,
     "company": "CHARLES RIVER LABORATORIES INTERNATIONAL, INC.",
@@ -712,28 +729,5 @@
     "quote": "... was maintained in all material respects. Our audit included obtaining an understanding of internal control over financial reporting, assessing the risk that a material weakness exists, testing and evaluating the design and operating effectiveness of internal control based on the assessed risk, and performing such other procedures as we considered necessary in the circumstances. We believe that our audit provides a reasonable basis for ...",
     "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm",
     "sha256_proof": "89da62839dfb149969225a2f5b10a99a04115c823007f16ecd67c8a8fb4119ba"
-  },
-  {
-    "detected_utc": "2026-12-03T21:50:10.155855+00:00",
-    "score": 100,
-    "company": "AMERICAS CARMART INC",
-    "ticker": "CRMT",
-    "exchange": "Nasdaq",
-    "industry": "Retail-Auto Dealers & Gasoline Stations",
-    "form": "8-K",
-    "file_date": "2026-12-03",
-    "accession": "0001171843-26-007890",
-    "triggers": [
-      "chapter 11",
-      "chapter 7",
-      "event of default",
-      "forbearance",
-      "going concern",
-      "waiver",
-      "acceleration"
-    ],
-    "quote": "...e recitals shall have the respective meanings set forth for such terms in Section 1.1 hereof; WHEREAS, the Credit Parties have commenced voluntary cases (the \u201c Chapter 11 Cases \u201d) under Chapter 11 of the Bankruptcy Code in the United States Bankruptcy Court for the Southern District of Texas, Houston Division (the \u201c Bankruptcy Court \u201d), and the Credit Parties continue to operate their businesses and manage their properties as debtors-in...",
-    "url": "https://www.sec.gov/Archives/edgar/data/799850/000117184326007890/exh_101.htm",
-    "sha256_proof": "dafa9ddf970ec1da5a84a595cff3dbffdae6815d53eabd2fe8687438d8fe6af4"
   }
 ]
