@@ -111,6 +111,23 @@
     "sha256_proof": "3e6658f054ba170f69793a4ddfed275d3bcaeb8df96b87bba0a227c30c67a13e"
   },
   {
+    "detected_utc": "2026-12-07T19:39:13.255910+00:00",
+    "score": 65,
+    "company": "VIRCO MFG CORPORATION",
+    "ticker": "VIRC",
+    "exchange": "Nasdaq",
+    "industry": "Public Bldg & Related Furniture",
+    "form": "10-Q",
+    "file_date": "2026-12-07",
+    "accession": "0001628280-26-077668",
+    "triggers": [
+      "event of default"
+    ],
+    "quote": "....00 applies only if excess availability falls below 17.5 % of the $ 40.0 million revolving credit commitment, excluding the seasonal over-advance, or during an event of default. Capital expenditures are limited to $ 7.0 million annually for the fiscal year ending January 31, 2027 and $ 6.0 million annually thereafter. The agreement also requires total borrowings to be reduced to no more than $ 5.0 million for at least 30 consecutive day...",
+    "url": "https://www.sec.gov/Archives/edgar/data/751365/000162828026077668/virc-20261031.htm",
+    "sha256_proof": "53b21cb7df180b6c9bebc33d9e673a6e0be6097b3b4cce086810e8aa150dfa2e"
+  },
+  {
     "detected_utc": "2026-12-07T14:34:29.017964+00:00",
     "score": 60,
     "company": "Birdie Win Corp",
@@ -718,26 +735,5 @@
     "quote": "...e recitals shall have the respective meanings set forth for such terms in Section 1.1 hereof; WHEREAS, the Credit Parties have commenced voluntary cases (the \u201c Chapter 11 Cases \u201d) under Chapter 11 of the Bankruptcy Code in the United States Bankruptcy Court for the Southern District of Texas, Houston Division (the \u201c Bankruptcy Court \u201d), and the Credit Parties continue to operate their businesses and manage their properties as debtors-in...",
     "url": "https://www.sec.gov/Archives/edgar/data/799850/000117184326007890/exh_101.htm",
     "sha256_proof": "dafa9ddf970ec1da5a84a595cff3dbffdae6815d53eabd2fe8687438d8fe6af4"
-  },
-  {
-    "detected_utc": "2026-12-03T21:50:10.648450+00:00",
-    "score": 100,
-    "company": "Nordicus Partners Corp",
-    "ticker": "NORD",
-    "exchange": "Nasdaq",
-    "industry": "Biological Products, (No Diagnostic Substances)",
-    "form": "10-Q",
-    "file_date": "2026-12-03",
-    "accession": "0001493152-26-055234",
-    "triggers": [
-      "event of default",
-      "going concern",
-      "waiver",
-      "material weakness",
-      "acceleration"
-    ],
-    "quote": "...as not received written notice of the breach from the Lender. If the Lender provides written notice and the Company does not cure the breach within 10 days, an event of default occurs. Upon an event of default, the Lender may require payment of the Default Sum, which includes principal, accrued interest, default interest at an additional 5.0 % per annum and collection costs. The Lender may also convert amounts outstanding into common st...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1011060/000149315226055234/form10-q.htm",
-    "sha256_proof": "1f9b68d300a06d807095c33eacb6a0e7e477ec087224c4d8f25d827a2ba283c8"
   }
 ]
