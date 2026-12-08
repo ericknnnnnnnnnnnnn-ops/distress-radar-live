@@ -1,5 +1,44 @@
 [
   {
+    "detected_utc": "2026-12-07T14:34:28.008099+00:00",
+    "score": 100,
+    "company": "WhiteHorse Finance, Inc.",
+    "ticker": "WHF",
+    "exchange": "Nasdaq",
+    "industry": "",
+    "form": "8-K",
+    "file_date": "2026-12-07",
+    "accession": "0001104659-26-135032",
+    "triggers": [
+      "event of default",
+      "going concern",
+      "waiver",
+      "acceleration"
+    ],
+    "quote": "... mean \u201cto but excluding\u201d; and the word \u201cthrough\u201d means \u201cto and including\u201d; (l) a Potential Default is \u201ccontinuing\u201d if it has not been remedied or waived and an Event of Default is \u201ccontinuing\u201d if it has not been waived; and (m) section headings herein and in the other Note Documents are included for convenience of reference only and shall not affect the interpretation of this Promissory Note or any other Note Document. 1.3 Accounting Te...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1552198/000110465926135032/whf-ex10d1.htm",
+    "sha256_proof": "663a04c1c385a405a55b925dd9185916671468a33dcd8fdcb5fc8565b6e3277b"
+  },
+  {
+    "detected_utc": "2026-12-07T14:34:28.497119+00:00",
+    "score": 100,
+    "company": "Borealis Foods Inc.",
+    "ticker": "BRLS",
+    "exchange": "Nasdaq",
+    "industry": "Food and Kindred Products",
+    "form": "8-K",
+    "file_date": "2026-12-07",
+    "accession": "0001213900-26-127060",
+    "triggers": [
+      "event of default",
+      "going concern",
+      "waiver"
+    ],
+    "quote": "...insecure in its expectation that Seller will fully perform all of its obligations under this Agreement. Upon the occurrence of Default under this Agreement, an event of default shall be deemed to have occurred under any and all the Factoring Documents, and upon the occurrence of Default under any of the Factoring Documents, an event of Default shall be deemed to have occurred under this Agreement. Purchaser, in its sole discretion, shal...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1852973/000121390026127060/ea031448601ex10-1.htm",
+    "sha256_proof": "0c11b48937e63f2aba1336024c479844409e756bd7e896bb9f9baf5bf69c36a7"
+  },
+  {
     "detected_utc": "2026-12-07T11:53:19.535993+00:00",
     "score": 100,
     "company": "HAWAIIAN ELECTRIC INDUSTRIES INC",
@@ -52,6 +91,24 @@
     "quote": "...rially from the forward-looking statements in this press release, including but not limited to: (i) the Company\u2019s ability to obtain financing and continue as a going concern, as to which, as disclosed in the Company\u2019s filings with the Securities and Exchange Commission (SEC), there is substantial doubt; (ii) the outcome of the Company\u2019s review of its previously issued financial statements, including the restatement and the identificatio...",
     "url": "https://www.sec.gov/Archives/edgar/data/1871638/000187163826000097/ex991-blaizexpressreleaser.htm",
     "sha256_proof": "3e6658f054ba170f69793a4ddfed275d3bcaeb8df96b87bba0a227c30c67a13e"
+  },
+  {
+    "detected_utc": "2026-12-07T14:34:29.017964+00:00",
+    "score": 60,
+    "company": "Birdie Win Corp",
+    "ticker": "BRWC",
+    "exchange": "OTC",
+    "industry": "Services-Educational Services",
+    "form": "10-Q",
+    "file_date": "2026-12-07",
+    "accession": "0001493152-26-055535",
+    "triggers": [
+      "going concern",
+      "material weakness"
+    ],
+    "quote": "...and 2025 presented are not necessarily indicative of the results to be expected for the full year. The Company has adopted July 31 as its fiscal year end. F- 5 Going Concern The accompanying financial statements have been prepared on a going concern basis, which contemplates the realization of assets and the settlement of liabilities and commitments in the normal course of business. For the three months ended October 31, 2026, the Compa...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1873213/000149315226055535/form10-q.htm",
+    "sha256_proof": "8cac981724bb1298a38d24bef364898611c00681755a384b6fed5b4bd492535e"
   },
   {
     "detected_utc": "2026-12-07T11:53:22.308174+00:00",
@@ -684,65 +741,5 @@
     "quote": "...undrawn capacity under our revolver loan. There was $ 4,027 outstanding under the Loan Agreement on September 30, 2026. The Company acknowledges that a certain event of default has occurred under the Loan Agreement as a result of the Company\u2019s failure to satisfy certain financial debt covenants as of September 30, 2026 and March 31, 2026. 7 Table of Contents \u200b The Bank reserved any and all rights and remedies available to it under the L...",
     "url": "https://www.sec.gov/Archives/edgar/data/1328792/000110465926134346/tpcs-20260930x10q.htm",
     "sha256_proof": "5753a0942e001226c6126bfc039e5138d5f2d1fc9dd6c66176a6217d9a16e16a"
-  },
-  {
-    "detected_utc": "2026-12-03T19:55:57.612492+00:00",
-    "score": 100,
-    "company": "America Great Health",
-    "ticker": "UNLISTED",
-    "exchange": "OTC/Private",
-    "industry": "Pharmaceutical Preparations",
-    "form": "10-K",
-    "file_date": "2026-12-03",
-    "accession": "0001185185-26-005757",
-    "triggers": [
-      "forbearance",
-      "going concern",
-      "waiver",
-      "material weakness",
-      "acceleration"
-    ],
-    "quote": "... 24, 2021 Payment Default 60,000 62,236 Scheduled principal & interest payment missed Late fee of 0.1% per day on overdue amount Total 700,000 690,032 Waivers, Forbearance, and Debt Restructuring Negotiations: Waivers and Forbearance: As of June 30, 2026, and through the date these consolidated financial statements were issued, the Company has not obtained any formal waivers or forbearance agreements from the respective creditors regard...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1098009/000118518526005757/aagh10k063026.htm",
-    "sha256_proof": "cc5f3623bf184c496de009cf36c9eae7f5007411c9e9c6b8468aecefa7dd1bfc"
-  },
-  {
-    "detected_utc": "2026-12-03T17:59:10.804465+00:00",
-    "score": 100,
-    "company": "NEXT-ChemX Corporation.",
-    "ticker": "UNLISTED",
-    "exchange": "OTC/Private",
-    "industry": "Miscellaneous Chemical Products",
-    "form": "10-Q/A",
-    "file_date": "2026-12-03",
-    "accession": "0001493152-26-055203",
-    "triggers": [
-      "chapter 7",
-      "forbearance",
-      "going concern",
-      "material weakness"
-    ],
-    "quote": "...king statements contained herein to reflect future events or developments. Overview The Company was organized on August 13, 2014, as a Nevada corporation under Chapter 78 of the Nevada Revised Statutes. The Company\u2019s registered address is 1100 South 10 th Street, Las Vegas, NV, 89104, USA. Overview of the Business Since April 27, 2021, the Company has changed its business entirely with the acquisition of intellectual property assets rel...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1657045/000149315226055203/form10-qa.htm",
-    "sha256_proof": "17308a80838ab800efbd44170dc1009477be48b0809f7237da4eb13d09aa65eb"
-  },
-  {
-    "detected_utc": "2026-12-03T15:58:42.702512+00:00",
-    "score": 100,
-    "company": "Innventure, Inc.",
-    "ticker": "INV",
-    "exchange": "Nasdaq",
-    "industry": "Blank Checks",
-    "form": "8-K",
-    "file_date": "2026-12-03",
-    "accession": "0002001557-26-000209",
-    "triggers": [
-      "chapter 11",
-      "event of default",
-      "going concern"
-    ],
-    "quote": "...ture Management Services, LLC (together with the Company, the \u201cDebtors\u201d), filed voluntary petitions for relief (collectively, the \u201cBankruptcy Petitions\u201d) under chapter 11 of title 11 of the United States Code (the \u201cBankruptcy Code\u201d) in the United States Bankruptcy Court for the District of Delaware (the \u201cCourt\u201d). The Debtors have requested that their chapter 11 cases (the \u201cChapter 11 Cases\u201d) be jointly administered under the caption In ...",
-    "url": "https://www.sec.gov/Archives/edgar/data/2001557/000200155726000209/innv-20261202.htm",
-    "sha256_proof": "a01369cd760d2ac598103a3ffa7652d681f17b99e3231bd42202e9b2525a1a51"
   }
 ]
