@@ -1,5 +1,24 @@
 [
   {
+    "detected_utc": "2026-12-08T18:54:41.144312+00:00",
+    "score": 100,
+    "company": "Polomar Health Services, Inc.",
+    "ticker": "PMHS",
+    "exchange": "OTC",
+    "industry": "Pharmaceutical Preparations",
+    "form": "10-Q/A",
+    "file_date": "2026-12-08",
+    "accession": "0001493152-26-055815",
+    "triggers": [
+      "forbearance",
+      "going concern",
+      "material weakness"
+    ],
+    "quote": "...esolve issues regarding product manufacturing, testing delays, marketing challenges and delays associated with ongoing clinical trials. The Company granted FHH forbearance on the $ 200,000 payment that was due the Company on January 9, 2026, while the parties attempted to resolve their respective concerns regarding the inhaled sildenafil. On April 23, 2026, FHH advised the Company of their intent to terminate and rescind the Product Ful...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1265521/000149315226055815/form10-qa.htm",
+    "sha256_proof": "b1d13d0fff3305403c89a21c5cf7c2c43aee1637fb82b17139d8bb8c498514c9"
+  },
+  {
     "detected_utc": "2026-12-08T16:49:50.434384+00:00",
     "score": 100,
     "company": "J.P. Morgan Real Estate Income Trust, Inc.",
@@ -706,24 +725,5 @@
     "quote": "...Code. (iii) The rights given to Dealer hereunder, under each Supplemental Confirmation, the Agreement and any Credit Support Document upon the occurrence of an Event of Default with respect to the other party constitute a \u201ccontractual right\u201d to cause the liquidation, termination or acceleration of, and to offset or net out termination values, payment amounts and other transfer obligations under or in connection with a \u201csecurities contra...",
     "url": "https://www.sec.gov/Archives/edgar/data/49600/000114036126047065/ny20086994x2_ex1-1.htm",
     "sha256_proof": "b3738c3ad10cfa66fba2f7e6eb87bb36111b16e4a4e75d171f4d682caf6218a8"
-  },
-  {
-    "detected_utc": "2026-12-04T22:03:30.096190+00:00",
-    "score": 100,
-    "company": "FARADAY FUTURE INTELLIGENT ELECTRIC INC.",
-    "ticker": "FFAI",
-    "exchange": "Nasdaq",
-    "industry": "Motor Vehicles & Passenger Car Bodies",
-    "form": "8-K",
-    "file_date": "2026-12-04",
-    "accession": "0001213900-26-126904",
-    "triggers": [
-      "going concern",
-      "material weakness",
-      "delisting"
-    ],
-    "quote": "...risk factors are in our SEC filings. Important factors that may affect actual results or outcomes include, among others: the Company\u2019s ability to continue as a going concern and improve its liquidity and financial position; the Company\u2019s ability to pay its outstanding obligations, which it currently lacks; the availability of sufficient share capital to meet its current obligations and execute on its strategy; the willingness of convert...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1805521/000121390026126904/ea031453101ex99-1.htm",
-    "sha256_proof": "00cf30d41909f5dc1948dcea092fa2ac747a538006f884f7f1fde12926a40ec7"
   }
 ]
