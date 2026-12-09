@@ -1,5 +1,26 @@
 [
   {
+    "detected_utc": "2026-12-08T16:49:50.434384+00:00",
+    "score": 100,
+    "company": "J.P. Morgan Real Estate Income Trust, Inc.",
+    "ticker": "UNLISTED",
+    "exchange": "OTC/Private",
+    "industry": "Real Estate Investment Trusts",
+    "form": "8-K",
+    "file_date": "2026-12-08",
+    "accession": "0001628280-26-077853",
+    "triggers": [
+      "event of default",
+      "forbearance",
+      "going concern",
+      "waiver",
+      "acceleration"
+    ],
+    "quote": "...ief Laws from time to time in effect which affect the enforcement of creditors\u2019 rights in general and the availability of equitable remedies; (e) no Default or Event of Default exists or would result from the consummation of the transactions contemplated by this Amendment or the Amended Credit Agreement; and (f) the representations and warranties contained in Article V of the Credit Agreement and the other Loan Documents are true and co...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1893262/000162828026077853/exhibit103-secondamendment.htm",
+    "sha256_proof": "473d5758797a8600ab35c90d3631a9ce69021490ef570c67c0f367d0604d674c"
+  },
+  {
     "detected_utc": "2026-12-08T15:42:49.545841+00:00",
     "score": 100,
     "company": "M2i Global, Inc.",
@@ -141,6 +162,23 @@
     "quote": "...ition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610 Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On December 7, 2026, FibroBiologics, Inc. (the \u201cCompany\u201d) received an Additional Staff Determination letter (the \u201cStaff Determination\u201d) from the Listing Qualifications Department of The Nas...",
     "url": "https://www.sec.gov/Archives/edgar/data/1958777/000119312526489977/fblg-20261207.htm",
     "sha256_proof": "f5149b327deb0edaa34c89a448c001bba7561ed9f28bddcaf783303ef720b55e"
+  },
+  {
+    "detected_utc": "2026-12-08T16:49:48.970845+00:00",
+    "score": 50,
+    "company": "C2 Blockchain, Inc.",
+    "ticker": "UNLISTED",
+    "exchange": "OTC/Private",
+    "industry": "Finance Services",
+    "form": "8-K",
+    "file_date": "2026-12-08",
+    "accession": "0001882781-26-000049",
+    "triggers": [
+      "going concern"
+    ],
+    "quote": "... 2025, and 2024 expressed an unqualified opinion and included an explanatory paragraph regarding substantial doubt about the Company\u2019s ability to continue as a going concern. The report did not contain an adverse opinion or a disclaimer of opinion. Except for the going-concern disclosure, the report was not qualified or modified as to uncertainty, audit scope, or accounting principles. In connection with the audit for the fiscal year en...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1882781/000188278126000049/form8kcblo12926o.htm",
+    "sha256_proof": "af84d3f30f7d6bc9ba37c435bf47f77d76479ba88bfe1126f69a55ce01154e34"
   },
   {
     "detected_utc": "2026-12-08T13:13:52.689579+00:00",
@@ -687,44 +725,5 @@
     "quote": "...risk factors are in our SEC filings. Important factors that may affect actual results or outcomes include, among others: the Company\u2019s ability to continue as a going concern and improve its liquidity and financial position; the Company\u2019s ability to pay its outstanding obligations, which it currently lacks; the availability of sufficient share capital to meet its current obligations and execute on its strategy; the willingness of convert...",
     "url": "https://www.sec.gov/Archives/edgar/data/1805521/000121390026126904/ea031453101ex99-1.htm",
     "sha256_proof": "00cf30d41909f5dc1948dcea092fa2ac747a538006f884f7f1fde12926a40ec7"
-  },
-  {
-    "detected_utc": "2026-12-04T22:03:31.673524+00:00",
-    "score": 100,
-    "company": "Fathom Holdings Inc.",
-    "ticker": "FTHM",
-    "exchange": "Nasdaq",
-    "industry": "Real Estate Agents & Managers (For Others)",
-    "form": "8-K",
-    "file_date": "2026-12-04",
-    "accession": "0001437749-26-038929",
-    "triggers": [
-      "event of default",
-      "waiver",
-      "delisting"
-    ],
-    "quote": "..., $0.3 million of accrued and unpaid interest (including deferred interest) and $0.1 million of weekly extension fees. As a result of the Default, an automatic Event of Default was triggered under the terms of the Notes. Accordingly, all rights and remedies available to each Holder under the Notes became exercisable in accordance with its terms, including the right to accelerate repayment of all outstanding principal and accrued and unp...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1753162/000143774926038929/fthm20261203_8k.htm",
-    "sha256_proof": "9e76ce58a97e187acc57124d17464ae00573782ccdd158dc09cf104e3a8e9035"
-  },
-  {
-    "detected_utc": "2026-12-04T22:03:33.320705+00:00",
-    "score": 100,
-    "company": "ITT INC.",
-    "ticker": "ITT",
-    "exchange": "NYSE",
-    "industry": "Pumps & Pumping Equipment",
-    "form": "8-K",
-    "file_date": "2026-12-04",
-    "accession": "0000216228-26-000085",
-    "triggers": [
-      "event of default",
-      "going concern",
-      "waiver",
-      "acceleration"
-    ],
-    "quote": "...btor relief Laws of the United States or other applicable jurisdictions from time to time in effect. \u201cDefault\u201d means any event or condition that constitutes an Event of Default or that, with the giving of any notice, the passage of time, or both, would be an Event of Default. \u201cDefault Rate\u201d means an interest rate equal to (i) the Base Rate plus (ii) two percent (2%) per annum; provided, that, with respect to a Term SOFR Loan, the Defaul...",
-    "url": "https://www.sec.gov/Archives/edgar/data/216228/000021622826000085/exhibit101_amendmentxno1.htm",
-    "sha256_proof": "0a4aa0354b067e863120fccde74154b96a33ad896f4f496f17c1ca26624960ba"
   }
 ]
