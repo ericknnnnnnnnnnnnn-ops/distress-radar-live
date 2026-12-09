@@ -18,6 +18,42 @@
     "sha256_proof": "dde25333f2b93c4d7f62644514147a14169cf538c90da23f00d80c68240d3b03"
   },
   {
+    "detected_utc": "2026-12-08T13:13:52.224508+00:00",
+    "score": 90,
+    "company": "Newton Golf Company, Inc.",
+    "ticker": "NWTG",
+    "exchange": "Nasdaq",
+    "industry": "Sporting & Athletic Goods, NEC",
+    "form": "8-K",
+    "file_date": "2026-12-08",
+    "accession": "0001493152-26-055769",
+    "triggers": [
+      "going concern",
+      "delisting"
+    ],
+    "quote": "...lution; the Company\u2019s ability to obtain additional debt or equity financing and achieve improved operating performance, upon which its ability to continue as a going concern depends; and the ability to reach definitive distribution agreements; and other risks detailed from time to time in the Company\u2019s filings with the Securities and Exchange Commission (SEC), including its most recent Annual Report on Form 10-K and subsequent Quarterly...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1934245/000149315226055769/ex99-1.htm",
+    "sha256_proof": "d5190214d2f177c924ad8b2a56c422757dae83b65e72f7c653efd010cf17783f"
+  },
+  {
+    "detected_utc": "2026-12-08T13:13:54.390214+00:00",
+    "score": 85,
+    "company": "Yext, Inc.",
+    "ticker": "YEXT",
+    "exchange": "NYSE",
+    "industry": "Services-Computer Processing & Data Preparation",
+    "form": "10-Q",
+    "file_date": "2026-12-08",
+    "accession": "0001628280-26-077812",
+    "triggers": [
+      "event of default",
+      "acceleration"
+    ],
+    "quote": "...ent defaults, and the occurrence of certain change of control events. Non-compliance with one or more of the covenants and restrictions or the occurrence of an event of default could result in the full or partial principal balance of the May 2025 Credit Agreement becoming immediately due and payable and termination of the commitments. The Term Loans are subject to certain mandatory prepayment events, including an excess cash flow sweep ...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1614178/000162828026077812/yext-20261031.htm",
+    "sha256_proof": "bef4630dee17a02fb165943b28964d410d9b01b452229085595d037d4c82b958"
+  },
+  {
     "detected_utc": "2026-12-08T11:56:45.616942+00:00",
     "score": 70,
     "company": "Planet Green Holdings Corp.",
@@ -35,6 +71,23 @@
     "sha256_proof": "e7e88aa6fa58a933ddbab853eacef733691a16096e146195c33b125b72d8930a"
   },
   {
+    "detected_utc": "2026-12-08T13:13:53.224697+00:00",
+    "score": 55,
+    "company": "BuzzFeed, Inc.",
+    "ticker": "BZFD",
+    "exchange": "Nasdaq",
+    "industry": "Communications Services, NEC",
+    "form": "8-K",
+    "file_date": "2026-12-08",
+    "accession": "0001828972-26-000186",
+    "triggers": [
+      "delisting"
+    ],
+    "quote": "...ition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u00a8 Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On December 4, 2026, BuzzFeed, Inc. (the \u201cCompany\u201d) received a letter (the \u201cNotice\u201d) from the Listing Qualifications Department (the \u201cStaff\u201d) of The Nasdaq Stock Market LLC (\u201cNasdaq\u201d) notif...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1828972/000182897226000186/bzfd-20261204.htm",
+    "sha256_proof": "281f6ed8beb0242266668662939450a28d3988a98b3d87fa915f119b98557d69"
+  },
+  {
     "detected_utc": "2026-12-08T11:56:47.106333+00:00",
     "score": 55,
     "company": "FibroBiologics, Inc.",
@@ -50,6 +103,23 @@
     "quote": "...ition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610 Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On December 7, 2026, FibroBiologics, Inc. (the \u201cCompany\u201d) received an Additional Staff Determination letter (the \u201cStaff Determination\u201d) from the Listing Qualifications Department of The Nas...",
     "url": "https://www.sec.gov/Archives/edgar/data/1958777/000119312526489977/fblg-20261207.htm",
     "sha256_proof": "f5149b327deb0edaa34c89a448c001bba7561ed9f28bddcaf783303ef720b55e"
+  },
+  {
+    "detected_utc": "2026-12-08T13:13:52.689579+00:00",
+    "score": 50,
+    "company": "Palisades Venture Inc.",
+    "ticker": "PVIT",
+    "exchange": "OTC",
+    "industry": "Services-Computer Processing & Data Preparation",
+    "form": "8-K",
+    "file_date": "2026-12-08",
+    "accession": "0001683168-26-009348",
+    "triggers": [
+      "going concern"
+    ],
+    "quote": "... or accounting, except that the report contained an explanatory paragraph stating that there was substantial doubt about the Company\u2019s ability to continue as a going concern. c. Our Board of Directors participated in and approved the decision to change independent accountants. Through the period covered by the financial audit for the year ended December 31, 2025, through the review of quarter ended September 30, 2026, and since that dat...",
+    "url": "https://www.sec.gov/Archives/edgar/data/2010982/000168316826009348/palisades_8k.htm",
+    "sha256_proof": "171ff7d10f6663c73559de961a3f8eb571728293f710f8a276308b82b91be814"
   },
   {
     "detected_utc": "2026-12-08T11:56:49.520722+00:00",
@@ -656,86 +726,5 @@
     "quote": "...i) (Borrowing Base Deficiency); (ii) Section 3.4(b)(ii) (LPA Debt Limitations); (iii) Section 3.4(c) (Mandatory Prepayment Events - Full Repayments); or (b) an Event of Default, irrespective of whether any payment is due or any grace period has expired. \u201cAdministrative Agent\u201d means Goldman Sachs Bank USA, as administrative agent for the Lenders and as collateral agent for the benefit of the Lenders. \u201cAdministrative Agent Account\u201d means ...",
     "url": "https://www.sec.gov/Archives/edgar/data/2122354/000212235426000001/tmb-ex10d10.htm",
     "sha256_proof": "d1c9b630ac9dccf360b2d65075147dbe8970e5656dd38fda8e53e39ae6037060"
-  },
-  {
-    "detected_utc": "2026-12-04T11:58:12.658536+00:00",
-    "score": 100,
-    "company": "Karyopharm Therapeutics Inc.",
-    "ticker": "KPTIQ",
-    "exchange": "OTC",
-    "industry": "Pharmaceutical Preparations",
-    "form": "8-K",
-    "file_date": "2026-12-04",
-    "accession": "0001193125-26-487276",
-    "triggers": [
-      "chapter 11",
-      "chapter 7",
-      "event of default",
-      "waiver",
-      "acceleration",
-      "delisting"
-    ],
-    "quote": "...peutics Inc. (the \u201cCompany\u201d) and its subsidiary, KPT Texas LLC (the \u201cSubsidiary\u201d and, together with the Company, the \u201cDebtors\u201d) filed voluntary petitions under Chapter 11 of title 11 of the United States Code (the \u201cBankruptcy Code\u201d) in the United States Bankruptcy Court for the Southern District of Texas, Houston Division (such court, the \u201cCourt\u201d and such cases, the \u201cCases\u201d), filed a Joint Prepackaged Chapter 11 Plan of Karyopharm Thera...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1503802/000119312526487276/d33471d8k.htm",
-    "sha256_proof": "90d11f93f066b9a06c04397ce464e9ad4e70e6a6e5f1451d273e1ae2b2c7a3bd"
-  },
-  {
-    "detected_utc": "2026-12-04T11:58:13.462804+00:00",
-    "score": 100,
-    "company": "Exyn Technologies, Inc.",
-    "ticker": "EXYN",
-    "exchange": "Nasdaq",
-    "industry": "Services-Prepackaged Software",
-    "form": "10-Q/A",
-    "file_date": "2026-12-04",
-    "accession": "0001104659-26-134469",
-    "triggers": [
-      "event of default",
-      "material weakness",
-      "acceleration"
-    ],
-    "quote": "...ted to these terms. \u200b i Table of Contents \u200b The Company determined that the variable-share settlement features, the change of control repayment feature and the event of default acceleration feature were not clearly and closely related to the debt host and bifurcated them as a single compound derivative liability measured at fair value, with changes in fair value recognized in non-operating income (expense) on the condensed consolidated ...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1960355/000110465926134469/exyn-20260630x10qa.htm",
-    "sha256_proof": "d66595352ea71d270be6436fcd7900c9ff12e77466aa3386c7729f5d267b7d63"
-  },
-  {
-    "detected_utc": "2026-12-04T11:58:14.098855+00:00",
-    "score": 100,
-    "company": "Exyn Technologies, Inc.",
-    "ticker": "EXYN",
-    "exchange": "Nasdaq",
-    "industry": "Services-Prepackaged Software",
-    "form": "10-Q/A",
-    "file_date": "2026-12-04",
-    "accession": "0001104659-26-134465",
-    "triggers": [
-      "event of default",
-      "forbearance",
-      "going concern",
-      "material weakness",
-      "acceleration"
-    ],
-    "quote": "...mbedded derivatives related to these terms. The Company determined that the variable-share settlement features, the change of control repayment feature and the event of default acceleration feature were not clearly and closely related to the debt host and bifurcated them as a single compound derivative liability measured at fair value, with changes in fair value recognized in non-operating income (expense) on the condensed consolidated ...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1960355/000110465926134465/exyn-20260331x10qa.htm",
-    "sha256_proof": "d78fe15e9ce22f7746fa1065b691245013d87be77ae0545ed50d5dd0e785c7e6"
-  },
-  {
-    "detected_utc": "2026-12-04T11:58:17.938772+00:00",
-    "score": 100,
-    "company": "Uranium Royalty Corp.",
-    "ticker": "UROY",
-    "exchange": "Nasdaq",
-    "industry": "Miscellaneous Metal Ores",
-    "form": "10-K/A",
-    "file_date": "2026-12-04",
-    "accession": "0001493152-26-055321",
-    "triggers": [
-      "event of default",
-      "material weakness",
-      "acceleration"
-    ],
-    "quote": "...e Agreement, Sweetwater Royalties LLC is not permitted to make distributions, other than certain permitted tax distributions, unless (1) there is no default or event of default under the Royalty Notes Purchase Agreement at the time of payment of such distribution, (2) all current and accrued payments of principal and interest on the Royalty Notes that are due and payable have been paid in full, (3) the Debt Service Reserve Account (as d...",
-    "url": "https://www.sec.gov/Archives/edgar/data/2143673/000149315226055321/form10-ka.htm",
-    "sha256_proof": "37cb9997aad7ce150468b6898547f711671dcc90fee6085eba46e0471164929a"
   }
 ]
