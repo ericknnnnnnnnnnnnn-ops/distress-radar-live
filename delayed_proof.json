@@ -170,6 +170,23 @@
     "sha256_proof": "bbf9fdb75d2cdaa0ec1a09fd9ab22e8b02f9755ca2da572a5f5464d4e788c469"
   },
   {
+    "detected_utc": "2026-12-09T20:17:36.386950+00:00",
+    "score": 55,
+    "company": "Stewards, Inc.",
+    "ticker": "SWRD",
+    "exchange": "Nasdaq",
+    "industry": "Short-Term Business Credit Institutions",
+    "form": "8-K",
+    "file_date": "2026-12-09",
+    "accession": "0001663577-26-000385",
+    "triggers": [
+      "delisting"
+    ],
+    "quote": "...onfirmation does not extend to any failure to reserve shares as required by the Note, any failure to comply with the related Registration Rights Agreement, any delisting or failure to comply with Nasdaq rules, or any other event. The conversion shares and the Dividend Shares do not affect the Exchange Cap under the Note. The Company agreed not to register the resale of the conversion shares or the Dividend Shares until the Company\u2019s pen...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000385/swrd_8k120926.htm",
+    "sha256_proof": "dfdd0f71420932735016c863e2c8a7ed6017ff54067e1d2d273007a4c3614ebe"
+  },
+  {
     "detected_utc": "2026-12-09T14:33:49.829961+00:00",
     "score": 45,
     "company": "Bambusa Therapeutics, Inc.",
@@ -707,24 +724,5 @@
     "quote": "...in full of any late charges, and finally to the reduction of the unpaid principal balance of this Note. 5. Events of Default. The following shall constitute an event of default (each, an \u201c Event of Default \u201d): (a) Failure to Make Required Payments. Failure by the Maker to pay the principal amount due pursuant to this Note more than ten business days of the Maturity Date. (b) Voluntary Bankruptcy, etc. The commencement by the Maker of a ...",
     "url": "https://www.sec.gov/Archives/edgar/data/2000410/000121390026127278/ea031469701ex10-1.htm",
     "sha256_proof": "efcbcdbe02d7d8606ebd718047ce13cb415fd87eea32c14d464aeb1715d98678"
-  },
-  {
-    "detected_utc": "2026-12-08T11:56:51.357210+00:00",
-    "score": 100,
-    "company": "MASTEC INC",
-    "ticker": "MTZ",
-    "exchange": "NYSE",
-    "industry": "Water, Sewer, Pipeline, Comm & Power Line Construction",
-    "form": "8-K",
-    "file_date": "2026-12-07",
-    "accession": "0001193125-26-489854",
-    "triggers": [
-      "event of default",
-      "waiver",
-      "acceleration"
-    ],
-    "quote": "...ganization or developmental expenses and other intangible items. 4 \u201c Default \u201d means any event that is, or after notice or passage of time or both would be, an Event of Default. \u201c Definitive Note \u201d means a certificated Note registered in the name of the Holder thereof and issued in accordance with Section 2.06 hereof, substantially in the form of Exhibit A hereto except that such Note shall not bear the Global Note Legend and shall not ...",
-    "url": "https://www.sec.gov/Archives/edgar/data/15615/000119312526489854/d193180dex42.htm",
-    "sha256_proof": "8c0b27599de6933b045fb4532b3fd8e9704b9a4313ae95ba8315a98052d8af45"
   }
 ]
