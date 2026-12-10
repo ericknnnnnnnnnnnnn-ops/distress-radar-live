@@ -1,5 +1,46 @@
 [
   {
+    "detected_utc": "2026-12-09T14:33:44.692004+00:00",
+    "score": 100,
+    "company": "FARADAY FUTURE INTELLIGENT ELECTRIC INC.",
+    "ticker": "FFAI",
+    "exchange": "Nasdaq",
+    "industry": "Motor Vehicles & Passenger Car Bodies",
+    "form": "8-K",
+    "file_date": "2026-12-09",
+    "accession": "0001213900-26-127869",
+    "triggers": [
+      "going concern",
+      "material weakness",
+      "delisting"
+    ],
+    "quote": "...ed, that the reverse stock split proposal is not approved or implemented, and that FFAI does not regain or maintain compliance; FFAI\u2019s ability to continue as a going concern, to pay its outstanding obligations and to obtain financing; the success of FFAI\u2019s cash-conservation measures and efforts to reduce liabilities; dilution; FFAI\u2019s ability to execute its strategy, including its Physical AI investment holding platform and Robotaxi oper...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1805521/000121390026127869/ea031493701ex99-1.htm",
+    "sha256_proof": "9cdc6e3a19f8b0eb0b90959a9fb53abcf54557bceb3975bfecc0fc88931badf5"
+  },
+  {
+    "detected_utc": "2026-12-09T14:33:47.570757+00:00",
+    "score": 100,
+    "company": "VERU INC.",
+    "ticker": "VERU",
+    "exchange": "Nasdaq",
+    "industry": "Pharmaceutical Preparations",
+    "form": "10-K",
+    "file_date": "2026-12-09",
+    "accession": "0001437749-26-039188",
+    "triggers": [
+      "chapter 11",
+      "forbearance",
+      "going concern",
+      "waiver",
+      "material weakness",
+      "delisting"
+    ],
+    "quote": "...elating to accounts receivable due from The Pill Club, which had a balance of $3.9 million as of September 30, 2026. On April 18, 2023, The Pill Club filed for Chapter 11 bankruptcy and its assets were sold in June 2023 to satisfy a secured creditor. We will continue to pursue payment for as much of the receivables as possible but based on the amount of the claims of other unsecured creditors and the limited assets remaining in The Pill...",
+    "url": "https://www.sec.gov/Archives/edgar/data/863894/000143774926039188/veru20260930_10k.htm",
+    "sha256_proof": "17bf784dd4397941bf902a109fa149b7c8e53cd46e0d7bb12abd0268a93e702d"
+  },
+  {
     "detected_utc": "2026-12-09T12:30:54.341295+00:00",
     "score": 100,
     "company": "authID Inc.",
@@ -75,6 +116,57 @@
     "quote": "...riodic update calls with lenders, and a minimum excess availability requirement of $ 30,000 . Failure to comply with these conditions would have constituted an event of default. The Credit Facility provides for aggregate revolving commitments of up to $ 325,000 and matures on June 9, 2028. The Company has interest-only obligations under the Credit Facility until maturity, at which time all outstanding principal is due and payable. Inter...",
     "url": "https://www.sec.gov/Archives/edgar/data/1634117/000163411726000126/bned-20261031.htm",
     "sha256_proof": "21f7458649250731db5fa8ee7b86b92b24a1d4cf20cdc00f52ded6c6c5755767"
+  },
+  {
+    "detected_utc": "2026-12-09T14:33:45.904264+00:00",
+    "score": 70,
+    "company": "Evolution Metals & Technologies Corp.",
+    "ticker": "EMAT",
+    "exchange": "Nasdaq",
+    "industry": "Miscellaneous Electrical Machinery, Equipment & Supplies",
+    "form": "8-K",
+    "file_date": "2026-12-09",
+    "accession": "0001213900-26-127859",
+    "triggers": [
+      "going concern"
+    ],
+    "quote": "...lated to the terms of, and the Company\u2019s obligations under, its convertible debentures; risks relating to the Company\u2019s liquidity, its ability to continue as a going concern, and its ability to raise additional capital on acceptable terms or at all; risks relating to the integration of operations following the Business Combination; global demand for rare earth and battery materials and the ability to source sufficient volumes of spent l...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1866226/000121390026127859/ea0314943-8k_evolution.htm",
+    "sha256_proof": "2160e4309bc2f7c974a8dad8b07796bd0c2d8576b0bcf38c8202e3a4e4160d5c"
+  },
+  {
+    "detected_utc": "2026-12-09T14:33:46.502067+00:00",
+    "score": 70,
+    "company": "PDS Biotechnology Corp",
+    "ticker": "PDSB",
+    "exchange": "Nasdaq",
+    "industry": "Pharmaceutical Preparations",
+    "form": "8-K",
+    "file_date": "2026-12-09",
+    "accession": "0001140361-26-047463",
+    "triggers": [
+      "going concern"
+    ],
+    "quote": "...retation of preclinical and early clinical results from its clinical development programs and any collaboration studies; the Company\u2019s ability to continue as a going concern; compliance with the rules and regulations of Nasdaq; and other factors, including legislative, regulatory, political and economic developments not within the Company\u2019s control. The foregoing review of important factors that could cause actual events to differ from ...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1472091/000114036126047463/ef20087404_ex99-1.htm",
+    "sha256_proof": "cee33ccb8c91bd2f980932dfe04094db7858693c1e19c5b519d2aa234aad7f12"
+  },
+  {
+    "detected_utc": "2026-12-09T14:33:49.829961+00:00",
+    "score": 45,
+    "company": "Bambusa Therapeutics, Inc.",
+    "ticker": "BBTX",
+    "exchange": "Nasdaq",
+    "industry": "Biological Products, (No Diagnostic Substances)",
+    "form": "10-Q",
+    "file_date": "2026-12-09",
+    "accession": "0001628280-26-078025",
+    "triggers": [
+      "material weakness"
+    ],
+    "quote": "...merging growth company and smaller reporting company under the Jumpstart Our Business Startups Acts of 2012, as amended (the \u201cJOBS Act\u201d); and \u2022 remediating the material weaknesses in our internal control over financial reporting; and \u2022 our anticipated use of the proceeds from our initial public offering (\u201cIPO\u201d) and our existing resources. We caution you that the foregoing list may not contain all of the forward-looking statements made i...",
+    "url": "https://www.sec.gov/Archives/edgar/data/2044950/000162828026078025/bbtx-20260930.htm",
+    "sha256_proof": "306d97ede56761338194d535379ca1fb4e249ae5809a96c24412ce82849709b3"
   },
   {
     "detected_utc": "2026-12-08T22:09:37.731330+00:00",
@@ -636,96 +728,5 @@
     "quote": "... mean \u201cto but excluding\u201d; and the word \u201cthrough\u201d means \u201cto and including\u201d; (l) a Potential Default is \u201ccontinuing\u201d if it has not been remedied or waived and an Event of Default is \u201ccontinuing\u201d if it has not been waived; and (m) section headings herein and in the other Note Documents are included for convenience of reference only and shall not affect the interpretation of this Promissory Note or any other Note Document. 1.3 Accounting Te...",
     "url": "https://www.sec.gov/Archives/edgar/data/1552198/000110465926135032/whf-ex10d1.htm",
     "sha256_proof": "663a04c1c385a405a55b925dd9185916671468a33dcd8fdcb5fc8565b6e3277b"
-  },
-  {
-    "detected_utc": "2026-12-07T14:34:28.497119+00:00",
-    "score": 100,
-    "company": "Borealis Foods Inc.",
-    "ticker": "BRLS",
-    "exchange": "Nasdaq",
-    "industry": "Food and Kindred Products",
-    "form": "8-K",
-    "file_date": "2026-12-07",
-    "accession": "0001213900-26-127060",
-    "triggers": [
-      "event of default",
-      "going concern",
-      "waiver"
-    ],
-    "quote": "...insecure in its expectation that Seller will fully perform all of its obligations under this Agreement. Upon the occurrence of Default under this Agreement, an event of default shall be deemed to have occurred under any and all the Factoring Documents, and upon the occurrence of Default under any of the Factoring Documents, an event of Default shall be deemed to have occurred under this Agreement. Purchaser, in its sole discretion, shal...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1852973/000121390026127060/ea031448601ex10-1.htm",
-    "sha256_proof": "0c11b48937e63f2aba1336024c479844409e756bd7e896bb9f9baf5bf69c36a7"
-  },
-  {
-    "detected_utc": "2026-12-07T11:53:19.535993+00:00",
-    "score": 100,
-    "company": "HAWAIIAN ELECTRIC INDUSTRIES INC",
-    "ticker": "HE",
-    "exchange": "NYSE",
-    "industry": "Electric Services",
-    "form": "8-K",
-    "file_date": "2026-12-07",
-    "accession": "0000354707-26-000090",
-    "triggers": [
-      "event of default",
-      "going concern",
-      "waiver",
-      "acceleration"
-    ],
-    "quote": "...HEI\u2019s and the Utilities\u2019 ability to continue as a going concern prior to the issuance of their respective annual financial statements, which could result in an event of default and an acceleration of the Company\u2019s and the Utilities\u2019 debt and lead to filing for bankruptcy protection if waivers from lenders are not received; \u2022 extreme weather events, including windstorms and other natural disasters, particularly those driven or exacerbate...",
-    "url": "https://www.sec.gov/Archives/edgar/data/354707/000035470726000090/heidecemberinvestorprese.htm",
-    "sha256_proof": "f44c969cceee18813330a8a0a90a25ee08aea24b419d8d86e59deb508483a9bb"
-  },
-  {
-    "detected_utc": "2026-12-08T11:56:50.481141+00:00",
-    "score": 80,
-    "company": "Cable One, Inc.",
-    "ticker": "CABO",
-    "exchange": "NYSE",
-    "industry": "Cable & Other Pay Television Services",
-    "form": "8-K",
-    "file_date": "2026-12-07",
-    "accession": "0000950157-26-001319",
-    "triggers": [
-      "event of default"
-    ],
-    "quote": "...ord date and payment date as an indication that the Special Payment will be made. If the Special Payment is not made on December 15, 2026, it will result in an event of default under the Indenture. Upon the occurrence and during the continuance of such an event of default under the Indenture, all principal and accrued and unpaid interest in respect of the Notes may be declared to be immediately due and payable, as further provided in th...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1632127/000095015726001319/form8-k.htm",
-    "sha256_proof": "9c801e89692e3c4cccb2aa7f738f790fd7d319ed5d8fcb5d8af6609dd73c8c7b"
-  },
-  {
-    "detected_utc": "2026-12-07T18:02:36.792259+00:00",
-    "score": 75,
-    "company": "Purebase Corp",
-    "ticker": "UNLISTED",
-    "exchange": "OTC/Private",
-    "industry": "Agricultural Chemicals",
-    "form": "8-K",
-    "file_date": "2026-12-07",
-    "accession": "0001493152-26-055550",
-    "triggers": [
-      "going concern",
-      "material weakness"
-    ],
-    "quote": "...tainty, audit scope or accounting principles, except that such reports included an explanatory paragraph with respect to the Company\u2019s ability to continue as a going concern. During the years ended November 30, 2025 and November 30, 2024, and the subsequent interim periods through the date of this report, there were no (a) disagreements (as defined in Item 304(a)(1)(iv) of Regulation S-K and the related instructions) with Turner Stone o...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1575858/000149315226055550/form8-k.htm",
-    "sha256_proof": "2d184a4ee935c371664d3a73e7b4bef81ac1724fbbd0eb5ccf4015e88005bddb"
-  },
-  {
-    "detected_utc": "2026-12-07T21:43:47.583820+00:00",
-    "score": 70,
-    "company": "BioStem Technologies, Inc.",
-    "ticker": "BSEM",
-    "exchange": "Nasdaq",
-    "industry": "Biological Products, (No Diagnostic Substances)",
-    "form": "8-K",
-    "file_date": "2026-12-07",
-    "accession": "0001193125-26-489704",
-    "triggers": [
-      "going concern"
-    ],
-    "quote": "...mpany's sales and commercial operations; the Company's ability to obtain financing on terms acceptable to it, or at all; the Company's ability to continue as a going concern; the Company's ability to maintain compliance with Nasdaq's continued listing standards; and the possibility that the Company may be adversely affected by other general economic, business, and/or competitive factors. Additional factors are described under \"Risk Fact...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1658678/000119312526489704/bsem-20261204.htm",
-    "sha256_proof": "9c02b673bf3a1c3b26a0ff697b901875253540971d57c82019ac35b1451ccadc"
   }
 ]
