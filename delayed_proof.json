@@ -1,5 +1,82 @@
 [
   {
+    "detected_utc": "2026-12-09T12:30:54.341295+00:00",
+    "score": 100,
+    "company": "authID Inc.",
+    "ticker": "AUID",
+    "exchange": "Nasdaq",
+    "industry": "Services-Prepackaged Software",
+    "form": "8-K",
+    "file_date": "2026-12-09",
+    "accession": "0001213900-26-127845",
+    "triggers": [
+      "event of default",
+      "going concern"
+    ],
+    "quote": "...res or the exercise price of its warrants, (c) any covenant in the Existing Documents that would restrict the Series A Transactions, and any breach, default or event of default that would otherwise arise solely from the Series A Transactions, and (d) any notice required under the Existing Documents with respect to the Series A Transactions. 2.3 Scope . The consents and waivers in this Section 2 are effective on the date of this Agreemen...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1534154/000121390026127845/ea031488201ex10-3.htm",
+    "sha256_proof": "8b3b17f1ca8df2f821322860097f988a25c32806db745a4a73731d995f741d1f"
+  },
+  {
+    "detected_utc": "2026-12-09T12:30:55.121220+00:00",
+    "score": 100,
+    "company": "Csquare, Inc.",
+    "ticker": "CSQR",
+    "exchange": "NYSE",
+    "industry": "Services-Computer Programming, Data Processing, Etc.",
+    "form": "8-K",
+    "file_date": "2026-12-09",
+    "accession": "0002105398-26-000011",
+    "triggers": [
+      "chapter 11",
+      "event of default",
+      "waiver",
+      "acceleration"
+    ],
+    "quote": "...edules and disclosure letters thereto, collectively, as modified, amended, supplemented or waived, the \u201c Acquisition Agreement \u201d); (b) the Fourth Amended Joint Chapter 11 Plan of Cyxtera Technologies, Inc. and Its Debtor Affiliates Pursuant to Chapter 11 of the Bankruptcy Code (the \u201c Chapter 11 Plan \u201d) filed in the chapter 11 cases (the \u201c Chapter 11 Cases \u201d) of Cyxtera Technologies, Inc. and certain of its subsidiaries commenced in the ...",
+    "url": "https://www.sec.gov/Archives/edgar/data/2105398/000210539826000011/csqr-ex10_1.htm",
+    "sha256_proof": "fa41314b3ac86d341e28b1d4b4b0725ba75a89b5e3a2be9f5df6745dbc2bb6ab"
+  },
+  {
+    "detected_utc": "2026-12-09T12:30:56.829023+00:00",
+    "score": 100,
+    "company": "AeroVironment Inc",
+    "ticker": "AVAV",
+    "exchange": "Nasdaq",
+    "industry": "Aircraft",
+    "form": "10-Q",
+    "file_date": "2026-12-09",
+    "accession": "0001104659-26-135657",
+    "triggers": [
+      "event of default",
+      "going concern",
+      "waiver",
+      "acceleration"
+    ],
+    "quote": "...\u200b \u200b \u200b \u200b 7.16 Sanctions. 137 7.17 Anti-Corruption Laws. 137 \u200b \u200b \u200b ARTICLE VIII EVENTS OF DEFAULT AND REMEDIES 137 8.01 Events of Default. 137 8.02 Remedies upon Event of Default. 140 8.03 Application of Funds. 140 \u200b \u200b \u200b ARTICLE IX ADMINISTRATIVE AGENT 141 9.01 Appointment and Authority. 142 9.02 Rights as a Lender. 142 9.03 Exculpatory Provisions. 142 9.04 Reliance by Administrative Agent. 143 9.05 Delegation of Duties. 144 9.06 Resignat...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926135657/avav-ex10d2.htm",
+    "sha256_proof": "3ae6fd0f7c08c12b2d411a831df8bd6d10838e188d26738384e3fbf26f358316"
+  },
+  {
+    "detected_utc": "2026-12-09T12:30:57.989065+00:00",
+    "score": 100,
+    "company": "Barnes & Noble Education, Inc.",
+    "ticker": "BNED",
+    "exchange": "NYSE",
+    "industry": "Retail-Miscellaneous Shopping Goods Stores",
+    "form": "10-Q",
+    "file_date": "2026-12-09",
+    "accession": "0001634117-26-000126",
+    "triggers": [
+      "event of default",
+      "waiver",
+      "material weakness"
+    ],
+    "quote": "...riodic update calls with lenders, and a minimum excess availability requirement of $ 30,000 . Failure to comply with these conditions would have constituted an event of default. The Credit Facility provides for aggregate revolving commitments of up to $ 325,000 and matures on June 9, 2028. The Company has interest-only obligations under the Credit Facility until maturity, at which time all outstanding principal is due and payable. Inter...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1634117/000163411726000126/bned-20261031.htm",
+    "sha256_proof": "21f7458649250731db5fa8ee7b86b92b24a1d4cf20cdc00f52ded6c6c5755767"
+  },
+  {
     "detected_utc": "2026-12-08T22:09:37.731330+00:00",
     "score": 100,
     "company": "DSS, INC.",
@@ -650,73 +727,5 @@
     "quote": "...mpany's sales and commercial operations; the Company's ability to obtain financing on terms acceptable to it, or at all; the Company's ability to continue as a going concern; the Company's ability to maintain compliance with Nasdaq's continued listing standards; and the possibility that the Company may be adversely affected by other general economic, business, and/or competitive factors. Additional factors are described under \"Risk Fact...",
     "url": "https://www.sec.gov/Archives/edgar/data/1658678/000119312526489704/bsem-20261204.htm",
     "sha256_proof": "9c02b673bf3a1c3b26a0ff697b901875253540971d57c82019ac35b1451ccadc"
-  },
-  {
-    "detected_utc": "2026-12-07T11:53:17.337977+00:00",
-    "score": 70,
-    "company": "TruGolf Holdings, Inc.",
-    "ticker": "TRUG",
-    "exchange": "Nasdaq",
-    "industry": "Sporting & Athletic Goods, NEC",
-    "form": "8-K/A",
-    "file_date": "2026-12-07",
-    "accession": "0001493152-26-055477",
-    "triggers": [
-      "going concern"
-    ],
-    "quote": "...ements include the accounts of the Company and its wholly owned subsidiaries. All intercompany transactions and accounts have been eliminated in consolidation. Going concern The accompanying consolidated financial statements have been prepared by management on a going concern basis, which assumes that the Company will be able to realize its assets and discharge its liabilities in the normal course of business for the foreseeable future....",
-    "url": "https://www.sec.gov/Archives/edgar/data/1857086/000149315226055477/ex99-1.htm",
-    "sha256_proof": "1f78eefbd3ce5e6738b8bed8ab054a0c27a6e37733f83a58197174a5ae7247ee"
-  },
-  {
-    "detected_utc": "2026-12-07T11:53:17.801127+00:00",
-    "score": 70,
-    "company": "Blaize Holdings, Inc.",
-    "ticker": "BZAI",
-    "exchange": "Nasdaq",
-    "industry": "Semiconductors & Related Devices",
-    "form": "8-K",
-    "file_date": "2026-12-07",
-    "accession": "0001871638-26-000097",
-    "triggers": [
-      "going concern"
-    ],
-    "quote": "...rially from the forward-looking statements in this press release, including but not limited to: (i) the Company\u2019s ability to obtain financing and continue as a going concern, as to which, as disclosed in the Company\u2019s filings with the Securities and Exchange Commission (SEC), there is substantial doubt; (ii) the outcome of the Company\u2019s review of its previously issued financial statements, including the restatement and the identificatio...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1871638/000187163826000097/ex991-blaizexpressreleaser.htm",
-    "sha256_proof": "3e6658f054ba170f69793a4ddfed275d3bcaeb8df96b87bba0a227c30c67a13e"
-  },
-  {
-    "detected_utc": "2026-12-07T21:43:50.589118+00:00",
-    "score": 65,
-    "company": "STAR GROUP, L.P.",
-    "ticker": "SGU",
-    "exchange": "NYSE",
-    "industry": "Retail-Retail Stores, NEC",
-    "form": "10-K",
-    "file_date": "2026-12-07",
-    "accession": "0001193125-26-489707",
-    "triggers": [
-      "event of default"
-    ],
-    "quote": "...ip purposes; \u2022 have a material adverse effect on us if we fail to comply with financial and affirmative and restrictive covenants in our debt agreements and an event of default occurs that is not cured or waived; \u2022 expose us to interest rate risk because a significant portion of our borrowings are at variable rates of interest; and \u2022 limit our flexibility in planning for, or reacting to, changes in our business and the industry in which...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1002590/000119312526489707/sgu-20260930.htm",
-    "sha256_proof": "a742b042d1fb7ef8a6d73dc72448a7a1d052f2d00c433ed25cd15dbbaf74638d"
-  },
-  {
-    "detected_utc": "2026-12-07T19:39:13.255910+00:00",
-    "score": 65,
-    "company": "VIRCO MFG CORPORATION",
-    "ticker": "VIRC",
-    "exchange": "Nasdaq",
-    "industry": "Public Bldg & Related Furniture",
-    "form": "10-Q",
-    "file_date": "2026-12-07",
-    "accession": "0001628280-26-077668",
-    "triggers": [
-      "event of default"
-    ],
-    "quote": "....00 applies only if excess availability falls below 17.5 % of the $ 40.0 million revolving credit commitment, excluding the seasonal over-advance, or during an event of default. Capital expenditures are limited to $ 7.0 million annually for the fiscal year ending January 31, 2027 and $ 6.0 million annually thereafter. The agreement also requires total borrowings to be reduced to no more than $ 5.0 million for at least 30 consecutive day...",
-    "url": "https://www.sec.gov/Archives/edgar/data/751365/000162828026077668/virc-20261031.htm",
-    "sha256_proof": "53b21cb7df180b6c9bebc33d9e673a6e0be6097b3b4cce086810e8aa150dfa2e"
   }
 ]
