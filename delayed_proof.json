@@ -137,6 +137,24 @@
     "sha256_proof": "21f7458649250731db5fa8ee7b86b92b24a1d4cf20cdc00f52ded6c6c5755767"
   },
   {
+    "detected_utc": "2026-12-09T22:48:35.043626+00:00",
+    "score": 90,
+    "company": "DAKTRONICS INC /SD/",
+    "ticker": "DAKT",
+    "exchange": "Nasdaq",
+    "industry": "Miscellaneous Manufacturing Industries",
+    "form": "10-Q",
+    "file_date": "2026-12-09",
+    "accession": "0001628280-26-078198",
+    "triggers": [
+      "event of default",
+      "waiver"
+    ],
+    "quote": "... and delivered by the Loan Parties in connection herewith, (c) neither this Amendment nor the agreements contained herein contravene or constitute a Default or Event of Default under the Credit Agreement or a default under any other agreement, instrument or indenture to which any Loan Party is a party or a signatory, or any provision of any Loan Party\u2019s organizational documents or, to the best of any Loan Party\u2019s knowledge, any other ag...",
+    "url": "https://www.sec.gov/Archives/edgar/data/915779/000162828026078198/jpmamendmentno1-executed.htm",
+    "sha256_proof": "049d58cdf7d47015e7e3ec06f5215f707851668f86493fc3c5dc225757dba80b"
+  },
+  {
     "detected_utc": "2026-12-09T21:38:55.717204+00:00",
     "score": 90,
     "company": "JACK IN THE BOX INC",
@@ -171,6 +189,41 @@
     "quote": "... 12, 2025. All share amounts in these condensed financial statements have been updated for all periods presented to reflect the Reverse Split. 2. LIQUIDITY AND GOING CONCERN The accompanying condensed financial statements have been prepared on the basis that the Company will continue as a going concern. As of October 31, 2026, the Company had cash of $ 4.6 million, working capital of $ 3.8 million, an accumulated deficit of $ 72.1 milli...",
     "url": "https://www.sec.gov/Archives/edgar/data/1677077/000121465926015286/alzn12426210q.htm",
     "sha256_proof": "b5a99aa6fe5dcf981ad3e9d931c1749aa65e8e1de6e94936fce149e1dcf376fd"
+  },
+  {
+    "detected_utc": "2026-12-09T22:48:33.510726+00:00",
+    "score": 70,
+    "company": "NTH CYCLE HOLDINGS, INC.",
+    "ticker": "NTH",
+    "exchange": "NYSE",
+    "industry": "Industrial Inorganic Chemicals",
+    "form": "8-K",
+    "file_date": "2026-12-09",
+    "accession": "0001193125-26-492234",
+    "triggers": [
+      "going concern"
+    ],
+    "quote": "...h flows. 7 NTH CYCLE, INC. AND SUBSIDIARIES NOTES TO CONDENSED CONSOLIDATED FINANCIAL STATEMENTS (UNAUDITED) (in thousands, except share and per share amounts) Going Concern The unaudited condensed consolidated financial statements have been prepared in accordance with U.S. GAAP assuming that the Company will continue as a going concern over the next twelve months. The going concern assumption contemplates the realization of assets and ...",
+    "url": "https://www.sec.gov/Archives/edgar/data/2102713/000119312526492234/nth-ex99_1.htm",
+    "sha256_proof": "2ef0fb96999196c3b37959568a84270521e8b7a629a61f8e210027d46fb1214f"
+  },
+  {
+    "detected_utc": "2026-12-09T22:48:35.485196+00:00",
+    "score": 70,
+    "company": "NVIDIA CORP",
+    "ticker": "NVDA",
+    "exchange": "Nasdaq",
+    "industry": "Semiconductors & Related Devices",
+    "form": "10-Q",
+    "file_date": "2026-12-09",
+    "accession": "0001045810-26-000101",
+    "triggers": [
+      "waiver",
+      "material weakness"
+    ],
+    "quote": "...equity-based retention program of up to approximately $1.0 billion for Hugging Face employees joining NVIDIA. The transaction is subject to the satisfaction or waiver of closing conditions, including the receipt of required regulatory approvals. We expect to fund the acquisition with cash on hand. Refer to Note 16 of the Notes to Condensed Consolidated Financial Statements in Part I, Item 1 of this Quarterly Report on Form 10-Q. 37 We h...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+    "sha256_proof": "b7f97630810b406ac9c278e82bf383d870cfdb9c7fc47299492290d6a77678c4"
   },
   {
     "detected_utc": "2026-12-09T21:38:52.330793+00:00",
@@ -239,6 +292,24 @@
     "quote": "...es by contract manufacturers under these arrangements are driven in part by contracted demand from their hyperscale customers, a reduction in such demand or an event of default from contracted commitments from their hyperscale customers could obligate us to purchase components that otherwise would have been purchased by the contract manufacturer. As a result, we could experience excess component supply, increased inventory levels, and a...",
     "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000114/pstg-20261101.htm",
     "sha256_proof": "eebad1c6b4821a0fc679ec5ee70758f998540ff612b19f31d1db8b3509d30220"
+  },
+  {
+    "detected_utc": "2026-12-09T22:48:34.190264+00:00",
+    "score": 60,
+    "company": "Rapid Line Inc.",
+    "ticker": "RPDL",
+    "exchange": "OTC",
+    "industry": "Services-Educational Services",
+    "form": "10-K/A",
+    "file_date": "2026-12-09",
+    "accession": "0001683168-26-009388",
+    "triggers": [
+      "going concern",
+      "material weakness"
+    ],
+    "quote": "... interest payable during the year. Total stockholders\u2019 deficit was $(68,498) as of January 31, 2026, compared to a deficit of $(67,828) as of January 31, 2025. Going Concern Our financial statements have been prepared on a going concern basis, which contemplates the realization of assets and the settlement of liabilities in the normal course of business. As reflected in our financial statements, we have not generated any revenues since ...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1910975/000168316826009388/rapidline_i10ka1-013126.htm",
+    "sha256_proof": "dd5db34215ac463d13bf4b8908d96814f95bfc6a36c0917745af448fa1004e53"
   },
   {
     "detected_utc": "2026-12-09T21:38:53.663911+00:00",
@@ -653,74 +724,5 @@
     "quote": "...ailability. The ABL Revolver and Term Loan contain customary events of default, including failure to comply with certain financial and other covenants. Upon an event of default that is not cured or waived within the applicable cure period, in addition to other remedies that may be available to the lenders, our obligations may be accelerated, outstanding letters of credit may be required to be cash collateralized, and remedies may be exe...",
     "url": "https://www.sec.gov/Archives/edgar/data/1319947/000131994726000057/dsw-20261031.htm",
     "sha256_proof": "4459c762aaa0084d9cd45243b1cdad050f4511c1479432aeaaeeaac58ac811fb"
-  },
-  {
-    "detected_utc": "2026-12-08T22:09:41.379932+00:00",
-    "score": 60,
-    "company": "Unity Forge Inc",
-    "ticker": "UNLISTED",
-    "exchange": "OTC/Private",
-    "industry": "Services-Computer Programming Services",
-    "form": "10-K",
-    "file_date": "2026-12-08",
-    "accession": "0001477932-26-007465",
-    "triggers": [
-      "going concern",
-      "material weakness"
-    ],
-    "quote": "...d, for the year then ended, we generated net income of $140. As of September 30, 2026, we had cash of $59,636. Our financial statements have been prepared on a going concern basis. As discussed in Note 2 to the financial statements, we are an early-stage business with revenues derived from a limited number of customer contracts and an accumulated deficit, and these factors raise substantial doubt about our ability to continue as a going...",
-    "url": "https://www.sec.gov/Archives/edgar/data/2084272/000147793226007465/unit_10k.htm",
-    "sha256_proof": "b9af6676904c7a62dc19f80eae5a541ebc1aa50c7829f1da0a0bbd44b39e7f09"
-  },
-  {
-    "detected_utc": "2026-12-08T22:09:42.351019+00:00",
-    "score": 55,
-    "company": "Vernal Capital Acquisition Corp.",
-    "ticker": "VECA",
-    "exchange": "NYSE",
-    "industry": "Blank Checks",
-    "form": "10-Q",
-    "file_date": "2026-12-08",
-    "accession": "0001213900-26-127691",
-    "triggers": [
-      "going concern"
-    ],
-    "quote": "...that the Sponsors\u2019 only assets are securities of the Company. Therefore, the Company cannot assure that the Sponsors will be able to satisfy those obligations. Going Concern Consideration As of October 31, 2026, the Company had $ 655,921 of cash and a working capital of $ 635,410 . The Company has incurred and expects to continue to incur significant costs in pursuit of the consummation of an initial Business Combination. In addition, t...",
-    "url": "https://www.sec.gov/Archives/edgar/data/2081690/000121390026127691/ea0313173-10q_vernal.htm",
-    "sha256_proof": "c3cc6909b2fd36409a579047d57062e0a9c09bd934b178d43994b0aedddab311"
-  },
-  {
-    "detected_utc": "2026-12-08T13:13:53.224697+00:00",
-    "score": 55,
-    "company": "BuzzFeed, Inc.",
-    "ticker": "BZFD",
-    "exchange": "Nasdaq",
-    "industry": "Communications Services, NEC",
-    "form": "8-K",
-    "file_date": "2026-12-08",
-    "accession": "0001828972-26-000186",
-    "triggers": [
-      "delisting"
-    ],
-    "quote": "...ition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u00a8 Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On December 4, 2026, BuzzFeed, Inc. (the \u201cCompany\u201d) received a letter (the \u201cNotice\u201d) from the Listing Qualifications Department (the \u201cStaff\u201d) of The Nasdaq Stock Market LLC (\u201cNasdaq\u201d) notif...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1828972/000182897226000186/bzfd-20261204.htm",
-    "sha256_proof": "281f6ed8beb0242266668662939450a28d3988a98b3d87fa915f119b98557d69"
-  },
-  {
-    "detected_utc": "2026-12-08T11:56:47.106333+00:00",
-    "score": 55,
-    "company": "FibroBiologics, Inc.",
-    "ticker": "FBLG",
-    "exchange": "Nasdaq",
-    "industry": "Pharmaceutical Preparations",
-    "form": "8-K",
-    "file_date": "2026-12-08",
-    "accession": "0001193125-26-489977",
-    "triggers": [
-      "delisting"
-    ],
-    "quote": "...ition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610 Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On December 7, 2026, FibroBiologics, Inc. (the \u201cCompany\u201d) received an Additional Staff Determination letter (the \u201cStaff Determination\u201d) from the Listing Qualifications Department of The Nas...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1958777/000119312526489977/fblg-20261207.htm",
-    "sha256_proof": "f5149b327deb0edaa34c89a448c001bba7561ed9f28bddcaf783303ef720b55e"
   }
 ]
