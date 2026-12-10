@@ -152,6 +152,24 @@
     "sha256_proof": "cee33ccb8c91bd2f980932dfe04094db7858693c1e19c5b519d2aa234aad7f12"
   },
   {
+    "detected_utc": "2026-12-09T17:57:12.613020+00:00",
+    "score": 60,
+    "company": "ECO SCIENCE SOLUTIONS, INC.",
+    "ticker": "ESSI",
+    "exchange": "OTC",
+    "industry": "Retail-Miscellaneous Retail",
+    "form": "10-Q",
+    "file_date": "2026-12-09",
+    "accession": "0001477932-26-007476",
+    "triggers": [
+      "going concern",
+      "material weakness"
+    ],
+    "quote": "...rices, and all other per-share data for all periods presented, have been retroactively adjusted to reflect the reverse stock split, unless otherwise indicated. Going Concern The accompanying unaudited condensed consolidated financial statements have been prepared assuming that the Company will continue as a going concern. The Company has not generated significant revenues to date and has never paid any dividends and is unlikely to pay d...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1490873/000147793226007476/essi_10q.htm",
+    "sha256_proof": "bbf9fdb75d2cdaa0ec1a09fd9ab22e8b02f9755ca2da572a5f5464d4e788c469"
+  },
+  {
     "detected_utc": "2026-12-09T14:33:49.829961+00:00",
     "score": 45,
     "company": "Bambusa Therapeutics, Inc.",
@@ -708,25 +726,5 @@
     "quote": "...ganization or developmental expenses and other intangible items. 4 \u201c Default \u201d means any event that is, or after notice or passage of time or both would be, an Event of Default. \u201c Definitive Note \u201d means a certificated Note registered in the name of the Holder thereof and issued in accordance with Section 2.06 hereof, substantially in the form of Exhibit A hereto except that such Note shall not bear the Global Note Legend and shall not ...",
     "url": "https://www.sec.gov/Archives/edgar/data/15615/000119312526489854/d193180dex42.htm",
     "sha256_proof": "8c0b27599de6933b045fb4532b3fd8e9704b9a4313ae95ba8315a98052d8af45"
-  },
-  {
-    "detected_utc": "2026-12-07T14:34:28.008099+00:00",
-    "score": 100,
-    "company": "WhiteHorse Finance, Inc.",
-    "ticker": "WHF",
-    "exchange": "Nasdaq",
-    "industry": "",
-    "form": "8-K",
-    "file_date": "2026-12-07",
-    "accession": "0001104659-26-135032",
-    "triggers": [
-      "event of default",
-      "going concern",
-      "waiver",
-      "acceleration"
-    ],
-    "quote": "... mean \u201cto but excluding\u201d; and the word \u201cthrough\u201d means \u201cto and including\u201d; (l) a Potential Default is \u201ccontinuing\u201d if it has not been remedied or waived and an Event of Default is \u201ccontinuing\u201d if it has not been waived; and (m) section headings herein and in the other Note Documents are included for convenience of reference only and shall not affect the interpretation of this Promissory Note or any other Note Document. 1.3 Accounting Te...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1552198/000110465926135032/whf-ex10d1.htm",
-    "sha256_proof": "663a04c1c385a405a55b925dd9185916671468a33dcd8fdcb5fc8565b6e3277b"
   }
 ]
