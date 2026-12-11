@@ -1,5 +1,66 @@
 [
   {
+    "detected_utc": "2026-12-10T22:17:38.798786+00:00",
+    "score": 100,
+    "company": "NexPoint Real Estate Finance, Inc.",
+    "ticker": "NREF",
+    "exchange": "NYSE",
+    "industry": "Real Estate Investment Trusts",
+    "form": "8-K",
+    "file_date": "2026-12-10",
+    "accession": "0001437749-26-039370",
+    "triggers": [
+      "event of default",
+      "going concern",
+      "waiver",
+      "material weakness",
+      "acceleration",
+      "delisting"
+    ],
+    "quote": "...he basis of a 360-day year consisting of twelve 30-day months. Section 1.3 CHANGES IN INTEREST RATE . Following the occurrence and during the continuance of an Event of Default, the Notes shall bear interest at the Default Rate. SECTION 2. SALE AND PURCHASE OF NOTES. Subject to the terms and conditions of this Agreement, the Operating Partnership will issue and sell to the Purchaser and the Purchaser will purchase from the Operating Par...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1786248/000143774926039370/ex_1055659.htm",
+    "sha256_proof": "ec96bb538ab578d781f37de7bc19e7d1d796358579dd566934c95e83b7aa47a5"
+  },
+  {
+    "detected_utc": "2026-12-10T22:17:42.642041+00:00",
+    "score": 100,
+    "company": "COMTECH TELECOMMUNICATIONS CORP /DE/",
+    "ticker": "CMTL",
+    "exchange": "Nasdaq",
+    "industry": "Radio & Tv Broadcasting & Communications Equipment",
+    "form": "10-Q",
+    "file_date": "2026-12-10",
+    "accession": "0000023197-26-000133",
+    "triggers": [
+      "event of default",
+      "going concern",
+      "waiver"
+    ],
+    "quote": ".... The Make-Whole Interest Rate is a rate equal to 16.0 % per annum, which is increased by 2.0 % per annum upon the occurrence and during the continuation of an event of default under the Subordinated Credit Facility. We identified an embedded derivative related to redemption features that requires bifurcation from the Subordinated Credit Facility under ASC 815. We established a total embedded derivative liability of $ 16,864,000 , which...",
+    "url": "https://www.sec.gov/Archives/edgar/data/23197/000002319726000133/cmtl-20261031.htm",
+    "sha256_proof": "ce0f5caac0106a8b0980d0b52f8dd239ce98f96663269eafead47ab3411f7a30"
+  },
+  {
+    "detected_utc": "2026-12-10T22:17:43.222472+00:00",
+    "score": 100,
+    "company": "Navan, Inc.",
+    "ticker": "NAVN",
+    "exchange": "Nasdaq",
+    "industry": "Services-Prepackaged Software",
+    "form": "10-Q",
+    "file_date": "2026-12-10",
+    "accession": "0001628280-26-078437",
+    "triggers": [
+      "event of default",
+      "going concern",
+      "waiver",
+      "acceleration"
+    ],
+    "quote": "...gs Relating to Separateness 98 Section 5.04 Reassignment. 100 ARTICLE 6. EVENTS OF DEFAULT 101 Section 6.01 Events of Default 101 Section 6.02 Remedies upon an Event of Default. 105 -1- TABLE OF CONTENTS (continued) Page Section 6.03 Class B Buyout Option. 106 ARTICLE 7. PLEDGE OF COLLATERAL; RIGHTS OF THE ADMINISTRATIVE AGENT 108 Section 7.01 Grant of Security 108 Section 7.02 Release of Security Interest 110 Section 7.03 Rights and Re...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1639723/000162828026078437/navaninc-ex102barclaysxnav.htm",
+    "sha256_proof": "f4d5d02d1825928b2a4036a7414b792dab0b660a99bcc896cd802ed954621ef5"
+  },
+  {
     "detected_utc": "2026-12-10T20:57:12.415806+00:00",
     "score": 100,
     "company": "Bakhu Holdings, Corp.",
@@ -98,6 +159,24 @@
     "quote": "...nd its subsidiaries LiveWire EV, LLC, LiveWire Labs, LLC, and StaCyc, LLC (together with the Company, the \u201cDebtors\u201d) filed voluntary petitions for relief under chapter 11 of title 11 of the United States Code (the \u201cBankruptcy Code\u201d) in the United States Bankruptcy Court for the Northern District of Texas (the \u201cBankruptcy Court\u201d). The Debtors have requested that their chapter 11 cases be jointly administered under the caption In re LiveW...",
     "url": "https://www.sec.gov/Archives/edgar/data/1898795/000189879526000141/lvwr-20261209.htm",
     "sha256_proof": "33d3de41b9b09b7799458d56be80fa9815b622f6d3ba3e0def8ba0d28d02102c"
+  },
+  {
+    "detected_utc": "2026-12-10T22:17:41.382620+00:00",
+    "score": 75,
+    "company": "SPACCircle Acquisition Corp.",
+    "ticker": "SCQC",
+    "exchange": "Nasdaq",
+    "industry": "Blank Checks",
+    "form": "10-Q",
+    "file_date": "2026-12-10",
+    "accession": "0001185185-26-005938",
+    "triggers": [
+      "going concern",
+      "delisting"
+    ],
+    "quote": "...e Company does business, execute agreements with the Company waiving any right, title, interest or claim of any kind in or to monies held in the Trust Account. Going Concern Considerations As of September 30, 2026, the Company had cash of $ 106,055 and working capital deficit of $ 311,219 . Subsequent to the period covered by this Quarterly Report on Form 10-Q for the quarterly period ended September 30, 2026, on October 28, 2026, the C...",
+    "url": "https://www.sec.gov/Archives/edgar/data/2131303/000118518526005938/spac10q093026.htm",
+    "sha256_proof": "9b9344074e6c74c4104c8288e62a5284dfeb4f3a9c93f095c8c99f2d1170cf15"
   },
   {
     "detected_utc": "2026-12-10T19:44:07.651438+00:00",
@@ -659,82 +738,5 @@
     "quote": "...esolve issues regarding product manufacturing, testing delays, marketing challenges and delays associated with ongoing clinical trials. The Company granted FHH forbearance on the $ 200,000 payment that was due the Company on January 9, 2026, while the parties attempted to resolve their respective concerns regarding the inhaled sildenafil. On April 23, 2026, FHH advised the Company of their intent to terminate and rescind the Product Ful...",
     "url": "https://www.sec.gov/Archives/edgar/data/1265521/000149315226055815/form10-qa.htm",
     "sha256_proof": "b1d13d0fff3305403c89a21c5cf7c2c43aee1637fb82b17139d8bb8c498514c9"
-  },
-  {
-    "detected_utc": "2026-12-08T16:49:50.434384+00:00",
-    "score": 100,
-    "company": "J.P. Morgan Real Estate Income Trust, Inc.",
-    "ticker": "UNLISTED",
-    "exchange": "OTC/Private",
-    "industry": "Real Estate Investment Trusts",
-    "form": "8-K",
-    "file_date": "2026-12-08",
-    "accession": "0001628280-26-077853",
-    "triggers": [
-      "event of default",
-      "forbearance",
-      "going concern",
-      "waiver",
-      "acceleration"
-    ],
-    "quote": "...ief Laws from time to time in effect which affect the enforcement of creditors\u2019 rights in general and the availability of equitable remedies; (e) no Default or Event of Default exists or would result from the consummation of the transactions contemplated by this Amendment or the Amended Credit Agreement; and (f) the representations and warranties contained in Article V of the Credit Agreement and the other Loan Documents are true and co...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1893262/000162828026077853/exhibit103-secondamendment.htm",
-    "sha256_proof": "473d5758797a8600ab35c90d3631a9ce69021490ef570c67c0f367d0604d674c"
-  },
-  {
-    "detected_utc": "2026-12-08T15:42:49.545841+00:00",
-    "score": 100,
-    "company": "M2i Global, Inc.",
-    "ticker": "MTWO",
-    "exchange": "OTC",
-    "industry": "Wholesale-Metals & Minerals (No Petroleum)",
-    "form": "8-K",
-    "file_date": "2026-12-08",
-    "accession": "0001493152-26-055774",
-    "triggers": [
-      "event of default",
-      "going concern",
-      "acceleration"
-    ],
-    "quote": "...nd payable in full on the earlier to occur of (x) December 31, 2026, or such other date as may be mutually agreed between the Company and the Payee, and (y) an Event of Default (as defined below). Interest. The Note does not bear interest, except that upon the occurrence and during the continuance of an Event of Default, simple interest accrues on the outstanding principal at a rate of two percent (2%) per annum from the date of the Eve...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1753373/000149315226055774/form8-k.htm",
-    "sha256_proof": "60102e2339502bc8dac9c390ec7c24140e44b8470c5540a9484b5b42df4c9f16"
-  },
-  {
-    "detected_utc": "2026-12-08T15:42:50.728891+00:00",
-    "score": 100,
-    "company": "LIBERTY STAR URANIUM & METALS CORP.",
-    "ticker": "LBSR",
-    "exchange": "OTC",
-    "industry": "Metal Mining",
-    "form": "10-Q",
-    "file_date": "2026-12-08",
-    "accession": "0001493152-26-055798",
-    "triggers": [
-      "event of default",
-      "going concern",
-      "material weakness"
-    ],
-    "quote": "...such that it follows a geometric Brownian motion with constant drift and constant volatility, starting with the market stock price at each valuation date. \u25cf An event of default would not occur during the remaining term of the note. \u25cf Conversion of the notes into stock would be completed monthly after any holding period and would be limited based on 5% of the last 6 months\u2019 average trading volume and the ownership limit identified in the...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1172178/000149315226055798/form10-q.htm",
-    "sha256_proof": "310fcce21c2b7ab1349d0569a70d7bd21261c44da62e5d3ca28ba41cb3f4d894"
-  },
-  {
-    "detected_utc": "2026-12-08T11:56:51.876365+00:00",
-    "score": 100,
-    "company": "Uranium Royalty Corp.",
-    "ticker": "UROY",
-    "exchange": "Nasdaq",
-    "industry": "Miscellaneous Metal Ores",
-    "form": "10-Q",
-    "file_date": "2026-12-08",
-    "accession": "0001193125-26-490027",
-    "triggers": [
-      "event of default",
-      "going concern"
-    ],
-    "quote": "...able Waterfall Level requirements have been satisfied may be distributed to Sweetwater Royalties LLC\u2019s member. A distribution may be made only if no default or event of default is continuing, all principal and interest due have been or will be paid in full on that date, the debt service reserve is fully funded, and the historical and projected debt service coverage ratios for the preceding and following 12 months, respectively, are each...",
-    "url": "https://www.sec.gov/Archives/edgar/data/2143673/000119312526490027/uroy-20261031.htm",
-    "sha256_proof": "dde25333f2b93c4d7f62644514147a14169cf538c90da23f00d80c68240d3b03"
   }
 ]
