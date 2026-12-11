@@ -1,5 +1,24 @@
 [
   {
+    "detected_utc": "2026-12-10T20:57:12.415806+00:00",
+    "score": 100,
+    "company": "Bakhu Holdings, Corp.",
+    "ticker": "UNLISTED",
+    "exchange": "OTC/Private",
+    "industry": "Patent Owners & Lessors",
+    "form": "10-K",
+    "file_date": "2026-12-10",
+    "accession": "0001096906-26-001958",
+    "triggers": [
+      "event of default",
+      "going concern",
+      "material weakness"
+    ],
+    "quote": "...y. Under the 2026 working capital notes, failure to file all delinquent reports and be in full compliance with reporting obligations by December 31, 2026 is an event of default that accelerates the notes without notice. Off-Balance Sheet Arrangements We do not have any off-balance sheet arrangements that have or are reasonably likely to have a current or future material effect on our financial condition, results of operations, liquidity...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1440153/000109690626001958/bkuh-20250731_10k.htm",
+    "sha256_proof": "9d324101dddd3c24b871dd81c9da2f80f0142864cd9e879dbfe1bc598d80b01c"
+  },
+  {
     "detected_utc": "2026-12-10T14:31:54.492521+00:00",
     "score": 100,
     "company": "MINERALRITE Corp",
@@ -717,23 +736,5 @@
     "quote": "...able Waterfall Level requirements have been satisfied may be distributed to Sweetwater Royalties LLC\u2019s member. A distribution may be made only if no default or event of default is continuing, all principal and interest due have been or will be paid in full on that date, the debt service reserve is fully funded, and the historical and projected debt service coverage ratios for the preceding and following 12 months, respectively, are each...",
     "url": "https://www.sec.gov/Archives/edgar/data/2143673/000119312526490027/uroy-20261031.htm",
     "sha256_proof": "dde25333f2b93c4d7f62644514147a14169cf538c90da23f00d80c68240d3b03"
-  },
-  {
-    "detected_utc": "2026-12-08T13:13:52.224508+00:00",
-    "score": 90,
-    "company": "Newton Golf Company, Inc.",
-    "ticker": "NWTG",
-    "exchange": "Nasdaq",
-    "industry": "Sporting & Athletic Goods, NEC",
-    "form": "8-K",
-    "file_date": "2026-12-08",
-    "accession": "0001493152-26-055769",
-    "triggers": [
-      "going concern",
-      "delisting"
-    ],
-    "quote": "...lution; the Company\u2019s ability to obtain additional debt or equity financing and achieve improved operating performance, upon which its ability to continue as a going concern depends; and the ability to reach definitive distribution agreements; and other risks detailed from time to time in the Company\u2019s filings with the Securities and Exchange Commission (SEC), including its most recent Annual Report on Form 10-K and subsequent Quarterly...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1934245/000149315226055769/ex99-1.htm",
-    "sha256_proof": "d5190214d2f177c924ad8b2a56c422757dae83b65e72f7c653efd010cf17783f"
   }
 ]
