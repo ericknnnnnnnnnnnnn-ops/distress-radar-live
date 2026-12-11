@@ -1,5 +1,78 @@
 [
   {
+    "detected_utc": "2026-12-10T12:29:49.896385+00:00",
+    "score": 100,
+    "company": "LiveWire Group, Inc.",
+    "ticker": "LVWR",
+    "exchange": "NYSE",
+    "industry": "Motorcycles, Bicycles & Parts",
+    "form": "8-K",
+    "file_date": "2026-12-10",
+    "accession": "0001898795-26-000141",
+    "triggers": [
+      "chapter 11",
+      "event of default",
+      "going concern",
+      "delisting"
+    ],
+    "quote": "...nd its subsidiaries LiveWire EV, LLC, LiveWire Labs, LLC, and StaCyc, LLC (together with the Company, the \u201cDebtors\u201d) filed voluntary petitions for relief under chapter 11 of title 11 of the United States Code (the \u201cBankruptcy Code\u201d) in the United States Bankruptcy Court for the Northern District of Texas (the \u201cBankruptcy Court\u201d). The Debtors have requested that their chapter 11 cases be jointly administered under the caption In re LiveW...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1898795/000189879526000141/lvwr-20261209.htm",
+    "sha256_proof": "33d3de41b9b09b7799458d56be80fa9815b622f6d3ba3e0def8ba0d28d02102c"
+  },
+  {
+    "detected_utc": "2026-12-10T12:29:50.884839+00:00",
+    "score": 70,
+    "company": "CervoMed Inc.",
+    "ticker": "CRVO",
+    "exchange": "Nasdaq",
+    "industry": "Pharmaceutical Preparations",
+    "form": "8-K",
+    "file_date": "2026-12-10",
+    "accession": "0001437749-26-039296",
+    "triggers": [
+      "going concern"
+    ],
+    "quote": "...uding funding for the Company\u2019s planned Phase 2b/3 clinical trial in patients with DLB and/or any other future clinical trial, and its ability to continue as a going concern; the Company\u2019s plan to explore global development opportunities for neflamapimod in RAS, including any potential strategic partnership and the timing thereof, if at all; the therapeutic potential of neflamapimod in DLB, nfvPPA, ALS, RAS, or any other indication, inc...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1053691/000143774926039296/ex_1056286.htm",
+    "sha256_proof": "50e28d25e34c03bd94fbd076ee7db5caae153b285be61dd5fff63b733d71fa6c"
+  },
+  {
+    "detected_utc": "2026-12-10T12:29:51.494931+00:00",
+    "score": 60,
+    "company": "Vanguard Green Investment Ltd",
+    "ticker": "VGES",
+    "exchange": "OTC",
+    "industry": "Services-Personal Services",
+    "form": "10-Q",
+    "file_date": "2026-12-10",
+    "accession": "0001493152-26-056080",
+    "triggers": [
+      "going concern",
+      "material weakness"
+    ],
+    "quote": "...D OCTOBER 31, 2026 (Currency expressed in United States Dollars (\u201cUS$\u201d), except for number of shares) (UNAUDITED) 2. SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Going concern The accompanying financial statements have been prepared using the going concern basis of accounting, which contemplates the realization of assets and the satisfaction of liabilities in the normal course of business. For the period ended October 31, 2026, the Compan...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1746119/000149315226056080/form10-q.htm",
+    "sha256_proof": "75f93a2279ac54b599c3d679c8591db6f9f0e22d5cc824c9c5d789d8608cd0a5"
+  },
+  {
+    "detected_utc": "2026-12-10T12:29:52.551750+00:00",
+    "score": 55,
+    "company": "IX Acquisition Corp.",
+    "ticker": "UNLISTED",
+    "exchange": "OTC/Private",
+    "industry": "Communications Services, NEC",
+    "form": "10-Q",
+    "file_date": "2026-12-10",
+    "accession": "0001104659-26-136035",
+    "triggers": [
+      "going concern",
+      "delisting"
+    ],
+    "quote": "...ES TO UNAUDITED CONDENSED CONSOLIDATED FINANCIAL STATEMENTS September 30, 2026 NOTE 2. BASIS OF PRESENTATION AND SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES AND GOING CONCERN Basis of Presentation The accompanying unaudited condensed consolidated financial statements of the Company have been prepared in accordance with accounting principles generally accepted in the United States of America (\u201cGAAP\u201d) for interim financial information and ...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1852019/000110465926136035/ixaqu-20260930x10q.htm",
+    "sha256_proof": "f85d122c071c8976255dfdaea3a9aeb1c74e58ef3e115f430e1324963192aa53"
+  },
+  {
     "detected_utc": "2026-12-09T21:38:55.032157+00:00",
     "score": 100,
     "company": "Uranium Royalty Corp.",
@@ -656,73 +729,5 @@
     "quote": "...rt on Form 10-K for the ending January 31, 2026. There were no significant changes to these accounting policies during the nine months ending October 31, 2026. Going Concern Assessment Management assesses liquidity and going concern uncertainty in the Company\u2019s condensed financial statements to determine whether there is sufficient cash on hand and working capital, including available borrowings on loans, to operate for a period of at l...",
     "url": "https://www.sec.gov/Archives/edgar/data/1676047/000121390026127694/ea0313821-10q_nutriband.htm",
     "sha256_proof": "3452aef53987bb314b044a3135d3338c5fe4f09f9436de89cece2b26c5531916"
-  },
-  {
-    "detected_utc": "2026-12-08T22:09:38.783245+00:00",
-    "score": 70,
-    "company": "EXICURE, INC.",
-    "ticker": "XCUR",
-    "exchange": "Nasdaq",
-    "industry": "Pharmaceutical Preparations",
-    "form": "8-K",
-    "file_date": "2026-12-08",
-    "accession": "0001193125-26-491046",
-    "triggers": [
-      "going concern"
-    ],
-    "quote": "... satisfy applicable regulatory requirements or transaction closing conditions, continued operating losses, the Company\u2019s liquidity and ability to continue as a going concern, and the Company\u2019s ability to maintain the listing of its common stock on Nasdaq, as well as the risks described under \u201c Risk Factors \u201d in the Company\u2019s Annual Report on Form 10-K for the year ended December 31, 2025, filed with the U.S. Securities and Exchange Comm...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1698530/000119312526491046/xcur-ex99_1.htm",
-    "sha256_proof": "971578569e7b04ee5fb3bd47dc2b9d4945b1e50a80dba060ab80c34b800fef71"
-  },
-  {
-    "detected_utc": "2026-12-08T22:09:39.366944+00:00",
-    "score": 70,
-    "company": "TOMI Environmental Solutions, Inc.",
-    "ticker": "TOMZ",
-    "exchange": "Nasdaq",
-    "industry": "Industrial Organic Chemicals",
-    "form": "8-K",
-    "file_date": "2026-12-08",
-    "accession": "0001654954-26-010441",
-    "triggers": [
-      "going concern"
-    ],
-    "quote": "...pe or accounting principle, except that each report contained an explanatory paragraph regarding substantial doubt about the Company\u2019s ability to continue as a going concern. During two fiscal years ended December 31, 2025 and the subsequent interim period through December 3, 2026, there were no disagreements as described under Item 304(a)(1)(iv) of Regulation S-K with RRBB on any matter of accounting principles or practices, financial ...",
-    "url": "https://www.sec.gov/Archives/edgar/data/314227/000165495426010441/tomz_8k.htm",
-    "sha256_proof": "4391290f385ece3936941840dddbb3cb07788a3eea7a9ac71bc2a0fc10c68cca"
-  },
-  {
-    "detected_utc": "2026-12-08T11:56:45.616942+00:00",
-    "score": 70,
-    "company": "Planet Green Holdings Corp.",
-    "ticker": "PLAG",
-    "exchange": "NYSE",
-    "industry": "Canned, Frozen & Preservd Fruit, Veg & Food Specialties",
-    "form": "8-K",
-    "file_date": "2026-12-08",
-    "accession": "0001213900-26-127423",
-    "triggers": [
-      "going concern"
-    ],
-    "quote": "...y approvals; compliance with dietary supplement, health food and import requirements; liquidity and access to financing; the Company\u2019s ability to continue as a going concern; and its ability to maintain its listing on NYSE American. Additional risks are described in the Company\u2019s filings with the Securities and Exchange Commission. The Company undertakes no obligation to update forward-looking statements, except as required by law. Item...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026127423/ea0314752-8k_planet.htm",
-    "sha256_proof": "e7e88aa6fa58a933ddbab853eacef733691a16096e146195c33b125b72d8930a"
-  },
-  {
-    "detected_utc": "2026-12-08T22:09:47.124039+00:00",
-    "score": 65,
-    "company": "Designer Brands Inc.",
-    "ticker": "DBI",
-    "exchange": "NYSE",
-    "industry": "Retail-Shoe Stores",
-    "form": "10-Q",
-    "file_date": "2026-12-08",
-    "accession": "0001319947-26-000057",
-    "triggers": [
-      "event of default"
-    ],
-    "quote": "...ailability. The ABL Revolver and Term Loan contain customary events of default, including failure to comply with certain financial and other covenants. Upon an event of default that is not cured or waived within the applicable cure period, in addition to other remedies that may be available to the lenders, our obligations may be accelerated, outstanding letters of credit may be required to be cash collateralized, and remedies may be exe...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1319947/000131994726000057/dsw-20261031.htm",
-    "sha256_proof": "4459c762aaa0084d9cd45243b1cdad050f4511c1479432aeaaeeaac58ac811fb"
   }
 ]
