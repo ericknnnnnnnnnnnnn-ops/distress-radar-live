@@ -1,5 +1,66 @@
 [
   {
+    "detected_utc": "2026-12-10T14:31:54.492521+00:00",
+    "score": 100,
+    "company": "MINERALRITE Corp",
+    "ticker": "RITE",
+    "exchange": "OTC",
+    "industry": "Miscellaneous Metal Ores",
+    "form": "8-K",
+    "file_date": "2026-12-10",
+    "accession": "0001539497-26-003280",
+    "triggers": [
+      "event of default",
+      "going concern",
+      "waiver",
+      "delisting"
+    ],
+    "quote": "...ersion Shares violates Rule 144. 4. Defaults and Remedies . 4.1. Events of Default . The occurrence of any of the following events set forth below shall be an \u201cEvent of Default\u201d: (a) Failure to Pay Principal, Interest or Other Fees . Borrower fails to pay principal, interest or other fees hereon when due on the Maturity Date (or on any earlier date on which such amounts become due hereunder). Any amount converted into Conversion Shares ...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1096296/000153949726003280/exh4_1-promissorynote.htm",
+    "sha256_proof": "f53a0d8d04c5e8107da797f4064eb766c8cc83b2a3fadf6b1c60c998e7223d7c"
+  },
+  {
+    "detected_utc": "2026-12-10T14:31:55.832244+00:00",
+    "score": 100,
+    "company": "Lyell Immunopharma, Inc.",
+    "ticker": "LYEL",
+    "exchange": "Nasdaq",
+    "industry": "Pharmaceutical Preparations",
+    "form": "8-K",
+    "file_date": "2026-12-10",
+    "accession": "0001193125-26-492746",
+    "triggers": [
+      "event of default",
+      "going concern",
+      "waiver",
+      "acceleration",
+      "delisting"
+    ],
+    "quote": "...may only be prepaid in accordance with Sections 2.2(c) and 2.2(d). (c) Mandatory Prepayments . If the Term Loans are accelerated following the occurrence of an Event of Default, Borrower shall immediately pay to Lenders, payable to each Lender in accordance with its respective Pro Rata Share, an amount equal to the sum of: (i) all outstanding principal of the Term Loans plus accrued and unpaid interest thereon through the prepayment dat...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1806952/000119312526492746/d178954dex101.htm",
+    "sha256_proof": "ab0d8ab2baad7c44a7d78f0856a0db5567dc42a5702be6241e7097db650980d1"
+  },
+  {
+    "detected_utc": "2026-12-10T14:31:57.028201+00:00",
+    "score": 100,
+    "company": "Rent the Runway, Inc.",
+    "ticker": "RENT",
+    "exchange": "Nasdaq",
+    "industry": "Retail-Retail Stores, NEC",
+    "form": "10-Q",
+    "file_date": "2026-12-10",
+    "accession": "0001468327-26-000109",
+    "triggers": [
+      "waiver",
+      "material weakness",
+      "acceleration",
+      "delisting"
+    ],
+    "quote": "...ur operating objectives, which could have an adverse effect on our business, financial condition and results of operations. Further, in the past we have sought waivers and/or concessions from our Lender and the Investor Group to ensure our continued compliance with certain covenants under our Prior Credit Agreement and New Credit Agreement and/or to support our liquidity needs. If we were unable to comply with our covenants and successf...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1468327/000146832726000109/rent-20261031.htm",
+    "sha256_proof": "63a36df29d436ae4367f0b8656194ad0f5a405de85998f92662ac728ad1d416e"
+  },
+  {
     "detected_utc": "2026-12-10T12:29:49.896385+00:00",
     "score": 100,
     "company": "LiveWire Group, Inc.",
@@ -675,59 +736,5 @@
     "quote": "...ent defaults, and the occurrence of certain change of control events. Non-compliance with one or more of the covenants and restrictions or the occurrence of an event of default could result in the full or partial principal balance of the May 2025 Credit Agreement becoming immediately due and payable and termination of the commitments. The Term Loans are subject to certain mandatory prepayment events, including an excess cash flow sweep ...",
     "url": "https://www.sec.gov/Archives/edgar/data/1614178/000162828026077812/yext-20261031.htm",
     "sha256_proof": "bef4630dee17a02fb165943b28964d410d9b01b452229085595d037d4c82b958"
-  },
-  {
-    "detected_utc": "2026-12-08T22:09:40.723862+00:00",
-    "score": 80,
-    "company": "Gloo Holdings, Inc.",
-    "ticker": "GLOO",
-    "exchange": "Nasdaq",
-    "industry": "Services-Computer Processing & Data Preparation",
-    "form": "10-Q",
-    "file_date": "2026-12-08",
-    "accession": "0001193125-26-491062",
-    "triggers": [
-      "going concern",
-      "material weakness"
-    ],
-    "quote": "...e performance. \u2022 We have a history of net losses and may not achieve profitability in the future. \u2022 There is no assurance that we will be able to continue as a going concern without achieving profitable operations or raising additional capital through potential equity or debt financing transactions, which we may not be able to obtain on favorable terms or at all. \u2022 If we fail to acquire new customers or the faith and flourishing ecosyst...",
-    "url": "https://www.sec.gov/Archives/edgar/data/2069785/000119312526491062/gloo-20261031.htm",
-    "sha256_proof": "489fda03cf4a58ddda5c959bab47c9a9f5a09020dfebd788442db01387207133"
-  },
-  {
-    "detected_utc": "2026-12-08T22:09:43.589152+00:00",
-    "score": 80,
-    "company": "IT TECH PACKAGING, INC.",
-    "ticker": "ITP",
-    "exchange": "NYSE",
-    "industry": "Converted Paper & Paperboard Prods (No Contaners/Boxes)",
-    "form": "10-Q",
-    "file_date": "2026-12-08",
-    "accession": "0001213900-26-127672",
-    "triggers": [
-      "going concern",
-      "material weakness"
-    ],
-    "quote": "...udgments and assumptions are reasonable, based on information available at the time they are made. Actual results could differ materially from those estimates. Going Concern For the financial year ended December 31, 2025, the Company incurred a net loss of $ 24,292,921 and net cash outflows from operating activities of $ 5,350,692 . For three months ended March 31, 2026, the Company incurred a net loss of $ 4,353,187 . These conditions ...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1358190/000121390026127672/ea0314420-10q_ittech.htm",
-    "sha256_proof": "b33705005bf715408f292ffbe5f7ad828bf637e56d9a590f8a12ddabab9230b5"
-  },
-  {
-    "detected_utc": "2026-12-08T22:09:44.378262+00:00",
-    "score": 80,
-    "company": "NutriBand Inc.",
-    "ticker": "NTRB",
-    "exchange": "Nasdaq",
-    "industry": "Orthopedic, Prosthetic & Surgical Appliances & Supplies",
-    "form": "10-Q",
-    "file_date": "2026-12-08",
-    "accession": "0001213900-26-127694",
-    "triggers": [
-      "going concern",
-      "material weakness"
-    ],
-    "quote": "...rt on Form 10-K for the ending January 31, 2026. There were no significant changes to these accounting policies during the nine months ending October 31, 2026. Going Concern Assessment Management assesses liquidity and going concern uncertainty in the Company\u2019s condensed financial statements to determine whether there is sufficient cash on hand and working capital, including available borrowings on loans, to operate for a period of at l...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1676047/000121390026127694/ea0313821-10q_nutriband.htm",
-    "sha256_proof": "3452aef53987bb314b044a3135d3338c5fe4f09f9436de89cece2b26c5531916"
   }
 ]
