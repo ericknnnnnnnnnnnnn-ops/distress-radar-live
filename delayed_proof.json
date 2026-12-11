@@ -81,6 +81,24 @@
     "sha256_proof": "33d3de41b9b09b7799458d56be80fa9815b622f6d3ba3e0def8ba0d28d02102c"
   },
   {
+    "detected_utc": "2026-12-10T19:44:07.651438+00:00",
+    "score": 70,
+    "company": "ProtoKinetix, Inc.",
+    "ticker": "UNLISTED",
+    "exchange": "OTC/Private",
+    "industry": "Pharmaceutical Preparations",
+    "form": "10-Q",
+    "file_date": "2026-12-10",
+    "accession": "0001079973-26-001607",
+    "triggers": [
+      "event of default",
+      "waiver"
+    ],
+    "quote": "...te. Such payment shall constitute full discharge of the Company\u2019s obligation to pay such interest and principal. 6.18 Events of Default . If there shall be any Event of Default (as defined below) hereunder, at the option and upon the declaration of the Requisite Noteholders and upon written notice to the Company (which election and notice shall not be required in the case of an Event of Default under subsection (b) or (c) below), this N...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1128189/000107997326001607/ex10x6.htm",
+    "sha256_proof": "9a69d2babebd4c92ebb83988828fcba8c25eb3701bc9693264c8ff19cd1de32b"
+  },
+  {
     "detected_utc": "2026-12-10T12:29:50.884839+00:00",
     "score": 70,
     "company": "CervoMed Inc.",
@@ -132,6 +150,23 @@
     "quote": "...ES TO UNAUDITED CONDENSED CONSOLIDATED FINANCIAL STATEMENTS September 30, 2026 NOTE 2. BASIS OF PRESENTATION AND SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES AND GOING CONCERN Basis of Presentation The accompanying unaudited condensed consolidated financial statements of the Company have been prepared in accordance with accounting principles generally accepted in the United States of America (\u201cGAAP\u201d) for interim financial information and ...",
     "url": "https://www.sec.gov/Archives/edgar/data/1852019/000110465926136035/ixaqu-20260930x10q.htm",
     "sha256_proof": "f85d122c071c8976255dfdaea3a9aeb1c74e58ef3e115f430e1324963192aa53"
+  },
+  {
+    "detected_utc": "2026-12-10T19:44:04.244699+00:00",
+    "score": 50,
+    "company": "Hartman vREIT XXI, Inc.",
+    "ticker": "UNLISTED",
+    "exchange": "OTC/Private",
+    "industry": "Real Estate Investment Trusts",
+    "form": "8-K",
+    "file_date": "2026-12-10",
+    "accession": "0001437749-26-039335",
+    "triggers": [
+      "going concern"
+    ],
+    "quote": "...scope or accounting principles. However, such report included an explanatory paragraph regarding substantial doubt about the Company\u2019s ability to continue as a going concern. During the Company\u2019s two most recent fiscal years ended December 31, 2024 and 2025 and the subsequent interim period through the date of the Audit Committee\u2019s decision to not reappoint M&K, there were no disagreements with M&K on any matter of accounting principles...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1654948/000143774926039335/harv20261126_8k.htm",
+    "sha256_proof": "72e01a6fbdf600faaa0f6aa4a98f9360a69a47543dca37be9d1e6ecbdb438454"
   },
   {
     "detected_utc": "2026-12-09T21:38:55.032157+00:00",
@@ -700,41 +735,5 @@
     "quote": "...lution; the Company\u2019s ability to obtain additional debt or equity financing and achieve improved operating performance, upon which its ability to continue as a going concern depends; and the ability to reach definitive distribution agreements; and other risks detailed from time to time in the Company\u2019s filings with the Securities and Exchange Commission (SEC), including its most recent Annual Report on Form 10-K and subsequent Quarterly...",
     "url": "https://www.sec.gov/Archives/edgar/data/1934245/000149315226055769/ex99-1.htm",
     "sha256_proof": "d5190214d2f177c924ad8b2a56c422757dae83b65e72f7c653efd010cf17783f"
-  },
-  {
-    "detected_utc": "2026-12-08T22:09:48.464201+00:00",
-    "score": 85,
-    "company": "UNITED NATURAL FOODS INC",
-    "ticker": "UNFI",
-    "exchange": "NYSE",
-    "industry": "Wholesale-Groceries, General Line",
-    "form": "10-Q",
-    "file_date": "2026-12-08",
-    "accession": "0001020859-26-000039",
-    "triggers": [
-      "event of default",
-      "acceleration"
-    ],
-    "quote": "...ed on internal measures of credit performance. As of October 31, 2026, the maximum amount of undiscounted payments the Company would be required to make in the event of default of all guarantees was $ 14 million ($ 11 million on a discounted basis). Based on the indemnification agreements, personal guarantees and results of the reviews of performance risk, as of October 31, 2026, the Company has recorded a de minimis total estimated los...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1020859/000102085926000039/unfi-20261031.htm",
-    "sha256_proof": "eba32ff443cd621cc1a82cf8df8425be39b0cbfdccd743aedb8640789fd88702"
-  },
-  {
-    "detected_utc": "2026-12-08T13:13:54.390214+00:00",
-    "score": 85,
-    "company": "Yext, Inc.",
-    "ticker": "YEXT",
-    "exchange": "NYSE",
-    "industry": "Services-Computer Processing & Data Preparation",
-    "form": "10-Q",
-    "file_date": "2026-12-08",
-    "accession": "0001628280-26-077812",
-    "triggers": [
-      "event of default",
-      "acceleration"
-    ],
-    "quote": "...ent defaults, and the occurrence of certain change of control events. Non-compliance with one or more of the covenants and restrictions or the occurrence of an event of default could result in the full or partial principal balance of the May 2025 Credit Agreement becoming immediately due and payable and termination of the commitments. The Term Loans are subject to certain mandatory prepayment events, including an excess cash flow sweep ...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1614178/000162828026077812/yext-20261031.htm",
-    "sha256_proof": "bef4630dee17a02fb165943b28964d410d9b01b452229085595d037d4c82b958"
   }
 ]
