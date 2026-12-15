@@ -1,5 +1,24 @@
 [
   {
+    "detected_utc": "2026-12-14T14:40:36.028668+00:00",
+    "score": 100,
+    "company": "BIOMOLECULAR LIFE HOLDINGS, INC.",
+    "ticker": "BIOM",
+    "exchange": "OTC",
+    "industry": "Pharmaceutical Preparations",
+    "form": "10-Q",
+    "file_date": "2026-12-14",
+    "accession": "0001493152-26-056607",
+    "triggers": [
+      "event of default",
+      "forbearance",
+      "going concern"
+    ],
+    "quote": "... note. On November 26, 2025, the Company issued a convertible promissory note to Nicosel, LLC for up to $ 50,000 . The note bears interest at 10 % (20% upon an event of default), matures on November 25, 2026 , and is convertible into shares of common stock at a 75 % discount to the average closing price of the Company\u2019s common stock during the 20 consecutive trading days prior to the date of conversion. As of December 31, 2025, $ 14,955...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1091326/000149315226056607/form10-q.htm",
+    "sha256_proof": "bfe322c08e2b9e7f4575245d7cc9d5738e7d978ed16a7a67ed4e4685e82032e1"
+  },
+  {
     "detected_utc": "2026-12-14T12:35:28.116027+00:00",
     "score": 100,
     "company": "Townsquare Media, Inc.",
@@ -87,6 +106,23 @@
     "quote": "...cash equivalents may not be sufficient to support its operating plan for as long as anticipated; uncertainties regarding the Company\u2019s ability to continue as a going concern; the Company may incur additional costs in connection with its strategic prioritization not currently contemplated; the Company\u2019s ability to use business development, financing activities or other operational savings and adjustments to extend its cash runway; the Co...",
     "url": "https://www.sec.gov/Archives/edgar/data/1314102/000119312526495226/eypt-ex99_1.htm",
     "sha256_proof": "77f56548af24df923fe35c33ad1ca7c954be75f6e2f57a7bf3410b58f11c9a29"
+  },
+  {
+    "detected_utc": "2026-12-14T14:40:35.026700+00:00",
+    "score": 55,
+    "company": "STEM, INC.",
+    "ticker": "STEM",
+    "exchange": "NYSE",
+    "industry": "Services-Computer Integrated Systems Design",
+    "form": "8-K",
+    "file_date": "2026-12-14",
+    "accession": "0001758766-26-000100",
+    "triggers": [
+      "delisting"
+    ],
+    "quote": "...EX-99 2 stem_nyselistingstandardre.htm EX-99 Document Exhibit 99 Stem Responds to NYSE Delisting Notice and Intends to Appeal Company outlines the NYSE process and its planned response Houston, TX - December 14, 2026 - Stem, Inc. (\u201cStem,\u201d \u201cwe\u201d or the \u201cCompany\u201d) (NYSE: STEM), a global leader in AI-enabled clean energy software and services, today announced that it h...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1758766/000175876626000100/stem_nyselistingstandardre.htm",
+    "sha256_proof": "f609f02f20d4abaa90b5b3231a501860a07ea98ac766f040cdd3a1431452fdde"
   },
   {
     "detected_utc": "2026-12-14T12:35:37.166093+00:00",
@@ -689,43 +725,5 @@
     "quote": "... audit of internal control over financial reporting included obtaining an understanding of internal control over financial reporting, assessing the risk that a material weakness exists, and testing and evaluating the design and operating effectiveness of internal control based on the assessed risk. Our audits also included performing such other procedures as we considered necessary in the circumstances. We believe that our audits provid...",
     "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm",
     "sha256_proof": "f8d232b984be230456040d3b908e1545491f6a8b565da43c6820e8f71d919a93"
-  },
-  {
-    "detected_utc": "2026-12-12T00:47:01.739221+00:00",
-    "score": 45,
-    "company": "Quanex Building Products CORP",
-    "ticker": "NX",
-    "exchange": "NYSE",
-    "industry": "Rolling Drawing & Extruding of  Nonferrous Metals",
-    "form": "10-K",
-    "file_date": "2026-12-11",
-    "accession": "0001423221-26-000118",
-    "triggers": [
-      "material weakness"
-    ],
-    "quote": "...thereof; \u2022 changes in interest rates; \u2022 our ability to service our debt facilities and remain in good standing with our lenders; \u2022 our ability to remediate any material weakness that we have identified or may identify in the future that could result in material misstatements in our financial statements; \u2022 changes in the availability or applicability of our insurance coverage; \u2022 our ability to maintain good relationships with our supplie...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1423221/000142322126000118/nx-20261031.htm",
-    "sha256_proof": "76cea79a19444d9cf193ddcd8c311b4188af3300c14ec99e190aa36a08e1d580"
-  },
-  {
-    "detected_utc": "2026-12-10T23:46:02.199454+00:00",
-    "score": 100,
-    "company": "IB Acquisition Corp.",
-    "ticker": "IBAC",
-    "exchange": "Nasdaq",
-    "industry": "Services-Commercial Physical & Biological Research",
-    "form": "10-K",
-    "file_date": "2026-12-10",
-    "accession": "0001493152-26-056241",
-    "triggers": [
-      "event of default",
-      "going concern",
-      "waiver",
-      "material weakness",
-      "acceleration"
-    ],
-    "quote": "...ry of its issuance date, subject to extension at the option of the holder upon the occurrence of certain events, including the occurrence and continuance of an event of default or a fundamental transaction. The Commitment Note is convertible, at the option of the holder, into Common Shares at an initial conversion price of $10.00 per share, subject to adjustment for stock splits, stock dividends, certain dilutive issuances and other eve...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1998781/000149315226056241/form10-k.htm",
-    "sha256_proof": "0af1f93bc4a840512ade7f34528a2e9cdba9890047933501f0cda614c90df81b"
   }
 ]
