@@ -168,6 +168,42 @@
     "sha256_proof": "77f56548af24df923fe35c33ad1ca7c954be75f6e2f57a7bf3410b58f11c9a29"
   },
   {
+    "detected_utc": "2026-12-14T19:26:25.572614+00:00",
+    "score": 60,
+    "company": "Nex Neo Tech Inc.",
+    "ticker": "UNLISTED",
+    "exchange": "OTC/Private",
+    "industry": "Services-Computer Processing & Data Preparation",
+    "form": "10-K",
+    "file_date": "2026-12-14",
+    "accession": "0002091438-26-000025",
+    "triggers": [
+      "going concern",
+      "material weakness"
+    ],
+    "quote": "...om January 14, 2025 (Inception) through August 31, 2025, consisting of proceeds from a related party loan of $7,199 and proceeds from share issuance of $9,600. GOING CONCERN CONSIDERATION Our independent auditors included an explanatory paragraph in their report on the audited financial statements for the year ended August 31, 2026, and the period from January 14, 2025 (inception) to August 31, 2025 regarding concerns about our ability ...",
+    "url": "https://www.sec.gov/Archives/edgar/data/2091438/000209143826000025/nexneo_10k31aug2026.htm",
+    "sha256_proof": "99932752cb5bbebc2e950a7e0b5f90d5d4df8bee1841f4f0bf0e256af3e3b271"
+  },
+  {
+    "detected_utc": "2026-12-14T19:26:28.205403+00:00",
+    "score": 60,
+    "company": "Venyra Corp",
+    "ticker": "VNYR",
+    "exchange": "OTC",
+    "industry": "Services-Prepackaged Software",
+    "form": "10-Q",
+    "file_date": "2026-12-14",
+    "accession": "0002074652-26-000022",
+    "triggers": [
+      "going concern",
+      "material weakness"
+    ],
+    "quote": "...ccordingly, the Logo Generator API was not considered ready for its intended use as of October 31, 2026, and no amortization has been recorded for it. Note 2 \u2013 Going Concern The financial statements were prepared on a going concern basis that the Company will be able to settle its obligations and make use of its assets in the ordinary course of business in the near future. Venyra Corporation generated revenue of $ 45,936 and net income ...",
+    "url": "https://www.sec.gov/Archives/edgar/data/2074652/000207465226000022/venyra_10q31oct26.htm",
+    "sha256_proof": "71fbea6a56c0e86bf7c9b967c4a15c408515ad3886061d3ee91529c098e79ecd"
+  },
+  {
     "detected_utc": "2026-12-14T14:40:35.026700+00:00",
     "score": 55,
     "company": "STEM, INC.",
@@ -700,39 +736,5 @@
     "quote": "...ry shares equals or exceeds $ 12.00 per share for 20 trading days within any 30 consecutive trading days commencing at least 150 days after the second closing. Going Concern Consideration As of October 31, 2026, the Company had $ 391,274 in cash and working capital of $ 393,569 . The Company has incurred and expects to continue to incur significant costs in pursuit of the consummation of an initial Business Combination. In addition, the...",
     "url": "https://www.sec.gov/Archives/edgar/data/2094076/000149315226056381/form10-q.htm",
     "sha256_proof": "fde3fd54bd2a8a17783f5d3ec47df576b7b7cc05f0498564c4dd8f03d7e41a1e"
-  },
-  {
-    "detected_utc": "2026-12-11T12:20:18.978925+00:00",
-    "score": 55,
-    "company": "PhenixFIN Corp",
-    "ticker": "PFX",
-    "exchange": "Nasdaq",
-    "industry": "",
-    "form": "10-K",
-    "file_date": "2026-12-11",
-    "accession": "0001213900-26-128651",
-    "triggers": [
-      "going concern"
-    ],
-    "quote": "...ed to evaluate whether there are conditions or events, considered in the aggregate, that raise substantial doubt about Flex.FIN, LLC\u2019s ability to continue as a going concern within one year after the date that the financial statements are available to be issued. GIBGOT, WILLENBACHER & CO. CERTIFIED PUBLIC ACCOUNTANTS Page 2 Auditor\u2019s Responsibilities for the Audit of the Financial Statements Our objectives are to obtain reasonable assur...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1490349/000121390026128651/ea031072401ex99-2.htm",
-    "sha256_proof": "9db7bc63e97b94277e891f0d6ae7e3a610c9aace988787e3db3d3078323a58d8"
-  },
-  {
-    "detected_utc": "2026-12-14T12:35:31.122945+00:00",
-    "score": 50,
-    "company": "Artificial Intelligence Technology Solutions Inc.",
-    "ticker": "AITX",
-    "exchange": "OTC",
-    "industry": "Services-Prepackaged Software",
-    "form": "8-K",
-    "file_date": "2026-12-11",
-    "accession": "0001493152-26-056278",
-    "triggers": [
-      "going concern"
-    ],
-    "quote": "...nancing disputes; its history of operating losses, negative working capital and stockholders\u2019 deficit; substantial doubt regarding its ability to continue as a going concern; and the other risks described in the Company\u2019s most recent Annual Report on Form 10-K, subsequent Quarterly Reports on Form 10-Q, amendments and other filings with the Securities and Exchange Commission, available at www.sec.gov . The Security Cost Review Program i...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1498148/000149315226056278/ex99-1.htm",
-    "sha256_proof": "1c25ac518e893b3666dc69cecea17f996417a330bf2c9ec1a7fc2c1bd48d07a4"
   }
 ]
