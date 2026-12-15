@@ -1,5 +1,25 @@
 [
   {
+    "detected_utc": "2026-12-14T20:51:19.761540+00:00",
+    "score": 100,
+    "company": "Otter Tail Corp",
+    "ticker": "OTTR",
+    "exchange": "Nasdaq",
+    "industry": "Electric Services",
+    "form": "8-K",
+    "file_date": "2026-12-14",
+    "accession": "0001466593-26-000085",
+    "triggers": [
+      "event of default",
+      "going concern",
+      "waiver",
+      "acceleration"
+    ],
+    "quote": "...tices 33 2.9. Conversion and Continuation of Outstanding Borrowings; Maximum Number of Interest Periods 34 2.10. Interest Rates 35 2.11. Rates Applicable After Event of Default 35 2.12. Method of Payment 35 2.13. Evidence of Indebtedness 36 2.14. Oral Notices 37 2.15. Interest Payment Dates; Interest and Fee Basis 37 2.16. Notification of Borrowings, Interest Rates, Prepayments, and Commitment Reductions 37 2.17. Lending Offices 38 2.18...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1466593/000146659326000085/ottertailpowercompanyannex.htm",
+    "sha256_proof": "14642f70eb0a4a3dab8265b66861f14850350f88291c388518a0cb47d86aeafa"
+  },
+  {
     "detected_utc": "2026-12-14T16:22:47.638928+00:00",
     "score": 100,
     "company": "PUBLIC CO MANAGEMENT CORP",
@@ -132,6 +152,24 @@
     "quote": "...ed public accounting firm has issued an audit opinion for Incordex Corp., including a statement expressing substantial doubt about our ability to continue as a going concern. We do not propose restricting our search for a business opportunity to any particular industry or geographical area and may, therefore, consider business opportunities in a variety of industries.. We intend to evaluate and pursue potential in business opportunities...",
     "url": "https://www.sec.gov/Archives/edgar/data/1818550/000147793226007532/incordex_10k.htm",
     "sha256_proof": "c0d7fdae6338aec336facceba31a4d00a06ea3bd4cdbb8f3877e0b5746e682f1"
+  },
+  {
+    "detected_utc": "2026-12-14T20:51:24.423413+00:00",
+    "score": 75,
+    "company": "Rapid Line Inc.",
+    "ticker": "RPDL",
+    "exchange": "OTC",
+    "industry": "Services-Educational Services",
+    "form": "NT 10-Q",
+    "file_date": "2026-12-14",
+    "accession": "0001683168-26-009498",
+    "triggers": [
+      "unable to file",
+      "unreasonable effort"
+    ],
+    "quote": "...ate; and \u2610 (c) The accountant\u2019s statement or other exhibit required by Rule 12b-25(c) has been attached, if applicable. PART III - NARRATIVE Rapid Line Inc. is unable to file its Form 10-Q for the period ended October 31, 2026, in a timely manner without unreasonable effort or expense due to delays in completing the procedures relating to its period-end reporting process. 1 PART IV - OTHER INFORMATION (1) Name and telephone number of pe...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1910975/000168316826009498/rapidline_ext.htm",
+    "sha256_proof": "aec53a9d7630cf2888c75d7ac5ac186cd558056a774b356fe79d5828691d6b84"
   },
   {
     "detected_utc": "2026-12-14T12:35:30.532377+00:00",
@@ -701,40 +739,5 @@
     "quote": "...ock Market LLC filed a Form 25 with the Securities and Exchange Commission (the \u201cSEC\u201d) to (i) delist these warrants from the Nasdaq Global Select Market, which delisting became effective on October 26, 2026, and (ii) remove these warrants from registration under Section 12(b) of the Securities Exchange Act of 1934, which deregistration will become effective 90 days, or such shorter period as the SEC may determine, after such filing. Ind...",
     "url": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526494647/seat-20261208.htm",
     "sha256_proof": "24770b21deca16bac6c635c2088c961ac694563d43dc5ff1b7c67bb9e17a1162"
-  },
-  {
-    "detected_utc": "2026-12-11T22:37:19.538316+00:00",
-    "score": 55,
-    "company": "Global Arena Holding, Inc.",
-    "ticker": "UNLISTED",
-    "exchange": "OTC/Private",
-    "industry": "Services-Prepackaged Software",
-    "form": "10-Q",
-    "file_date": "2026-12-11",
-    "accession": "0001493152-26-056461",
-    "triggers": [
-      "going concern",
-      "acceleration"
-    ],
-    "quote": "...mendment. Accordingly, the 2018 Amendment is of no force or effect. 7 GLOBAL ARENA HOLDING, INC. NOTES TO UNAUDITED CONDENSED CONSOLIDATED FINANCIAL STATEMENTS Going Concern The accompanying condensed consolidated financial statements have been prepared in conformity with accounting principles generally accepted in the United States of America (\u201cU.S. GAAP\u201d), which contemplate the continuation of the Company as a going concern. The Compa...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1138724/000149315226056461/form10-q.htm",
-    "sha256_proof": "b74f8fd30b8440ccef55b713483cc187f26052d572f93a224340f3319f3c2264"
-  },
-  {
-    "detected_utc": "2026-12-11T21:25:25.873581+00:00",
-    "score": 55,
-    "company": "Starlink AI Acquisition Corp",
-    "ticker": "OTAI",
-    "exchange": "NYSE",
-    "industry": "Blank Checks",
-    "form": "10-Q",
-    "file_date": "2026-12-11",
-    "accession": "0001493152-26-056381",
-    "triggers": [
-      "going concern"
-    ],
-    "quote": "...ry shares equals or exceeds $ 12.00 per share for 20 trading days within any 30 consecutive trading days commencing at least 150 days after the second closing. Going Concern Consideration As of October 31, 2026, the Company had $ 391,274 in cash and working capital of $ 393,569 . The Company has incurred and expects to continue to incur significant costs in pursuit of the consummation of an initial Business Combination. In addition, the...",
-    "url": "https://www.sec.gov/Archives/edgar/data/2094076/000149315226056381/form10-q.htm",
-    "sha256_proof": "fde3fd54bd2a8a17783f5d3ec47df576b7b7cc05f0498564c4dd8f03d7e41a1e"
   }
 ]
