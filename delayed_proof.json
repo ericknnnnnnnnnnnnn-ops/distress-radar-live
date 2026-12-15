@@ -1,5 +1,65 @@
 [
   {
+    "detected_utc": "2026-12-14T16:22:47.638928+00:00",
+    "score": 100,
+    "company": "PUBLIC CO MANAGEMENT CORP",
+    "ticker": "PCMC",
+    "exchange": "OTC",
+    "industry": "Blank Checks",
+    "form": "8-K",
+    "file_date": "2026-12-14",
+    "accession": "0001214659-26-015394",
+    "triggers": [
+      "event of default",
+      "forbearance",
+      "waiver"
+    ],
+    "quote": "...027; (b) the date that is 10 days after the Exchange Agreement is terminated without a Closing; and (c) the date on which the Note is declared due following an Event of Default (as defined in that Note) occurring after the date of this Letter Agreement (the \" Extended Maturity Date \"). The Extended Maturity Date replaces the Current Maturity Date for all purposes of the Notes. 1 2. No default; forbearance. The Lender agrees that non-pay...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1141964/000121465926015394/ex10_26.htm",
+    "sha256_proof": "9c035b09001fd67cd740e066a8ea9ec210220be3d0b4f11c24092a6b3ceccf32"
+  },
+  {
+    "detected_utc": "2026-12-14T16:22:48.272424+00:00",
+    "score": 100,
+    "company": "XCF Global, Inc.",
+    "ticker": "SAFX",
+    "exchange": "OTC",
+    "industry": "Industrial Organic Chemicals",
+    "form": "8-K",
+    "file_date": "2026-12-14",
+    "accession": "0001493152-26-056611",
+    "triggers": [
+      "event of default",
+      "forbearance",
+      "waiver",
+      "acceleration"
+    ],
+    "quote": "...quirements and events of default under the Reinstatement Loan are identical to those under the Senior Loan Documents, conformed only to refer to the Lender. An event of default under either is an event of default under the other. (b) Reporting. Every report, notice, certificate and item of information delivered to GNCU or USDA under the Senior Loan Documents is delivered to the Lender and the Landlord Entity at the same time; quarterly ...",
+    "url": "https://www.sec.gov/Archives/edgar/data/2019793/000149315226056611/ex10-2.htm",
+    "sha256_proof": "0bf3c42b4a75b7af1ff9bcb9806b13cebcff4837f0228012034603e97f42d176"
+  },
+  {
+    "detected_utc": "2026-12-14T16:22:50.782105+00:00",
+    "score": 100,
+    "company": "HONG YUAN HOLDING GROUP",
+    "ticker": "HGYN",
+    "exchange": "OTC",
+    "industry": "Plastic Materials, Synth Resins & Nonvulcan Elastomers",
+    "form": "10-K/A",
+    "file_date": "2026-12-14",
+    "accession": "0001493152-26-056617",
+    "triggers": [
+      "chapter 11",
+      "chapter 7",
+      "going concern",
+      "material weakness",
+      "delisting"
+    ],
+    "quote": "...ipal operations have commenced, revenues are insignificant. History and Structure On February 10, 2014, the Company filed a voluntary petition for relief under Chapter 11 of Title 11 of the United States Bankruptcy Code in the United States Bankruptcy Court for the Southern District of Indiana (the \u201cBankruptcy Court \u201c). On February 14, 2014, the Company filed a motion in the Bankruptcy Court seeking to convert the Company\u2019s Chapter 11 C...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1324759/000149315226056617/form10-ka.htm",
+    "sha256_proof": "677bb3b19a5a4d62f84c1894ec7e1c23ef1c773759b381e4be4eae1564e53bd0"
+  },
+  {
     "detected_utc": "2026-12-14T14:40:36.028668+00:00",
     "score": 100,
     "company": "BIOMOLECULAR LIFE HOLDINGS, INC.",
@@ -674,56 +734,5 @@
     "quote": "...nancing disputes; its history of operating losses, negative working capital and stockholders\u2019 deficit; substantial doubt regarding its ability to continue as a going concern; and the other risks described in the Company\u2019s most recent Annual Report on Form 10-K, subsequent Quarterly Reports on Form 10-Q, amendments and other filings with the Securities and Exchange Commission, available at www.sec.gov . The Security Cost Review Program i...",
     "url": "https://www.sec.gov/Archives/edgar/data/1498148/000149315226056278/ex99-1.htm",
     "sha256_proof": "1c25ac518e893b3666dc69cecea17f996417a330bf2c9ec1a7fc2c1bd48d07a4"
-  },
-  {
-    "detected_utc": "2026-12-14T12:35:41.080412+00:00",
-    "score": 45,
-    "company": "JOHNSON OUTDOORS INC",
-    "ticker": "JOUT",
-    "exchange": "Nasdaq",
-    "industry": "Sporting & Athletic Goods, NEC",
-    "form": "10-K",
-    "file_date": "2026-12-11",
-    "accession": "0000788329-26-000021",
-    "triggers": [
-      "material weakness"
-    ],
-    "quote": "... was maintained in all material respects. Our audit included obtaining an understanding of internal control over financial reporting, assessing the risk that a material weakness exists, and testing and evaluating the design and operating effectiveness of internal control based on the assessed risk. Our audit also included performing such other procedures as we considered necessary in the circumstances. We believe that our audit provides...",
-    "url": "https://www.sec.gov/Archives/edgar/data/788329/000078832926000021/jout-20261002.htm",
-    "sha256_proof": "afe345ac3d539bfb3db51ab648e3bd5270ba802a92db3c1bd22382aec113a648"
-  },
-  {
-    "detected_utc": "2026-12-14T12:35:41.672136+00:00",
-    "score": 45,
-    "company": "CIENA CORP",
-    "ticker": "CIEN",
-    "exchange": "NYSE",
-    "industry": "Telephone & Telegraph Apparatus",
-    "form": "10-K",
-    "file_date": "2026-12-11",
-    "accession": "0001628280-26-078523",
-    "triggers": [
-      "material weakness"
-    ],
-    "quote": "... audit of internal control over financial reporting included obtaining an understanding of internal control over financial reporting, assessing the risk that a material weakness exists, and testing and evaluating the design and operating effectiveness of internal control based on the assessed risk. Our audits also included performing such other procedures as we considered necessary in the circumstances. We believe that our audits provid...",
-    "url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078523/cien-20261031.htm",
-    "sha256_proof": "15d27b9bab76752d33bfb81ea28534341a2acf247da745ed56f2152ff3798add"
-  },
-  {
-    "detected_utc": "2026-12-14T12:35:42.753924+00:00",
-    "score": 45,
-    "company": "APPLIED MATERIALS INC /DE",
-    "ticker": "AMAT",
-    "exchange": "Nasdaq",
-    "industry": "Semiconductors & Related Devices",
-    "form": "10-K",
-    "file_date": "2026-12-11",
-    "accession": "0001628280-26-078645",
-    "triggers": [
-      "material weakness"
-    ],
-    "quote": "... audit of internal control over financial reporting included obtaining an understanding of internal control over financial reporting, assessing the risk that a material weakness exists, and testing and evaluating the design and operating effectiveness of internal control based on the assessed risk. Our audits also included performing such other procedures as we considered necessary in the circumstances. We believe that our audits provid...",
-    "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm",
-    "sha256_proof": "f8d232b984be230456040d3b908e1545491f6a8b565da43c6820e8f71d919a93"
   }
 ]
