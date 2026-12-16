@@ -1,5 +1,46 @@
 [
   {
+    "detected_utc": "2026-12-14T23:16:48.969942+00:00",
+    "score": 100,
+    "company": "Mobile Global Esports, Inc.",
+    "ticker": "MGAM",
+    "exchange": "OTC",
+    "industry": "Services-Amusement & Recreation Services",
+    "form": "8-K",
+    "file_date": "2026-12-14",
+    "accession": "0001493152-26-056719",
+    "triggers": [
+      "event of default",
+      "going concern",
+      "waiver",
+      "acceleration",
+      "delisting"
+    ],
+    "quote": "...notwithstanding that the conditions of Rule 144, Rule 144A, Regulation S, or other applicable exemption, as applicable, have been met, it will be considered an Event of Default under this Note. 1.6 Effect of Certain Events. (a) Effect of Merger, Consolidation, Etc . At the option of the Holder, the sale, conveyance or disposition of all or substantially all of the assets of the Borrower, or the consolidation, merger or other business co...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1886362/000149315226056719/ex10-1.htm",
+    "sha256_proof": "f25b3f3baed62323407eb68a541b06e92d3999ea67e129262967cde77a2697b0"
+  },
+  {
+    "detected_utc": "2026-12-14T23:16:56.756399+00:00",
+    "score": 100,
+    "company": "Rithm Acquisition Corp.",
+    "ticker": "RAC",
+    "exchange": "NYSE",
+    "industry": "Blank Checks",
+    "form": "10-K",
+    "file_date": "2026-12-14",
+    "accession": "0001104659-26-137006",
+    "triggers": [
+      "going concern",
+      "waiver",
+      "acceleration",
+      "delisting"
+    ],
+    "quote": "...t Account of $5,989,097 and interest earned on cash in bank of $7,907, offset by general and administrative costs of $545,996. Liquidity, Capital Resources and Going Concern On February 28, 2025, we consummated the initial public offering of 23,000,000 units, which includes the full exercise by the underwriters of their over-allotment option in the amount of 3,000,000 units, at $10.00 per unit, generating gross proceeds of $230,000,000....",
+    "url": "https://www.sec.gov/Archives/edgar/data/2047497/000110465926137006/racun-20260930x10k.htm",
+    "sha256_proof": "87b7ca505219e8242e17b955877d5e6f50abb6c5694a5feb7acbcd1bff6b82e2"
+  },
+  {
     "detected_utc": "2026-12-14T21:56:41.413899+00:00",
     "score": 100,
     "company": "Rafael Holdings, Inc.",
@@ -230,6 +271,24 @@
     "sha256_proof": "c0d7fdae6338aec336facceba31a4d00a06ea3bd4cdbb8f3877e0b5746e682f1"
   },
   {
+    "detected_utc": "2026-12-14T23:16:50.546836+00:00",
+    "score": 75,
+    "company": "Talawar Tx Inc.",
+    "ticker": "TLWR",
+    "exchange": null,
+    "industry": "Biological Products, (No Diagnostic Substances)",
+    "form": "8-K",
+    "file_date": "2026-12-14",
+    "accession": "0001193125-26-496157",
+    "triggers": [
+      "going concern",
+      "waiver"
+    ],
+    "quote": "...nnounce the intention to effect any transaction specified in clause (i) or (ii). Liquidity and Capital Resources In connection with the Company\u2019s assessment of going concern considerations in accordance with FASB ASC Topic 205-40, \u201cFinancial Statements Presentation \u2013 Going Concern,\u201d the Company\u2019s management has determined that the Company currently lacks the liquidity it needs to sustain operations for a reasonable period of time, which...",
+    "url": "https://www.sec.gov/Archives/edgar/data/2140859/000119312526496157/tlwr-ex99_1.htm",
+    "sha256_proof": "0f2b1427d9818986738db6235dabdc3a64bd6ec902cbcb54b3b7ebe2ce888845"
+  },
+  {
     "detected_utc": "2026-12-14T20:51:24.423413+00:00",
     "score": 75,
     "company": "Rapid Line Inc.",
@@ -246,6 +305,24 @@
     "quote": "...ate; and \u2610 (c) The accountant\u2019s statement or other exhibit required by Rule 12b-25(c) has been attached, if applicable. PART III - NARRATIVE Rapid Line Inc. is unable to file its Form 10-Q for the period ended October 31, 2026, in a timely manner without unreasonable effort or expense due to delays in completing the procedures relating to its period-end reporting process. 1 PART IV - OTHER INFORMATION (1) Name and telephone number of pe...",
     "url": "https://www.sec.gov/Archives/edgar/data/1910975/000168316826009498/rapidline_ext.htm",
     "sha256_proof": "aec53a9d7630cf2888c75d7ac5ac186cd558056a774b356fe79d5828691d6b84"
+  },
+  {
+    "detected_utc": "2026-12-14T23:16:48.281746+00:00",
+    "score": 70,
+    "company": "Planet 13 Holdings Inc.",
+    "ticker": "PLNH",
+    "exchange": "OTC",
+    "industry": "Agricultural Production-Crops",
+    "form": "8-K",
+    "file_date": "2026-12-14",
+    "accession": "0001437749-26-039736",
+    "triggers": [
+      "going concern",
+      "delisting"
+    ],
+    "quote": "...n an agricultural business; risks inherent in a manufacturing business; liquidity and the ability of the Company to raise additional financing to continue as a going concern; the Company\u2019s ability to meet the demand for flower in its various markets; and such other risks contained in the public filings of Planet 13 filed with Canadian securities regulators and available under Planet 13\u2019s profile on SEDAR+ at w ww.sedarplus.ca , includin...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1813452/000143774926039736/ex_1057764.htm",
+    "sha256_proof": "24fc61e779691be744771833a7551e2bf693c34c4ed643c25ce730374c5cf99d"
   },
   {
     "detected_utc": "2026-12-14T21:56:38.995046+00:00",
@@ -351,6 +428,23 @@
     "quote": "...ccordingly, the Logo Generator API was not considered ready for its intended use as of October 31, 2026, and no amortization has been recorded for it. Note 2 \u2013 Going Concern The financial statements were prepared on a going concern basis that the Company will be able to settle its obligations and make use of its assets in the ordinary course of business in the near future. Venyra Corporation generated revenue of $ 45,936 and net income ...",
     "url": "https://www.sec.gov/Archives/edgar/data/2074652/000207465226000022/venyra_10q31oct26.htm",
     "sha256_proof": "71fbea6a56c0e86bf7c9b967c4a15c408515ad3886061d3ee91529c098e79ecd"
+  },
+  {
+    "detected_utc": "2026-12-14T23:16:54.950548+00:00",
+    "score": 55,
+    "company": "BHAV Acquisition Corp II",
+    "ticker": "BHAI",
+    "exchange": null,
+    "industry": "Blank Checks",
+    "form": "10-Q",
+    "file_date": "2026-12-14",
+    "accession": "0001185185-26-006014",
+    "triggers": [
+      "going concern"
+    ],
+    "quote": "...fficers or directors will indemnify the Company for claims by third parties including, without limitation, claims by vendors and prospective target businesses. Going Concern Considerations As of September 30, 2026, the Company had cash of $ 79,180 and a working capital deficit of $ 189,015 . The Company completed its Initial Public Offering and the sale of the Private Placement Units on October 30, 2026, and the sale of additional Units...",
+    "url": "https://www.sec.gov/Archives/edgar/data/2142627/000118518526006014/bhai210q093026.htm",
+    "sha256_proof": "65e63c848c24ee2ea88a01d1f043ca14493430ff24fdb8f55c25df74169273bc"
   },
   {
     "detected_utc": "2026-12-14T21:56:45.704968+00:00",
@@ -658,93 +752,5 @@
     "quote": "...of the conditions precedent set forth below, Lender hereby (i) consents to the Dissolution effective as of the date it occurred, and (ii) waives any Default or Event of Default arising solely from the Dissolution. The foregoing consent and waiver are subject to the following conditions: (a) Lender shall have received a fully executed copy of this letter by each of the parties hereto; (b) Lender shall have received true and complete copi...",
     "url": "https://www.sec.gov/Archives/edgar/data/1077688/000118518526005971/hoftex10-1.htm",
     "sha256_proof": "d80815edf5f3c65e88f8c645ef23a1e62b7410d1cc01312e39e2f1a51978b3d0"
-  },
-  {
-    "detected_utc": "2026-12-11T22:37:14.664748+00:00",
-    "score": 90,
-    "company": "OLENOX INDUSTRIES INC.",
-    "ticker": "OLOX",
-    "exchange": "Nasdaq",
-    "industry": "Wholesale-Lumber & Other Construction Materials",
-    "form": "8-K",
-    "file_date": "2026-12-11",
-    "accession": "0001213900-26-128974",
-    "triggers": [
-      "going concern",
-      "delisting"
-    ],
-    "quote": "...ely affects the Company\u2019s business, financial condition and liquidity; (iii) the Company does not have sufficient cash to fund its operations and continue as a going concern; and (iv) the other risks described in the Company\u2019s filings with the SEC, including its most recent Annual Report on Form 10-K and Quarterly Reports on Form 10-Q. Forward-looking statements speak only as of the date of this Current Report on Form 8-K, and the Compa...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1023994/000121390026128974/ea0315263-8k_olenox.htm",
-    "sha256_proof": "937c756568e74255b3fd741ac5d6481546f2cdcd0912483057b12002ea074cb4"
-  },
-  {
-    "detected_utc": "2026-12-11T22:37:15.823691+00:00",
-    "score": 90,
-    "company": "Calidi Biotherapeutics, Inc.",
-    "ticker": "CLDI",
-    "exchange": "NYSE",
-    "industry": "Biological Products, (No Diagnostic Substances)",
-    "form": "8-K",
-    "file_date": "2026-12-11",
-    "accession": "0001493152-26-056433",
-    "triggers": [
-      "going concern",
-      "delisting"
-    ],
-    "quote": "...suspended and the stock could be delisted before the Plan Period ends. For additional risks, including those relating to the Company\u2019s ability to continue as a going concern, see \u201cRisk Factors\u201d in the Company\u2019s Annual Report on Form 10-K for the year ended December 31, 2025, and subsequent SEC filings, including its Quarterly Report on Form 10-Q for the quarter ended September 30, 2026. The Company undertakes no obligation to update any...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1855485/000149315226056433/form8-k.htm",
-    "sha256_proof": "ff45c4a098b86bd4b15b7723548724f33161a7e90f09b9284f06111d2f5ce9c5"
-  },
-  {
-    "detected_utc": "2026-12-11T21:25:21.395265+00:00",
-    "score": 75,
-    "company": "Clipper Realty Inc.",
-    "ticker": "CLPR",
-    "exchange": "NYSE",
-    "industry": "Real Estate Investment Trusts",
-    "form": "8-K",
-    "file_date": "2026-12-11",
-    "accession": "0001437749-26-039502",
-    "triggers": [
-      "forbearance"
-    ],
-    "quote": "... letter agreement (the \u201cAgreement\u201d) that provides that the Lender will forbear from exercising remedies in connection with the default until January 25, 2027 (\u201cForbearance Period\u201d) in exchange for the Borrower depositing a non-refundable $6.6 million (the \u201cDeposit\u201d) with the Lender. The Deposit will serve as a down payment on a discounted pay-off of the Loan that will total $44.0 million (\u201cDPO\u201d). The Company must pay the remaining DPO a...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1649096/000143774926039502/clpr20261211_8k.htm",
-    "sha256_proof": "abbe89cd152db61562e99362b392b6d2e42d89ca7a3bb96bbf93f4362387082c"
-  },
-  {
-    "detected_utc": "2026-12-14T12:35:42.235939+00:00",
-    "score": 65,
-    "company": "WEALTHFRONT CORP",
-    "ticker": "WLTH",
-    "exchange": "Nasdaq",
-    "industry": "Finance Services",
-    "form": "10-Q",
-    "file_date": "2026-12-11",
-    "accession": "0001628280-26-078648",
-    "triggers": [
-      "event of default"
-    ],
-    "quote": "...n with the amendment, Wealthfront Corporation provided an unconditional guaranty of Wealthfront Home Lending, LLC\u2019s obligations under the Warehouse Line in the event of default. The other terms of the Warehouse Line were not materially changed. Subsequent to October 31, 2026, the Company repurchased an additional 1,425,983 shares of its common stock under its authorized share repurchase program for an aggregate settlement amount of $ 14...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1524566/000162828026078648/wlth-20261031.htm",
-    "sha256_proof": "cc03882c91b53c1a1fbe3d85845ce3a535b9a9231465c3bd4c024207b1e75088"
-  },
-  {
-    "detected_utc": "2026-12-11T22:37:18.282158+00:00",
-    "score": 60,
-    "company": "FUSE GROUP HOLDING INC.",
-    "ticker": "FUST",
-    "exchange": "OTC",
-    "industry": "Metal Mining",
-    "form": "10-K",
-    "file_date": "2026-12-11",
-    "accession": "0001185185-26-005976",
-    "triggers": [
-      "going concern",
-      "material weakness"
-    ],
-    "quote": "...rofitability based upon our history of losses; \u25cf risks related to failure to obtain adequate financing on a timely basis and on acceptable terms to continue as going concern; \u25cf risks related to our development of new business and international operations and currency exchange fluctuations; \u25cf other risks and uncertainties related to our business plan and business strategy. Any or all of our forward-looking statements in this report may t...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1636051/000118518526005976/fust10k093026.htm",
-    "sha256_proof": "2609c8d15f94ea0c01c31cd47b64bdb1b70cc249ca5448f200c2c832881bca7c"
   }
 ]
