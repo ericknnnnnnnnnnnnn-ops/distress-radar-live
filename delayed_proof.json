@@ -1,5 +1,104 @@
 [
   {
+    "detected_utc": "2026-12-15T00:41:20.391761+00:00",
+    "score": 100,
+    "company": "Diamondback Energy, Inc.",
+    "ticker": "FANG",
+    "exchange": "Nasdaq",
+    "industry": "Crude Petroleum & Natural Gas",
+    "form": "8-K",
+    "file_date": "2026-12-14",
+    "accession": "0001104659-26-136631",
+    "triggers": [
+      "event of default",
+      "forbearance",
+      "waiver",
+      "acceleration"
+    ],
+    "quote": "...r relief laws of the United States or other applicable jurisdictions from time to time in effect. \u201c Default \u201d means any event or condition which constitutes an Event of Default or which upon notice, lapse of time or both would, unless cured or waived, become an Event of Default. \u201c Default Right \u201d has the meaning assigned to such term in Section 12.20(b)(iii) . 11 \u201c Defaulting Lender \u201d means any Lender that (a) has failed to (i) fund all...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1539838/000110465926136631/tm2631775d1_ex10-1.htm",
+    "sha256_proof": "417117f7138b8ab99ea2d0b4ebc98f368801329fe2fe607243df590598c34a5d"
+  },
+  {
+    "detected_utc": "2026-12-15T00:41:21.162280+00:00",
+    "score": 100,
+    "company": "COMMUNITY HEALTH SYSTEMS INC",
+    "ticker": "CYH",
+    "exchange": "NYSE",
+    "industry": "Services-General Medical & Surgical Hospitals, NEC",
+    "form": "8-K",
+    "file_date": "2026-12-14",
+    "accession": "0001193125-26-496043",
+    "triggers": [
+      "event of default",
+      "waiver",
+      "acceleration",
+      "delisting"
+    ],
+    "quote": "... under this Indenture, in each case in connection with a Limited Condition Acquisition, the date of determination of such basket or ratio and of any Default or Event of Default under this Indenture shall, at the option of the Issuer (which election may be made on the date of such acquisition), be the date the definitive agreements for such Limited Condition Acquisition are entered into and such baskets or ratios shall be calculated with...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1108109/000119312526496043/d151414dex41.htm",
+    "sha256_proof": "5d705de08c3a0084944aa67edd996f1ede04ae99b9d2246d83047cfeb17f37ea"
+  },
+  {
+    "detected_utc": "2026-12-15T00:41:21.946953+00:00",
+    "score": 100,
+    "company": "ANI PHARMACEUTICALS INC",
+    "ticker": "ANIP",
+    "exchange": "Nasdaq",
+    "industry": "Pharmaceutical Preparations",
+    "form": "8-K",
+    "file_date": "2026-12-14",
+    "accession": "0001104659-26-136989",
+    "triggers": [
+      "event of default",
+      "going concern",
+      "waiver",
+      "acceleration"
+    ],
+    "quote": "...of a signed counterpart of this Amendment) that such party has signed a counterpart of this Amendment. (b) After giving effect to this Amendment, no Default or Event of Default shall have occurred and be continuing or would result from the establishment of the Additional Initial Term Loan Commitments or the making of the Amendment No. 1 Refinancing Term Loans and the application of the proceeds therefrom. (c) The representations and war...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1023024/000110465926136989/tm2631782d1_ex10-1.htm",
+    "sha256_proof": "d3405aa7201396bfc1e2763dd51b753a6ddc62b75fd3db051e1e1a3250c8896b"
+  },
+  {
+    "detected_utc": "2026-12-15T00:41:26.203825+00:00",
+    "score": 100,
+    "company": "ATLANTIC AMERICAN CORP",
+    "ticker": "AAME",
+    "exchange": "Nasdaq",
+    "industry": "Life Insurance",
+    "form": "10-Q",
+    "file_date": "2026-12-14",
+    "accession": "0001140361-26-048048",
+    "triggers": [
+      "event of default",
+      "material weakness",
+      "delisting"
+    ],
+    "quote": "...e to perform and not timely remedy certain covenants, (c) a change in control of the Company and (d) the occurrence of bankruptcy or insolvency events. Upon an event of default, the Lender may, among other things, declare all obligations under the Credit Agreement immediately due and payable and terminate the revolving commitments. As of March 31, 2026, and December 31, 2025, the Company had outstanding borrowings including accrued inte...",
+    "url": "https://www.sec.gov/Archives/edgar/data/8177/000114036126048048/ef20077942_10q.htm",
+    "sha256_proof": "a317b3db935b851e511b2df095f76bbd33ebc0b653e09691a58545c0b461e9ac"
+  },
+  {
+    "detected_utc": "2026-12-15T00:41:28.167356+00:00",
+    "score": 100,
+    "company": "RCI HOSPITALITY HOLDINGS, INC.",
+    "ticker": "RICK",
+    "exchange": "Nasdaq",
+    "industry": "Retail-Eating  Places",
+    "form": "10-K",
+    "file_date": "2026-12-14",
+    "accession": "0001628280-26-078905",
+    "triggers": [
+      "event of default",
+      "waiver",
+      "material weakness",
+      "delisting"
+    ],
+    "quote": "...future periods could be negatively impacted. A failure to comply with the financial covenants under our credit facility or obtain waivers would give rise to an event of default under the terms of certain of our debts, allowing the lenders to accelerate repayment of any outstanding debt. We have recorded impairment charges in current and past periods and may record additional impairment charges in future periods. Our nightclubs are often...",
+    "url": "https://www.sec.gov/Archives/edgar/data/935419/000162828026078905/rick-20260930.htm",
+    "sha256_proof": "b4b34ac1b3db079170a9d707a37424c9fccace65b10154a12c062a09cd30b6ca"
+  },
+  {
     "detected_utc": "2026-12-14T23:16:48.969942+00:00",
     "score": 100,
     "company": "Mobile Global Esports, Inc.",
@@ -430,6 +529,40 @@
     "sha256_proof": "71fbea6a56c0e86bf7c9b967c4a15c408515ad3886061d3ee91529c098e79ecd"
   },
   {
+    "detected_utc": "2026-12-15T00:41:19.233137+00:00",
+    "score": 55,
+    "company": "FibroBiologics, Inc.",
+    "ticker": "FBLG",
+    "exchange": "Nasdaq",
+    "industry": "Pharmaceutical Preparations",
+    "form": "8-K/A",
+    "file_date": "2026-12-14",
+    "accession": "0001193125-26-496211",
+    "triggers": [
+      "delisting"
+    ],
+    "quote": "...istent with those disclosures. Our common stock is trading at a low price, and a further decline in its closing bid price could result in an accelerated Nasdaq delisting determination and suspension of trading, even while our existing appeal is pending. Our common stock has recently traded at prices less than $0.10 per share. On December 14, 2026, the closing sale price of our common stock was $0.1063 per share. The closing sale price i...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1958777/000119312526496211/fblg-20261210.htm",
+    "sha256_proof": "5e81690e82080bd1e82143c259eee49fbabc15ba2bf13b9f9456df668582ecca"
+  },
+  {
+    "detected_utc": "2026-12-15T00:41:19.795032+00:00",
+    "score": 55,
+    "company": "Eva Live Inc",
+    "ticker": "GOAI",
+    "exchange": "Nasdaq",
+    "industry": "Services-Computer Programming, Data Processing, Etc.",
+    "form": "8-K",
+    "file_date": "2026-12-14",
+    "accession": "0001493152-26-056668",
+    "triggers": [
+      "delisting"
+    ],
+    "quote": "...ition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610 Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On December 11, 2026, Eva Live Inc. (the \u201cCompany\u201d) received a notification letter from the Listing Qualifications Department of The Nasdaq Stock Market LLC (\u201cNasdaq\u201d) notifying the Company...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1983736/000149315226056668/form8-k.htm",
+    "sha256_proof": "45178f4874f6fb110a8c4e516adfa05c7e29383af13efe9ab827e1d3091d48f1"
+  },
+  {
     "detected_utc": "2026-12-14T23:16:54.950548+00:00",
     "score": 55,
     "company": "BHAV Acquisition Corp II",
@@ -515,6 +648,40 @@
     "sha256_proof": "7385c5862c95bd3c047f2670d332e89d0582a9b7ae958a287330c1364efeebe2"
   },
   {
+    "detected_utc": "2026-12-15T00:41:27.492260+00:00",
+    "score": 45,
+    "company": "GENCOR INDUSTRIES INC",
+    "ticker": "GENC",
+    "exchange": "NYSE",
+    "industry": "Construction Machinery & Equip",
+    "form": "10-K",
+    "file_date": "2026-12-14",
+    "accession": "0001193125-26-495977",
+    "triggers": [
+      "material weakness"
+    ],
+    "quote": "...terially adversely affected. The order of these risk factors does not reflect their relative importance or likelihood of occurrence. The Company has identified material weaknesses in its internal control over financial reporting, which could, if not remediated, adversely affect its ability to report its financial condition, results of operations and cash flow in a timely and accurate manner. If the Company fails to comply with requireme...",
+    "url": "https://www.sec.gov/Archives/edgar/data/64472/000119312526495977/d180515d10k.htm",
+    "sha256_proof": "96db8314cacff87f8981e9f3eb47e366ba2ccd252a6c7f144511b1e92eb0db3e"
+  },
+  {
+    "detected_utc": "2026-12-15T00:41:29.736733+00:00",
+    "score": 45,
+    "company": "Energy Services of America CORP",
+    "ticker": "ESOA",
+    "exchange": "Nasdaq",
+    "industry": "Water, Sewer, Pipeline, Comm & Power Line Construction",
+    "form": "10-K",
+    "file_date": "2026-12-14",
+    "accession": "0001104659-26-136969",
+    "triggers": [
+      "material weakness"
+    ],
+    "quote": "...izations of the Treadway Commission to evaluate the effectiveness of the Company\u2019s internal control over financial reporting. Management has not identified any material weakness in the Company\u2019s internal control over financial reporting. Management has concluded that the Company\u2019s internal control over financial reporting was effective as of September 30, 2026. Changes in Internal Controls Over Financial Reporting There has been no chan...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1357971/000110465926136969/esoa-20260930x10k.htm",
+    "sha256_proof": "de88342adf5c705c3c506fc66bccc949d2c96b014d721f43f5e687c4d8d07980"
+  },
+  {
     "detected_utc": "2026-12-14T12:35:38.353834+00:00",
     "score": 100,
     "company": "JANEL CORP",
@@ -572,185 +739,5 @@
     "quote": "...ng cash and our cash flows, which will allow us to maintain an adequate level of liquidity. There are numerous potential consequences under the Term Loan if an event of default, as defined, occurs and is not remedied. Many of those consequences are beyond our control. The occurrence of one or more events of default would give rise to the right of BH Finance to exercise their remedies under the Credit Agreement including, without limitat...",
     "url": "https://www.sec.gov/Archives/edgar/data/58361/000005836126000086/lee-20260927.htm",
     "sha256_proof": "eb9e7cbcade83b0a6deb3fbf3aa5e326dfe666ce56ce73987fb9f0bf72d49796"
-  },
-  {
-    "detected_utc": "2026-12-14T12:35:44.243145+00:00",
-    "score": 100,
-    "company": "Ares Sports, Media & Entertainment Opportunities LP",
-    "ticker": "UNLISTED",
-    "exchange": "OTC/Private",
-    "industry": "Investment Advice",
-    "form": "10-K",
-    "file_date": "2026-12-11",
-    "accession": "0001628280-26-078671",
-    "triggers": [
-      "chapter 11",
-      "event of default",
-      "waiver",
-      "acceleration"
-    ],
-    "quote": "...ch as waivers, amendments, or the exercise of remedies. In addition, voting to accept or reject the terms of a restructuring of a credit facility pursuant to a Chapter 11 plan of reorganization is usually done on a class basis. As a result of these voting regimes, we may not have the ability to control any decision in respect of any amendment, waiver, exercise of remedies, restructuring or reorganization of an investment. Senior secured...",
-    "url": "https://www.sec.gov/Archives/edgar/data/2046946/000162828026078671/asme-20260930.htm",
-    "sha256_proof": "b7feb30ee346491a67e10067306faccfd6da95e7fd8c14ff47012b40ae96407b"
-  },
-  {
-    "detected_utc": "2026-12-11T22:37:16.264118+00:00",
-    "score": 100,
-    "company": "Nuburu, Inc.",
-    "ticker": "BURU",
-    "exchange": "NYSE",
-    "industry": "Miscellaneous Electrical Machinery, Equipment & Supplies",
-    "form": "8-K",
-    "file_date": "2026-12-11",
-    "accession": "0001193125-26-494638",
-    "triggers": [
-      "going concern",
-      "material weakness",
-      "delisting"
-    ],
-    "quote": "... or accounting principles, except that the reports included an explanatory paragraph relating to substantial doubt about the Company\u2019s ability to continue as a going concern. During the fiscal years ended December 31, 2025 and 2024 and during the interim period through December 10, 2026, there were (i) no \u201cdisagreements\u201d within the meaning of Item 304(a)(1)(iv) of Regulation S-K between the Company and Withum on any matter of accounting...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1814215/000119312526494638/buru-20261210.htm",
-    "sha256_proof": "fef185531ec47651ee99fe3eb108143057a7b69ff7f752d07ce17a0dc11162fe"
-  },
-  {
-    "detected_utc": "2026-12-11T22:37:16.700451+00:00",
-    "score": 100,
-    "company": "RMX INDUSTRIES, INC.",
-    "ticker": "RMXI",
-    "exchange": "OTC",
-    "industry": "Services-Computer Programming, Data Processing, Etc.",
-    "form": "8-K",
-    "file_date": "2026-12-11",
-    "accession": "0001213900-26-128950",
-    "triggers": [
-      "event of default",
-      "going concern",
-      "waiver",
-      "acceleration",
-      "delisting"
-    ],
-    "quote": "...his Note: ARTICLE I. CONVERSION RIGHTS 1.1 Conversion Right. The Holder shall have the right, on any calendar day, at any time on or following the date that an Event of Default (as defined below) occurs under this Note, to convert all or any portion of the then outstanding and unpaid Principal Amount and interest (including any Default Interest) into fully paid and non-assessable shares of Common Stock, as such Common Stock exists on th...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1970743/000121390026128950/ea031520301ex10-4.htm",
-    "sha256_proof": "54221a56049d33a32436e8cf03cdffe46dfaef8a2c6bf34a80327dc86f727999"
-  },
-  {
-    "detected_utc": "2026-12-11T22:37:17.812559+00:00",
-    "score": 100,
-    "company": "FTC Solar, Inc.",
-    "ticker": "FTCI",
-    "exchange": "Nasdaq",
-    "industry": "Semiconductors & Related Devices",
-    "form": "8-K",
-    "file_date": "2026-12-11",
-    "accession": "0001193125-26-494555",
-    "triggers": [
-      "event of default",
-      "forbearance",
-      "going concern",
-      "waiver",
-      "acceleration",
-      "delisting"
-    ],
-    "quote": "...y this Amendment, the \u201c Credit Agreement \u201d); WHEREAS the Borrower and the Subsidiaries breached Section 7.01(d) of the Existing Credit Agreement (the \u201c Initial Event of Default \u201d) as a result of the Borrower\u2019s failure to deliver the quarterly financial statements, Compliance Certificate, monthly financial statements and cash budget projection required under Sections 5.04(b)(i), 5.04(c)(i), 5.04(i) and 5.04(j) of the Existing Credit Agre...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1828161/000119312526494555/ftci-ex10_1.htm",
-    "sha256_proof": "5805363231fcd51a8eb65b0fe834c388e42b7fc4822558b3763a972b8b920f68"
-  },
-  {
-    "detected_utc": "2026-12-11T22:37:18.860745+00:00",
-    "score": 100,
-    "company": "Odyssey Health, Inc.",
-    "ticker": "ODYY",
-    "exchange": "OTC",
-    "industry": "Surgical & Medical Instruments & Apparatus",
-    "form": "10-Q",
-    "file_date": "2026-12-11",
-    "accession": "0001683168-26-009459",
-    "triggers": [
-      "event of default",
-      "going concern",
-      "waiver",
-      "material weakness",
-      "acceleration"
-    ],
-    "quote": "... time. Those amounts have been less than the Reserved Amount required by the formula described above. Failure to reserve the Reserved Amount at all times is an event of default under each of the Maintenance Note and the Master Note, and an event of default under either note is cross-defaulted and constitutes an event of default under the other. In addition, our note issued to Mast Hill in August 2025 matured on August 27, 2026 and was n...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1626644/000168316826009459/odyssey_i10q-103126.htm",
-    "sha256_proof": "9ec49bd0379a358f5bd14996637dd257deddaf3539a93636504097f6229fe273"
-  },
-  {
-    "detected_utc": "2026-12-11T21:25:19.972293+00:00",
-    "score": 100,
-    "company": "Mitesco, Inc.",
-    "ticker": "MITI",
-    "exchange": "OTC",
-    "industry": "Services-Computer Programming, Data Processing, Etc.",
-    "form": "8-K",
-    "file_date": "2026-12-11",
-    "accession": "0001185185-26-005974",
-    "triggers": [
-      "event of default",
-      "going concern",
-      "waiver",
-      "acceleration",
-      "delisting"
-    ],
-    "quote": ".... CONVERSION RIGHTS 1.1 Conversion Right. The Holder shall have the right, on any calendar day, at any time on or following the earlier of (i) the date that an Event of Default (as defined herein) occurs under this Note or, (ii) the date that is six (6) months from the Issue Date, to convert all or any portion of the then outstanding and unpaid Principal Amount and interest (including any Default Interest) into fully paid and non-assess...",
-    "url": "https://www.sec.gov/Archives/edgar/data/802257/000118518526005974/mitiex10-1.htm",
-    "sha256_proof": "3681e205176eb8f12e11c9426bdfe8acf0b43f2f46a713b0aecc17b271790c48"
-  },
-  {
-    "detected_utc": "2026-12-11T17:19:35.891997+00:00",
-    "score": 100,
-    "company": "Reborn Coffee, Inc.",
-    "ticker": "REBN",
-    "exchange": "Nasdaq",
-    "industry": "Retail-Eating  Places",
-    "form": "10-Q",
-    "file_date": "2026-12-11",
-    "accession": "0001213900-26-128751",
-    "triggers": [
-      "event of default",
-      "forbearance",
-      "going concern",
-      "material weakness"
-    ],
-    "quote": "... payment defaults, making materially false or misleading representations to the SBA or the Lender, or breaching the terms of the PPP Loan. The occurrence of an event of default may result in the repayment of all amounts outstanding under the PPP Loan, collection of all amounts owing from the Company, or filing suit and obtaining judgment against the Company. Under the terms of the CARES Act, PPP loan recipients can apply for and be gran...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1707910/000121390026128751/ea0311942-10q_reborn.htm",
-    "sha256_proof": "6661a48d44567790aa1095bf9fb98c6ea4193b789e28055b984f51e236a6ba3d"
-  },
-  {
-    "detected_utc": "2026-12-14T12:35:30.013725+00:00",
-    "score": 95,
-    "company": "GridAI Power Corp.",
-    "ticker": "GRDX",
-    "exchange": "Nasdaq",
-    "industry": "Electric & Other Services Combined",
-    "form": "8-K",
-    "file_date": "2026-12-11",
-    "accession": "0001104659-26-136595",
-    "triggers": [
-      "going concern",
-      "material weakness"
-    ],
-    "quote": "...accounting principles, except that each such report contained an explanatory paragraph regarding substantial doubt about the Company\u2019s ability to continue as a going concern. During the Company\u2019s two most recent fiscal years ended December 31, 2025 and 2024, and the subsequent interim period through December 8, 2026, there were no \u201cdisagreements\u201d (as defined in Item 304(a)(1)(iv) of Regulation S-K and the related instructions) with MGO ...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1604191/000110465926136595/tm2631774d1_8k.htm",
-    "sha256_proof": "1ea2793641e12ed047a0f0dae71e248278dd98804603ec0c3272e4b4a80e7b54"
-  },
-  {
-    "detected_utc": "2026-12-14T12:35:37.680487+00:00",
-    "score": 90,
-    "company": "HOOKER FURNISHINGS Corp",
-    "ticker": "HOFT",
-    "exchange": "Nasdaq",
-    "industry": "Household Furniture",
-    "form": "10-Q",
-    "file_date": "2026-12-11",
-    "accession": "0001185185-26-005971",
-    "triggers": [
-      "event of default",
-      "waiver"
-    ],
-    "quote": "...of the conditions precedent set forth below, Lender hereby (i) consents to the Dissolution effective as of the date it occurred, and (ii) waives any Default or Event of Default arising solely from the Dissolution. The foregoing consent and waiver are subject to the following conditions: (a) Lender shall have received a fully executed copy of this letter by each of the parties hereto; (b) Lender shall have received true and complete copi...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1077688/000118518526005971/hoftex10-1.htm",
-    "sha256_proof": "d80815edf5f3c65e88f8c645ef23a1e62b7410d1cc01312e39e2f1a51978b3d0"
   }
 ]
