@@ -1,5 +1,48 @@
 [
   {
+    "detected_utc": "2026-12-16T20:26:06.763767+00:00",
+    "score": 100,
+    "company": "Sports Entertainment Gaming Global Corp",
+    "ticker": "SEGG",
+    "exchange": "Nasdaq",
+    "industry": "Services-Prepackaged Software",
+    "form": "10-Q",
+    "file_date": "2026-12-16",
+    "accession": "0001493152-26-056963",
+    "triggers": [
+      "forbearance",
+      "going concern",
+      "material weakness"
+    ],
+    "quote": "...by the Concerts.com domain name and related assets under a Senior Security Agreement of the same date, and had an original maturity date of December 31, 2025 . Forbearance agreements were entered extending the maturity date initially to March 31, 2026 and then to May 31, 2026. A payment of $ 500,000 was made on March 31, 2026 resulting in a balance of $ 500,000 as of March 31, 2026. Subsequent payments of $ 100,000 on April 30, 2026 and...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1673481/000149315226056963/form10-q.htm",
+    "sha256_proof": "78b0e18448cbf10fef2e25d6b561973b792d2a35f3084cc5eecda6af568a02a0"
+  },
+  {
+    "detected_utc": "2026-12-16T20:26:11.399207+00:00",
+    "score": 100,
+    "company": "Leslie's, Inc.",
+    "ticker": "LESLQ",
+    "exchange": "OTC",
+    "industry": "Retail-Retail Stores, NEC",
+    "form": "10-K",
+    "file_date": "2026-12-16",
+    "accession": "0001193125-26-498520",
+    "triggers": [
+      "chapter 11",
+      "chapter 7",
+      "event of default",
+      "going concern",
+      "waiver",
+      "material weakness",
+      "acceleration",
+      "delisting"
+    ],
+    "quote": "...at Nasdaq had determined to delist the Registrant\u2019s Common Stock as a result of the Registrant and certain of its subsidiaries commencing voluntary cases under Chapter 11 of Title 11 of the United States Code on September 30, 2026. On October 6, 2026, the Registrant\u2019s Common Stock was suspended from trading on Nasdaq and began trading on the Pink Limited Market, operated by OTC Markets Group, under the symbol \u201cLESLQ.\u201d Nasdaq filed a For...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1821806/000119312526498520/lesl-20261003.htm",
+    "sha256_proof": "141fc57779e69efe4bfc212793c51f6ef7de41dfbd083e8806ceb6a17d31b1da"
+  },
+  {
     "detected_utc": "2026-12-16T11:39:39.267320+00:00",
     "score": 95,
     "company": "FARADAY FUTURE INTELLIGENT ELECTRIC INC.",
@@ -16,6 +59,23 @@
     "quote": "...cess; FFAI\u2019s ability to provide ongoing service for vehicles already delivered and manage arrangements with partners and users; FFAI\u2019s ability to continue as a going concern, improve its liquidity and financial position, pay its outstanding obligations, which it currently lacks, and obtain financing; the availability of sufficient share capital to meet its obligations and execute its strategy; the willingness of convertible debt investo...",
     "url": "https://www.sec.gov/Archives/edgar/data/1805521/000121390026129816/ea031563901ex99-1.htm",
     "sha256_proof": "e008844904b577ed30daf9301be95216526e786461b8e0eb96a81190de42c046"
+  },
+  {
+    "detected_utc": "2026-12-16T20:26:06.067064+00:00",
+    "score": 70,
+    "company": "PDS Biotechnology Corp",
+    "ticker": "PDSB",
+    "exchange": "Nasdaq",
+    "industry": "Pharmaceutical Preparations",
+    "form": "8-K",
+    "file_date": "2026-12-16",
+    "accession": "0001140361-26-048245",
+    "triggers": [
+      "going concern"
+    ],
+    "quote": "...retation of preclinical and early clinical results from its clinical development programs and any collaboration studies; the Company\u2019s ability to continue as a going concern; compliance with the rules and regulations of Nasdaq; and other factors, including legislative, regulatory, political and economic developments not within the Company\u2019s control. The foregoing review of important factors that could cause actual events to differ from ...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1472091/000114036126048245/ef20087797_ex99-1.htm",
+    "sha256_proof": "f76552e8fcb2bdbdb58770f2b720643265a347c5c5425dd00064dfcf96d136bc"
   },
   {
     "detected_utc": "2026-12-16T11:39:38.805108+00:00",
@@ -51,6 +111,23 @@
     "quote": "...y with Deb\u201d. All service fees related to the processing of transactions will be recognized as earned when performance obligations have been met as per ASC 606. Going concern These financial statements have been prepared assuming the Company will be able to continue as a going concern. To date, the Company has generated revenues from its business operations and has incurred accumulated operating losses of $ 1,794,180 . At October 31, 202...",
     "url": "https://www.sec.gov/Archives/edgar/data/1696025/000147793226007581/kcrd_10q.htm",
     "sha256_proof": "c1b6e970aae43c94a4c7c65a7a43fe4233db4f0be8e04ed0b7d39c7c6b62639a"
+  },
+  {
+    "detected_utc": "2026-12-16T20:26:04.259692+00:00",
+    "score": 50,
+    "company": "SideChannel, Inc.",
+    "ticker": "SDCH",
+    "exchange": "OTC",
+    "industry": "Services-Computer Processing & Data Preparation",
+    "form": "8-K",
+    "file_date": "2026-12-16",
+    "accession": "0001493152-26-056957",
+    "triggers": [
+      "going concern"
+    ],
+    "quote": "...ompany\u2019s Annual Report on Form 10-K, may differ materially. Management has concluded that substantial doubt exists about the Company\u2019s ability to continue as a going concern, which will be disclosed in the Company\u2019s Annual Report on Form 10-K for FY 2026, and the Company expects the report of its independent registered public accounting firm to include an explanatory paragraph to that effect. Preliminary Fiscal Year 2026 Highlights \u25cf Re...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1022505/000149315226056957/ex99-1.htm",
+    "sha256_proof": "2941f35990593192e36f3511d8fbf94852cd720dc84034d2a495535f5d4502e9"
   },
   {
     "detected_utc": "2026-12-15T22:54:28.319847+00:00",
@@ -667,83 +744,5 @@
     "quote": "...on November 8, 2026 (the \u201cPetition Date\u201d), the Company and certain of its subsidiaries (collectively, the \u201cDebtors\u201d) filed voluntary petitions for relief under chapter 11 of title 11 of the United States Code (the \u201cBankruptcy Code\u201d) in the United States Bankruptcy Court for the District of New Jersey (the \u201cBankruptcy Court\u201d). The chapter 11 cases are being administered under the caption In re The Children\u2019s Place, Inc., et al., Case No....",
     "url": "https://www.sec.gov/Archives/edgar/data/1041859/000110465926136968/tm2631822d1_nt10q.htm",
     "sha256_proof": "e9df7eed4dc42fdf7d0598201b9b754e3faac1f3ff1520f3734015fc520bcf72"
-  },
-  {
-    "detected_utc": "2026-12-14T21:56:46.475572+00:00",
-    "score": 100,
-    "company": "Embecta Corp.",
-    "ticker": "EMBC",
-    "exchange": "Nasdaq",
-    "industry": "Surgical & Medical Instruments & Apparatus",
-    "form": "10-K",
-    "file_date": "2026-12-14",
-    "accession": "0001872789-26-000041",
-    "triggers": [
-      "event of default",
-      "material weakness",
-      "acceleration"
-    ],
-    "quote": "... restrictions of Embecta's current indebtedness, or any future financing agreements, including as a result of events beyond Embecta's control, may result in an event of default under these agreements, which in turn may result in defaults or acceleration of obligations under these agreements and other agreements, giving Embecta's lenders and other debt holders the right to terminate any commitments they may have made to provide Embecta w...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1872789/000187278926000041/embc-20260930.htm",
-    "sha256_proof": "985e561de917159cfaa4bb5bf789058002413713d844244920440bf6b89bc18c"
-  },
-  {
-    "detected_utc": "2026-12-14T20:51:19.761540+00:00",
-    "score": 100,
-    "company": "Otter Tail Corp",
-    "ticker": "OTTR",
-    "exchange": "Nasdaq",
-    "industry": "Electric Services",
-    "form": "8-K",
-    "file_date": "2026-12-14",
-    "accession": "0001466593-26-000085",
-    "triggers": [
-      "event of default",
-      "going concern",
-      "waiver",
-      "acceleration"
-    ],
-    "quote": "...tices 33 2.9. Conversion and Continuation of Outstanding Borrowings; Maximum Number of Interest Periods 34 2.10. Interest Rates 35 2.11. Rates Applicable After Event of Default 35 2.12. Method of Payment 35 2.13. Evidence of Indebtedness 36 2.14. Oral Notices 37 2.15. Interest Payment Dates; Interest and Fee Basis 37 2.16. Notification of Borrowings, Interest Rates, Prepayments, and Commitment Reductions 37 2.17. Lending Offices 38 2.18...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1466593/000146659326000085/ottertailpowercompanyannex.htm",
-    "sha256_proof": "14642f70eb0a4a3dab8265b66861f14850350f88291c388518a0cb47d86aeafa"
-  },
-  {
-    "detected_utc": "2026-12-14T16:22:47.638928+00:00",
-    "score": 100,
-    "company": "PUBLIC CO MANAGEMENT CORP",
-    "ticker": "PCMC",
-    "exchange": "OTC",
-    "industry": "Blank Checks",
-    "form": "8-K",
-    "file_date": "2026-12-14",
-    "accession": "0001214659-26-015394",
-    "triggers": [
-      "event of default",
-      "forbearance",
-      "waiver"
-    ],
-    "quote": "...027; (b) the date that is 10 days after the Exchange Agreement is terminated without a Closing; and (c) the date on which the Note is declared due following an Event of Default (as defined in that Note) occurring after the date of this Letter Agreement (the \" Extended Maturity Date \"). The Extended Maturity Date replaces the Current Maturity Date for all purposes of the Notes. 1 2. No default; forbearance. The Lender agrees that non-pay...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1141964/000121465926015394/ex10_26.htm",
-    "sha256_proof": "9c035b09001fd67cd740e066a8ea9ec210220be3d0b4f11c24092a6b3ceccf32"
-  },
-  {
-    "detected_utc": "2026-12-14T16:22:48.272424+00:00",
-    "score": 100,
-    "company": "XCF Global, Inc.",
-    "ticker": "SAFX",
-    "exchange": "OTC",
-    "industry": "Industrial Organic Chemicals",
-    "form": "8-K",
-    "file_date": "2026-12-14",
-    "accession": "0001493152-26-056611",
-    "triggers": [
-      "event of default",
-      "forbearance",
-      "waiver",
-      "acceleration"
-    ],
-    "quote": "...quirements and events of default under the Reinstatement Loan are identical to those under the Senior Loan Documents, conformed only to refer to the Lender. An event of default under either is an event of default under the other. (b) Reporting. Every report, notice, certificate and item of information delivered to GNCU or USDA under the Senior Loan Documents is delivered to the Lender and the Landlord Entity at the same time; quarterly ...",
-    "url": "https://www.sec.gov/Archives/edgar/data/2019793/000149315226056611/ex10-2.htm",
-    "sha256_proof": "0bf3c42b4a75b7af1ff9bcb9806b13cebcff4837f0228012034603e97f42d176"
   }
 ]
