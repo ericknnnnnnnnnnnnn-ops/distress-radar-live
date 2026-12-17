@@ -1,5 +1,58 @@
 [
   {
+    "detected_utc": "2026-12-16T11:39:39.267320+00:00",
+    "score": 95,
+    "company": "FARADAY FUTURE INTELLIGENT ELECTRIC INC.",
+    "ticker": "FFAI",
+    "exchange": "Nasdaq",
+    "industry": "Motor Vehicles & Passenger Car Bodies",
+    "form": "8-K",
+    "file_date": "2026-12-16",
+    "accession": "0001213900-26-129816",
+    "triggers": [
+      "going concern",
+      "material weakness"
+    ],
+    "quote": "...cess; FFAI\u2019s ability to provide ongoing service for vehicles already delivered and manage arrangements with partners and users; FFAI\u2019s ability to continue as a going concern, improve its liquidity and financial position, pay its outstanding obligations, which it currently lacks, and obtain financing; the availability of sufficient share capital to meet its obligations and execute its strategy; the willingness of convertible debt investo...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1805521/000121390026129816/ea031563901ex99-1.htm",
+    "sha256_proof": "e008844904b577ed30daf9301be95216526e786461b8e0eb96a81190de42c046"
+  },
+  {
+    "detected_utc": "2026-12-16T11:39:38.805108+00:00",
+    "score": 70,
+    "company": "XTI Aerospace, Inc.",
+    "ticker": "XTIA",
+    "exchange": "Nasdaq",
+    "industry": "Services-Computer Programming Services",
+    "form": "8-K",
+    "file_date": "2026-12-16",
+    "accession": "0001213900-26-129893",
+    "triggers": [
+      "going concern"
+    ],
+    "quote": "...d cause actual results to differ materially from those expressed or implied. Such risks include, but are not limited to, the Company\u2019s ability to continue as a going concern, the Company\u2019s ability to maintain the listing of its common stock on Nasdaq, the impact of Section 232 tariffs and other trade measures; pending regulatory inquiries and proceedings relating to the Company and its subsidiaries; potential conflicts of interest arisi...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1529113/000121390026129893/ea031557001ex99-1.htm",
+    "sha256_proof": "6fe5395a12730771785fbbe252d424c7bfafab3fae51417732cc5faceb9fa0f0"
+  },
+  {
+    "detected_utc": "2026-12-16T11:39:39.755779+00:00",
+    "score": 60,
+    "company": "Kindcard, Inc.",
+    "ticker": "KCRD",
+    "exchange": "OTC",
+    "industry": "Retail-Miscellaneous Shopping Goods Stores",
+    "form": "10-Q",
+    "file_date": "2026-12-16",
+    "accession": "0001477932-26-007581",
+    "triggers": [
+      "going concern",
+      "material weakness"
+    ],
+    "quote": "...y with Deb\u201d. All service fees related to the processing of transactions will be recognized as earned when performance obligations have been met as per ASC 606. Going concern These financial statements have been prepared assuming the Company will be able to continue as a going concern. To date, the Company has generated revenues from its business operations and has incurred accumulated operating losses of $ 1,794,180 . At October 31, 202...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1696025/000147793226007581/kcrd_10q.htm",
+    "sha256_proof": "c1b6e970aae43c94a4c7c65a7a43fe4233db4f0be8e04ed0b7d39c7c6b62639a"
+  },
+  {
     "detected_utc": "2026-12-15T22:54:28.319847+00:00",
     "score": 100,
     "company": "8X8 INC /DE/",
@@ -692,63 +745,5 @@
     "quote": "...quirements and events of default under the Reinstatement Loan are identical to those under the Senior Loan Documents, conformed only to refer to the Lender. An event of default under either is an event of default under the other. (b) Reporting. Every report, notice, certificate and item of information delivered to GNCU or USDA under the Senior Loan Documents is delivered to the Lender and the Landlord Entity at the same time; quarterly ...",
     "url": "https://www.sec.gov/Archives/edgar/data/2019793/000149315226056611/ex10-2.htm",
     "sha256_proof": "0bf3c42b4a75b7af1ff9bcb9806b13cebcff4837f0228012034603e97f42d176"
-  },
-  {
-    "detected_utc": "2026-12-14T16:22:50.782105+00:00",
-    "score": 100,
-    "company": "HONG YUAN HOLDING GROUP",
-    "ticker": "HGYN",
-    "exchange": "OTC",
-    "industry": "Plastic Materials, Synth Resins & Nonvulcan Elastomers",
-    "form": "10-K/A",
-    "file_date": "2026-12-14",
-    "accession": "0001493152-26-056617",
-    "triggers": [
-      "chapter 11",
-      "chapter 7",
-      "going concern",
-      "material weakness",
-      "delisting"
-    ],
-    "quote": "...ipal operations have commenced, revenues are insignificant. History and Structure On February 10, 2014, the Company filed a voluntary petition for relief under Chapter 11 of Title 11 of the United States Bankruptcy Code in the United States Bankruptcy Court for the Southern District of Indiana (the \u201cBankruptcy Court \u201c). On February 14, 2014, the Company filed a motion in the Bankruptcy Court seeking to convert the Company\u2019s Chapter 11 C...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1324759/000149315226056617/form10-ka.htm",
-    "sha256_proof": "677bb3b19a5a4d62f84c1894ec7e1c23ef1c773759b381e4be4eae1564e53bd0"
-  },
-  {
-    "detected_utc": "2026-12-14T14:40:36.028668+00:00",
-    "score": 100,
-    "company": "BIOMOLECULAR LIFE HOLDINGS, INC.",
-    "ticker": "BIOM",
-    "exchange": "OTC",
-    "industry": "Pharmaceutical Preparations",
-    "form": "10-Q",
-    "file_date": "2026-12-14",
-    "accession": "0001493152-26-056607",
-    "triggers": [
-      "event of default",
-      "forbearance",
-      "going concern"
-    ],
-    "quote": "... note. On November 26, 2025, the Company issued a convertible promissory note to Nicosel, LLC for up to $ 50,000 . The note bears interest at 10 % (20% upon an event of default), matures on November 25, 2026 , and is convertible into shares of common stock at a 75 % discount to the average closing price of the Company\u2019s common stock during the 20 consecutive trading days prior to the date of conversion. As of December 31, 2025, $ 14,955...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1091326/000149315226056607/form10-q.htm",
-    "sha256_proof": "bfe322c08e2b9e7f4575245d7cc9d5738e7d978ed16a7a67ed4e4685e82032e1"
-  },
-  {
-    "detected_utc": "2026-12-14T12:35:28.116027+00:00",
-    "score": 100,
-    "company": "Townsquare Media, Inc.",
-    "ticker": "TSQ",
-    "exchange": "NYSE",
-    "industry": "Radio Broadcasting Stations",
-    "form": "8-K",
-    "file_date": "2026-12-14",
-    "accession": "0001437749-26-039548",
-    "triggers": [
-      "event of default",
-      "delisting"
-    ],
-    "quote": "...ontinued listing standards. The Notice does not affect the Company\u2019s business operations or its SEC reporting requirements, and does not result in a default or event of default under the Company\u2019s credit agreement or other material debt agreements. Item 7.01 \u2013 Regulation FD Disclosure On December 14, 2026, the Company issued a press release announcing its receipt of the Notice. A copy of the press release is furnished as Exhibit 99.1 to...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1499832/000143774926039548/tsqr20261213_8k.htm",
-    "sha256_proof": "0ced9861992a5da81d95eb7fb44646b4e31235577fdd180ab64f49fa42acd7ec"
   }
 ]
