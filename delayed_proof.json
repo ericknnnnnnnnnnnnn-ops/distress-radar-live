@@ -1,5 +1,103 @@
 [
   {
+    "detected_utc": "2026-12-17T17:07:47.709340+00:00",
+    "score": 100,
+    "company": "Optimum Communications, Inc.",
+    "ticker": "OPTU",
+    "exchange": "NYSE",
+    "industry": "Cable & Other Pay Television Services",
+    "form": "8-K",
+    "file_date": "2026-12-17",
+    "accession": "0001213900-26-130300",
+    "triggers": [
+      "chapter 11",
+      "event of default",
+      "going concern",
+      "waiver",
+      "material weakness",
+      "delisting"
+    ],
+    "quote": "...roup of holders of CSC Holdings\u2019 funded indebtedness (the \u201cAd Hoc Group\u201d). The RSA contemplates implementation of the Restructuring through a joint prepackaged chapter 11 plan of reorganization (the \u201cPlan\u201d) of Optimum, CSC Holdings and certain of Optimum\u2019s other direct and indirect subsidiaries identified as Debtors in the RSA (collectively, the \u201cDebtors\u201d), as well as settlements of the CSC Lender Litigation and the Antitrust Litigation...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea0315776-8k_optimum.htm",
+    "sha256_proof": "7495319d8c4736f0c4e2555bd9905fd5302daf4a9100782b8cce31b092f8b4ad"
+  },
+  {
+    "detected_utc": "2026-12-17T17:07:48.218073+00:00",
+    "score": 100,
+    "company": "House of Doge Inc.",
+    "ticker": "HODO",
+    "exchange": "OTC",
+    "industry": "Finance Services",
+    "form": "8-K",
+    "file_date": "2026-12-17",
+    "accession": "0001213900-26-130370",
+    "triggers": [
+      "event of default",
+      "forbearance",
+      "waiver"
+    ],
+    "quote": "...uarantors were further advised that failure to pay the next milestone payment of US$650,000.00 due to Lender on October 30, 2026 would constitute an additional event of default under the Note and Lender reserved each and every one of its rights under the Note and other Loan Documents, at law and in equity. Borrower and Guarantors acknowledged the Noticed Defaults by countersigning the October 15, 2026 Notice. Stradley Ronon Stevens & Yo...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1903595/000121390026130370/ea031568301ex99-1.htm",
+    "sha256_proof": "ba7469845ab2909473350dd490c588068cef33f4845949f87125bb28e586ef07"
+  },
+  {
+    "detected_utc": "2026-12-17T17:07:48.742931+00:00",
+    "score": 100,
+    "company": "McKinley Acquisition Corp",
+    "ticker": "MKLY",
+    "exchange": "Nasdaq",
+    "industry": "Services-Prepackaged Software",
+    "form": "8-K",
+    "file_date": "2026-12-17",
+    "accession": "0001213900-26-130284",
+    "triggers": [
+      "event of default",
+      "forbearance",
+      "waiver",
+      "acceleration"
+    ],
+    "quote": "...ate hereof and (b) twelve percent (12.00%) per annum thereafter; provided that , notwithstanding the foregoing, (i) during the occurrence and continuance of an Event of Default under Section 7(ii) or ( iii ) and (ii) during the occurrence and continuance of any other Event of Default, at the option of the Noteholder, all Obligations shall bear interest at a rate equal to five percent (5.00%) per annum in excess of the then applicable in...",
+    "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130284/ea031420901ex10-13.htm",
+    "sha256_proof": "6b46be268576a6d85e2820566ae19c66e887ad0d94af2357465af10328027f87"
+  },
+  {
+    "detected_utc": "2026-12-17T17:07:49.898183+00:00",
+    "score": 100,
+    "company": "NEUROONE MEDICAL TECHNOLOGIES Corp",
+    "ticker": "NMTC",
+    "exchange": "Nasdaq",
+    "industry": "Surgical & Medical Instruments & Apparatus",
+    "form": "10-K",
+    "file_date": "2026-12-17",
+    "accession": "0001213900-26-130265",
+    "triggers": [
+      "event of default",
+      "going concern",
+      "material weakness",
+      "delisting"
+    ],
+    "quote": "...t or a Change of Control, as each defined in the Debt Facility Agreement, or (iii) at the Lender\u2019s option, upon the occurrence and during the continuance of an event of default under the Debt Facility Agreement. On November 7, 2024, the Company terminated the Debt Facility Agreement, and no amounts were drawn under the Debt Facility Agreement. Total costs incurred under the debt facility financing was $0.4 million. Funding Requirements ...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1500198/000121390026130265/ea0314621-10k_neuroone.htm",
+    "sha256_proof": "66332ff157a27234de5bb0253fc08756569dc8a50effce554a13eda0c3223641"
+  },
+  {
+    "detected_utc": "2026-12-17T17:07:49.246493+00:00",
+    "score": 70,
+    "company": "Avere Therapeutics, Inc.",
+    "ticker": "AVRX",
+    "exchange": "Nasdaq",
+    "industry": "Pharmaceutical Preparations",
+    "form": "8-K",
+    "file_date": "2026-12-17",
+    "accession": "0001193125-26-500385",
+    "triggers": [
+      "going concern"
+    ],
+    "quote": "...od from June 16, 2025 (inception) to December 31, 2025 in conformity with U.S. generally accepted accounting principles. The Company\u2019s Ability to Continue as a Going Concern The accompanying financial statements have been prepared assuming that the Company will continue as a going concern. As discussed in Note 1 to the financial statements, the Company has incurred significant operating losses and negative cash flows from operations and...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1661059/000119312526500385/d190678dex995.htm",
+    "sha256_proof": "c79c5bdd8b0a8da866ce51b65b0359185ba55e2ddd09c81c637b952d58150cd6"
+  },
+  {
     "detected_utc": "2026-12-17T01:33:44.122210+00:00",
     "score": 100,
     "company": "ENERGY FUELS INC",
@@ -657,91 +755,5 @@
     "quote": "... estimates. Significant estimates in the accompanying financial statements include the valuation of intangible assets and the valuation of warrant liabilities. Going Concern The accompanying consolidated financial statements have been prepared on a going concern basis, which contemplates the realization of assets and the satisfaction of liabilities in the normal course of business. For the three months ended October 31, 2026 the Company...",
     "url": "https://www.sec.gov/Archives/edgar/data/1539680/000106299326006551/form10q.htm",
     "sha256_proof": "d46dd864ca983d182c58d073615ee8a5d928c02ac7b0ad87ae9eb1c6bfa34df7"
-  },
-  {
-    "detected_utc": "2026-12-15T18:55:38.041158+00:00",
-    "score": 60,
-    "company": "VITASPRING BIOMEDICAL CO. LTD.",
-    "ticker": "VSBC",
-    "exchange": "OTC",
-    "industry": "Services-Commercial Physical & Biological Research",
-    "form": "NT 10-Q",
-    "file_date": "2026-12-15",
-    "accession": "0001640334-26-001920",
-    "triggers": [
-      "material weakness",
-      "unreasonable effort"
-    ],
-    "quote": "...rior periods, in the financial statements to be included in the report. In addition, the Company has limited accounting personnel and has previously reported a material weakness in its internal control over financial reporting relating to inadequate segregation of duties and the absence of sufficient accounting personnel with experience in United States generally accepted accounting principles and Commission reporting requirements. Thos...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1697884/000164033426001920/vsbt10-qnt.htm",
-    "sha256_proof": "dd75088ba154953ac8a0d9b06b0053d5ec7d80af36a134555490943c58824f99"
-  },
-  {
-    "detected_utc": "2026-12-15T22:54:27.680674+00:00",
-    "score": 55,
-    "company": "JELD-WEN Holding, Inc.",
-    "ticker": "JELD",
-    "exchange": "NYSE",
-    "industry": "Millwood, Veneer, Plywood, & Structural Wood Members",
-    "form": "8-K",
-    "file_date": "2026-12-15",
-    "accession": "0001674335-26-000149",
-    "triggers": [
-      "delisting"
-    ],
-    "quote": "...ition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610 Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On December 11, 2026, JELD-WEN Holding, Inc. (the \u201cCompany\u201d) received notice (the \u201cDelisting Notice\u201d) from the New York Stock Exchange (the \u201cNYSE\u201d) that the average per share closing price ...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1674335/000167433526000149/jeld-20261211.htm",
-    "sha256_proof": "9a6908367688263f4f9b5c81b2bf9c5879e718be5a012ca1014bec599388f274"
-  },
-  {
-    "detected_utc": "2026-12-15T22:54:35.498439+00:00",
-    "score": 55,
-    "company": "Aether Holdings, Inc.",
-    "ticker": "ATHR",
-    "exchange": "Nasdaq",
-    "industry": "Services-Prepackaged Software",
-    "form": "10-K",
-    "file_date": "2026-12-15",
-    "accession": "0001493152-26-056873",
-    "triggers": [
-      "going concern"
-    ],
-    "quote": "...), of our report dated December 15, 2026, (which includes an explanatory paragraph relating to Aether Holdings, Inc. and subsidiaries\u2019 ability to continue as a going concern) relating to the consolidated financial statements and schedules of Aether Holdings, Inc. and its subsidiaries (the \u201cCompany\u201d) appearing in this Annual Report on Form 10-K for the year ended September 30, 2026. /s/ KNAV CPA LLP KNAV CPA LLP Atlanta, Georgia December...",
-    "url": "https://www.sec.gov/Archives/edgar/data/2026353/000149315226056873/ex23-1.htm",
-    "sha256_proof": "75a7ef0b442882c957d14bef4416e0aae6d9048f6b1e74044e86a4782095d7dc"
-  },
-  {
-    "detected_utc": "2026-12-15T21:33:11.728338+00:00",
-    "score": 55,
-    "company": "BriaCell Therapeutics Corp.",
-    "ticker": "BCTX",
-    "exchange": "Nasdaq",
-    "industry": "Pharmaceutical Preparations",
-    "form": "10-Q",
-    "file_date": "2026-12-15",
-    "accession": "0001493152-26-056857",
-    "triggers": [
-      "going concern"
-    ],
-    "quote": "...nsed Consolidated Financial Statements (Unaudited, expressed in US Dollars, except share and per share data and unless otherwise indicated) NOTE 1: GENERAL AND GOING CONCERN a. BriaCell Therapeutics Corp. (\u201cBriaCell\u201d or the \u201cCompany\u201d) was incorporated under the Business Corporations Act (British Columbia) on July 26, 2006 and is listed on the Toronto Stock Exchange (\u201cTSX\u201d) under the symbol \u201cBCT\u201d. The Company also trades on the Nasdaq Ca...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1610820/000149315226056857/form10-q.htm",
-    "sha256_proof": "743d85590e2cc1e628deeb71fe4370755b358417f8755ca937ece158f9d87c68"
-  },
-  {
-    "detected_utc": "2026-12-15T12:24:19.548168+00:00",
-    "score": 55,
-    "company": "Talawar Tx Inc.",
-    "ticker": "TLWR",
-    "exchange": "Nasdaq",
-    "industry": "Biological Products, (No Diagnostic Substances)",
-    "form": "10-Q",
-    "file_date": "2026-12-15",
-    "accession": "0001193125-26-496310",
-    "triggers": [
-      "going concern"
-    ],
-    "quote": "... planned operations, which may have a material adverse effect on the Company\u2019s business, financial condition, results of operations and ability to operate as a going concern. On December 8, 2026, the Company completed the Business Combination and the PIPE Financing and received net proceeds of approximatel y $ 260.0 million, after giving effect to redemptions by JATT shareholders and the payment of transaction costs and expenses (see No...",
-    "url": "https://www.sec.gov/Archives/edgar/data/2140859/000119312526496310/tlwr-20260930.htm",
-    "sha256_proof": "ac9e0a03caa798066332991d212230eaa5ecbe9feab2deed22751119a8a177da"
   }
 ]
