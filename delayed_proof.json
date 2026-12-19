@@ -1,5 +1,23 @@
 [
   {
+    "detected_utc": "2026-12-17T21:14:43.787473+00:00",
+    "score": 100,
+    "company": "ESCO TECHNOLOGIES INC",
+    "ticker": "ESE",
+    "exchange": "NYSE",
+    "industry": "Communications Equipment, NEC",
+    "form": "8-K/A",
+    "file_date": "2026-12-17",
+    "accession": "0001104659-26-138449",
+    "triggers": [
+      "event of default",
+      "going concern"
+    ],
+    "quote": "... on 26 September 2027, which falls within the going concern assessment period. It is not repayable on demand, but the holder may require repayment following an event of default. The Directors have received assurances from ESCO UK Global Holdings Ltd that it has no intention to recall the loan, which was put in place in the short term in order to repay the Group's revolving credit facility and a more permanent arrangement will be put in ...",
+    "url": "https://www.sec.gov/Archives/edgar/data/866706/000110465926138449/tm2631584d1_ex99-2.htm",
+    "sha256_proof": "5240903cbaf5176ec348ee4336e196a9e8e3249470e211dbffe181483b202ee5"
+  },
+  {
     "detected_utc": "2026-12-17T17:07:47.709340+00:00",
     "score": 100,
     "company": "Optimum Communications, Inc.",
@@ -737,23 +755,5 @@
     "quote": "...ancing activities, which came from proceeds from related party loans of $23,173, offset by $6,131 in repayments to related parties. Our auditors have issued a \u201cgoing concern\u201d opinion, meaning that there is substantial doubt we can continue as an on-going business for the next twelve months unless we obtain additional capital. Our only sources for cash during the period were selling our services and loans from our director. Critical Acco...",
     "url": "https://www.sec.gov/Archives/edgar/data/1555017/000155501726000019/skyi-20260831_10k.htm",
     "sha256_proof": "a41f386569ce636d6378d76e692d1c05660f286c531ca3e0c8a7e0647b9be33e"
-  },
-  {
-    "detected_utc": "2026-12-15T21:33:08.228845+00:00",
-    "score": 60,
-    "company": "HAMMER TECHNOLOGY HOLDINGS CORP.",
-    "ticker": "HMMR",
-    "exchange": "OTC",
-    "industry": "Communications Services, NEC",
-    "form": "10-Q",
-    "file_date": "2026-12-15",
-    "accession": "0001062993-26-006551",
-    "triggers": [
-      "going concern",
-      "material weakness"
-    ],
-    "quote": "... estimates. Significant estimates in the accompanying financial statements include the valuation of intangible assets and the valuation of warrant liabilities. Going Concern The accompanying consolidated financial statements have been prepared on a going concern basis, which contemplates the realization of assets and the satisfaction of liabilities in the normal course of business. For the three months ended October 31, 2026 the Company...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1539680/000106299326006551/form10q.htm",
-    "sha256_proof": "d46dd864ca983d182c58d073615ee8a5d928c02ac7b0ad87ae9eb1c6bfa34df7"
   }
 ]
