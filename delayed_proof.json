@@ -1,5 +1,117 @@
 [
   {
+    "detected_utc": "2026-12-22T17:52:28.946174+00:00",
+    "score": 100,
+    "company": "HAIN CELESTIAL GROUP INC",
+    "ticker": "HAIN",
+    "exchange": "Nasdaq",
+    "industry": "Food and Kindred Products",
+    "form": "8-K",
+    "file_date": "2026-12-22",
+    "accession": "0001193125-26-506169",
+    "triggers": [
+      "event of default",
+      "forbearance",
+      "waiver",
+      "acceleration"
+    ],
+    "quote": "...he Credit Agreement or make any repayments pursuant to Section 2.07 of the Credit Agreement, and (iii) Section 7.11 (collectively, together with any Default or Event of Default arising from or as a result thereof (including Section 8.01(e)(ii) (and including any payments with respect to Secured Ancillary Agreements (subject to Section 5.13)) and 8.01(g) of the Credit Agreement), the \u201c Specified Payment Defaults \u201d); and [Hain] Forbearanc...",
+    "url": "https://www.sec.gov/Archives/edgar/data/910406/000119312526506169/hain-ex10_1.htm",
+    "sha256_proof": "6229559e6549ba2d6acfbbbbbd2f1d00dc72ad063c0cedc7dca158ee44c6ffc1"
+  },
+  {
+    "detected_utc": "2026-12-22T17:52:30.403858+00:00",
+    "score": 100,
+    "company": "Stepstone Private Credit Fund LLC",
+    "ticker": "UNLISTED",
+    "exchange": "OTC/Private",
+    "industry": "",
+    "form": "8-K",
+    "file_date": "2026-12-22",
+    "accession": "0001193125-26-506223",
+    "triggers": [
+      "event of default",
+      "forbearance",
+      "waiver",
+      "acceleration"
+    ],
+    "quote": "...e applicable Permitted Non-USD Currency Account. \u201c Designated Email Notification Address \u201d means scred.notices@stepstonegroup.com, provided that, so long as no Event of Default shall have occurred and be continuing and no Market Value Event shall have occurred, the Borrowers may, upon at least five (5) Business Days\u2019 written notice to the Administrative Agent, the Collateral Administrator and the Collateral Agent, designate any other em...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1950803/000119312526506223/d129704dex101.htm",
+    "sha256_proof": "384a23a5c1c0667882a6c1048ed9bf13e74092eaba39d931b4b25e5fcd3a3b77"
+  },
+  {
+    "detected_utc": "2026-12-22T17:52:33.216327+00:00",
+    "score": 100,
+    "company": "FMC CORP",
+    "ticker": "FMC",
+    "exchange": "NYSE",
+    "industry": "Chemicals & Allied Products",
+    "form": "8-K",
+    "file_date": "2026-12-22",
+    "accession": "0001193125-26-506222",
+    "triggers": [
+      "chapter 11",
+      "event of default",
+      "going concern",
+      "waiver",
+      "acceleration"
+    ],
+    "quote": "...ations or any part of them from any Euro Borrower or other action to enforce the same; (c) any Guarantied Parties\u2019 election, in any proceeding instituted under chapter 11 of the Bankruptcy Code, of the application of Section 1111(b)(2) of the Bankruptcy Code; (d) any borrowing or grant of a Lien by any Euro Borrower, as debtor-in-possession, or extension of credit, under Section 364 of the Bankruptcy Code; (e) the disallowance, under Se...",
+    "url": "https://www.sec.gov/Archives/edgar/data/37785/000119312526506222/d112021dex101.htm",
+    "sha256_proof": "49bc767804814eef56e8aedbe672ade167103e2e606a943c799cd5278e314f54"
+  },
+  {
+    "detected_utc": "2026-12-22T17:52:29.580266+00:00",
+    "score": 55,
+    "company": "INTERNATIONAL PAPER CO /NEW/",
+    "ticker": "IP",
+    "exchange": "NYSE",
+    "industry": "Paper Mills",
+    "form": "8-K",
+    "file_date": "2026-12-22",
+    "accession": "0001628280-26-080768",
+    "triggers": [
+      "delisting"
+    ],
+    "quote": "...EX-99.1 2 exhibit991-8xklsedelisting.htm EX-99.1 Document Exhibit 99.1 22 December 2026 International Paper Announces the Completion of Delisting from the London Stock Exchange Further to the announcement made on 23 November 2026, International Paper Company (NYSE: IP) (\u201c International Paper \u201d or the \u201c Com...",
+    "url": "https://www.sec.gov/Archives/edgar/data/51434/000162828026080768/exhibit991-8xklsedelisting.htm",
+    "sha256_proof": "1aecfb85007aa055ca833bd415a61c39c0942cc92e0c678c1654929a2d510185"
+  },
+  {
+    "detected_utc": "2026-12-22T17:52:33.640793+00:00",
+    "score": 55,
+    "company": "COLLECTIVE ACQUISITION CORP.",
+    "ticker": "CCAQ",
+    "exchange": "Nasdaq",
+    "industry": "Blank Checks",
+    "form": "8-K",
+    "file_date": "2026-12-22",
+    "accession": "0001213900-26-131716",
+    "triggers": [
+      "delisting"
+    ],
+    "quote": "...ition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610 Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On December 18, 2026, Collective Acquisition Corp., a Cayman Islands exempted company (the \u201c Company \u201d) received a written notice (the \u201c Notice \u201d) from the Listing Qualifications Department...",
+    "url": "https://www.sec.gov/Archives/edgar/data/2041047/000121390026131716/ea0316252-8k_collective.htm",
+    "sha256_proof": "b87d3b290f684ed93f6a7ca4ab56bbbbd9b178a20ae3a3dc388e039871938f68"
+  },
+  {
+    "detected_utc": "2026-12-22T17:52:36.999953+00:00",
+    "score": 40,
+    "company": "Atmos Energy Kansas Securitization I, LLC",
+    "ticker": "UNLISTED",
+    "exchange": "OTC/Private",
+    "industry": "Asset-Backed Securities",
+    "form": "10-K",
+    "file_date": "2026-12-22",
+    "accession": "0001967097-26-000007",
+    "triggers": [
+      "forbearance"
+    ],
+    "quote": "...personnel in accordance with the transaction agreements and related pool asset documents. Applicable 1122(d)(4)(vii) Loss mitigation or recovery actions (e.g., forbearance plans, modifications and deeds in lieu of foreclosure, foreclosures and repossessions, as applicable) are initiated, conducted and concluded in accordance with the timeframes or other requirements established by the transaction agreements. Applicable 1122(d)(4)(viii) ...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1967097/000196709726000007/aek20260930ex-331xatoasses.htm",
+    "sha256_proof": "65f3723e321cfdf3077a39b62ad005f04e605b3c6f0629fac34078d543634926"
+  },
+  {
     "detected_utc": "2026-12-22T02:09:49.710053+00:00",
     "score": 100,
     "company": "UNIFI INC",
@@ -637,124 +749,5 @@
     "quote": "... applicable federal securities laws, we are required to evaluate and determine the effectiveness of our internal control structure and procedures. If we have a material weakness in our internal controls, our results of operations or financial condition may be materially adversely affected, or our stock price may decline. Risks Related to Ownership of Our Common Stock Failure to remediate and then maintain our internal control over our f...",
     "url": "https://www.sec.gov/Archives/edgar/data/356037/000110465926139238/cspi-20260930x10k.htm",
     "sha256_proof": "b5fd3e74713d8d88f19ad0f51c921bec0a4259049ea8ad1357c75364818120d7"
-  },
-  {
-    "detected_utc": "2026-12-21T20:06:13.043454+00:00",
-    "score": 100,
-    "company": "Playboy, Inc.",
-    "ticker": "PLBY",
-    "exchange": "Nasdaq",
-    "industry": "Retail-Miscellaneous Retail",
-    "form": "8-K",
-    "file_date": "2026-12-18",
-    "accession": "0001628280-26-080488",
-    "triggers": [
-      "event of default",
-      "going concern",
-      "waiver",
-      "acceleration"
-    ],
-    "quote": "...de as of a specified date, then such representation or warranty shall be required to be true and correct only as of such specified date); and (b) no Default or Event of Default has occurred and is continuing. 3 Section 6. Counterparts . This Agreement may be executed in counterparts (and by different parties hereto on different counterparts) (including by facsimile or other electronic transmission (i.e., a \u201cpdf\u201d or \u201ctif\u201d)), each of whic...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1803914/000162828026080488/ex101playboyarcreditagreem.htm",
-    "sha256_proof": "b4981b4e6bb839523e9b0b5a5657d9d1f25ed53a98816eb555bb31e104986c5b"
-  },
-  {
-    "detected_utc": "2026-12-21T20:06:13.929206+00:00",
-    "score": 100,
-    "company": "SARATOGA INVESTMENT CORP.",
-    "ticker": "SAR",
-    "exchange": "NYSE",
-    "industry": "",
-    "form": "8-K",
-    "file_date": "2026-12-18",
-    "accession": "0001213900-26-130962",
-    "triggers": [
-      "event of default",
-      "forbearance",
-      "going concern",
-      "waiver",
-      "acceleration"
-    ],
-    "quote": "...ignature hereto shall be deemed to be its certification thereof); 2 (i) immediately before and immediately after giving effect to this Amendment, no Default or Event of Default shall have occurred and be continuing or result therefrom ; (j) the Borrower shall (i) have completed, in form and substance satisfactory to Agent, and in accordance with Section 10.03 of the Credit Agreement, the substitution of the Collateral Loans identified a...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1377936/000121390026130962/ea031586401ex10-1.htm",
-    "sha256_proof": "68afd4e42e055c7e551b14604cc8ce5e74a13af20125c885315bc92dbb1e15fb"
-  },
-  {
-    "detected_utc": "2026-12-21T20:06:25.762074+00:00",
-    "score": 100,
-    "company": "Forward Industries, Inc.",
-    "ticker": "FWDI",
-    "exchange": "Nasdaq",
-    "industry": "Finance Services",
-    "form": "10-K",
-    "file_date": "2026-12-18",
-    "accession": "0001683168-26-009669",
-    "triggers": [
-      "event of default",
-      "going concern",
-      "waiver",
-      "acceleration"
-    ],
-    "quote": "...ervice its debt. Under the Loan Agreement, failure to repay borrowed amounts, make interest payments, pay fees, or provide additional collateral constitutes an event of default. Upon default, Galaxy may accelerate all amounts due, terminate the agreement, and liquidate, convert, or otherwise realize upon the pledged SOL without notice. Galaxy also has partial liquidation rights to restore the loan-to-value ratio if the Company fails to ...",
-    "url": "https://www.sec.gov/Archives/edgar/data/38264/000168316826009669/forward_i10k-093026.htm",
-    "sha256_proof": "a73ebe0c073e0e43bdcd89a1c5b4b603ce2f773d75a63728472bbc5229d20396"
-  },
-  {
-    "detected_utc": "2026-12-19T00:10:13.835788+00:00",
-    "score": 100,
-    "company": "INNOVATE Corp.",
-    "ticker": "VATE",
-    "exchange": "NYSE",
-    "industry": "Fabricated Structural Metal Products",
-    "form": "8-K",
-    "file_date": "2026-12-18",
-    "accession": "0001006837-26-000147",
-    "triggers": [
-      "event of default",
-      "forbearance",
-      "acceleration"
-    ],
-    "quote": "...the required redemption payment of $61.0 million, consisting of $58.9 million in principal and $2.1 million in accrued and unpaid interest. This constitutes an event of default under the Convertible Notes Indenture, without any grace period for nonpayment of principal, and resulted in a cross-default under the SSN Indenture (together, the \u201cRedemption Defaults\u201d). As of December 18, 2026, $75.9 million aggregate principal amount of Senior...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1006837/000100683726000147/hchc-20261218.htm",
-    "sha256_proof": "c1a85e282775c684403b2336cb663de751535b30ca0d8e0d2d908e3eea388c37"
-  },
-  {
-    "detected_utc": "2026-12-19T00:10:14.707647+00:00",
-    "score": 100,
-    "company": "KUSTOM ENTERTAINMENT, INC.",
-    "ticker": "KUST",
-    "exchange": "Nasdaq",
-    "industry": "Services-Miscellaneous Amusement & Recreation",
-    "form": "8-K",
-    "file_date": "2026-12-18",
-    "accession": "0001493152-26-057459",
-    "triggers": [
-      "event of default",
-      "forbearance",
-      "waiver",
-      "acceleration"
-    ],
-    "quote": "...ment received under the Cycurion Note, up to the outstanding amount due under this Note. Upon payment in full of all amounts due under this Note, so long as no Event of Default has occurred and is continuing, the Borrower\u2019s obligations hereunder shall be satisfied in full, and this Note shall be of no further force and effect. Section 3. Event of Default . (a) In the event that any one of the following events shall occur (whatever the r...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1342958/000149315226057459/ex10-1.htm",
-    "sha256_proof": "d4cced624e718a14c85a931883598a167052fd955ac957bc2c42b739effc90a8"
-  },
-  {
-    "detected_utc": "2026-12-19T00:10:16.159206+00:00",
-    "score": 100,
-    "company": "Certiplex Corp",
-    "ticker": "CPLX",
-    "exchange": "OTC",
-    "industry": "Services-Motion Picture & Video Tape Production",
-    "form": "10-Q",
-    "file_date": "2026-12-18",
-    "accession": "0001079973-26-001636",
-    "triggers": [
-      "event of default",
-      "going concern",
-      "material weakness"
-    ],
-    "quote": "...ares for resale while the note is outstanding, it must include the conversion shares to the extent legally permitted. The holder may accelerate payment upon an event of default. Schedule of notes payable September 30, 2026 December 31, 2025 Current portion $ 30,000 $ \u2014 Long-term portion $ 49,700 $ 49,700 Total notes payable $ 79,700 $ 49,700 Note 8 - Income Taxes The Company measures deferred tax assets and liabilities for tax loss carr...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1755347/000107997326001636/ceti_10q-093026.htm",
-    "sha256_proof": "501dd4cb16c98a7ee850843ee60379254c7fdedaf7037c37a703a0849b94da80"
   }
 ]
