@@ -1,5 +1,94 @@
 [
   {
+    "detected_utc": "2026-12-23T17:46:26.511078+00:00",
+    "score": 100,
+    "company": "Polomar Health Services, Inc.",
+    "ticker": "PMHS",
+    "exchange": "OTC",
+    "industry": "Pharmaceutical Preparations",
+    "form": "10-Q/A",
+    "file_date": "2026-12-23",
+    "accession": "0001493152-26-058035",
+    "triggers": [
+      "forbearance",
+      "going concern",
+      "material weakness"
+    ],
+    "quote": "...esolve issues regarding product manufacturing, testing delays, marketing challenges and delays associated with ongoing clinical trials. The Company granted FHH forbearance on the $ 200,000 payment that was due to the Company on January 9, 2026, while the parties attempted to resolve their respective concerns regarding the inhaled sildenafil. On April 23, 2026, the Company received a letter from counsel representing FHH alleging, inter a...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1265521/000149315226058035/form10-qa.htm",
+    "sha256_proof": "785c7f596901e63e90aed24148011c8ae6762f574b848c5d7e48ca1a922fb55f"
+  },
+  {
+    "detected_utc": "2026-12-23T17:46:27.088773+00:00",
+    "score": 100,
+    "company": "RHINO BITCOIN INC.",
+    "ticker": "RHNO",
+    "exchange": "OTC",
+    "industry": "Construction - Special Trade Contractors",
+    "form": "10-Q",
+    "file_date": "2026-12-23",
+    "accession": "0001493152-26-057950",
+    "triggers": [
+      "event of default",
+      "going concern",
+      "material weakness"
+    ],
+    "quote": "...n was secured by a security interest in and to, a lien upon all of the Company\u2019s right, title and interest to the Company\u2019s Bitcoin. Upon the occurrence of any Event of Default and at any time thereafter, the Holder would have the right to exercise all the remedies conferred thereunder, and all rights and remedies of a secured party under the Uniform Commercial Code. At inception the Company recorded a debt discount of $ 221,075 for the...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1785493/000149315226057950/form10-q.htm",
+    "sha256_proof": "e59de6ae8ac2249582befbb2ce2bf796f920fe0fa3d26885f0dd7f92d523d0fe"
+  },
+  {
+    "detected_utc": "2026-12-23T17:46:24.671394+00:00",
+    "score": 70,
+    "company": "CLEARONE INC",
+    "ticker": "CLRO",
+    "exchange": "Nasdaq",
+    "industry": "Telephone & Telegraph Apparatus",
+    "form": "8-K",
+    "file_date": "2026-12-23",
+    "accession": "0001753926-26-002494",
+    "triggers": [
+      "going concern"
+    ],
+    "quote": "...to closing are not satisfied or waived. They also include ClearOne\u2019s limited continuing operations and the substantial doubt about its ability to continue as a going concern, the risks of developing and obtaining regulatory approval for medical devices, including that the FDA may require clinical studies that are more extensive, costly or time-consuming than expected and that results of early feasibility studies may not be replicated in...",
+    "url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002494/ex991_1.htm",
+    "sha256_proof": "d30694f3d126cefb78dcd5abc3eb1f939494fc921b4f24576876224939e94f5e"
+  },
+  {
+    "detected_utc": "2026-12-23T17:46:25.539522+00:00",
+    "score": 70,
+    "company": "New ERA Energy & Digital, Inc.",
+    "ticker": "NUAI",
+    "exchange": "Nasdaq",
+    "industry": "Crude Petroleum & Natural Gas",
+    "form": "8-K",
+    "file_date": "2026-12-23",
+    "accession": "0001193125-26-507404",
+    "triggers": [
+      "going concern"
+    ],
+    "quote": "...ions regarding the anticipated timeline of our cash, cash equivalents and short-term investments, future financial performance and our ability to continue as a going concern; material negative changes in the creditworthiness and the ability of our tenants to meet their contractual obligations; increases and volatility in interest rates; increased power, labor, equipment procurement, shipping, refurbishment or construction costs; a failu...",
+    "url": "https://www.sec.gov/Archives/edgar/data/2028336/000119312526507404/nuai-ex99_1.htm",
+    "sha256_proof": "53c13029a947d33e9820d4ec6ea84ced72450e4f183477b20b1cecfa89071b0e"
+  },
+  {
+    "detected_utc": "2026-12-23T17:46:25.096095+00:00",
+    "score": 55,
+    "company": "Oxford Square Capital Corp.",
+    "ticker": "OXSQ",
+    "exchange": "Nasdaq",
+    "industry": "",
+    "form": "8-K",
+    "file_date": "2026-12-23",
+    "accession": "0001213900-26-132127",
+    "triggers": [
+      "delisting"
+    ],
+    "quote": "...ition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610 Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On December 17, 2026, Oxford Square Capital Corp. (the \u201cCompany\u201d) received a written notice from the staff (the \u201cStaff\u201d) of the Listing Qualifications Department of The Nasdaq Stock Market ...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1259429/000121390026132127/ea0316163-01_8k.htm",
+    "sha256_proof": "e8eb5b50ef515da5cc297b89d4f03cabe1440a7314d85cb54183c4d63a5c93e9"
+  },
+  {
     "detected_utc": "2026-12-22T22:49:34.363383+00:00",
     "score": 100,
     "company": "TXNM ENERGY INC",
@@ -673,92 +762,5 @@
     "quote": "...omissory note has a due date of June 14, 2025, and bears interest at the rate of 10% per year that is convertible into shares of common stock at $0.028. In the event of default as defined in the note, the outstanding balance of the note will increase to 140% of the balance immediately prior to the occurrence of the event of default. There are additional terms and conditions contained in the note that could result in the Company being re...",
     "url": "https://www.sec.gov/Archives/edgar/data/1703625/000119983526000443/napc_10q.htm",
     "sha256_proof": "4acabd80502024621b955430864508469f1c882f0f96d6015eee6832e0b2b05f"
-  },
-  {
-    "detected_utc": "2026-12-22T02:10:07.309962+00:00",
-    "score": 80,
-    "company": "DRC Medicine Inc.",
-    "ticker": "UNLISTED",
-    "exchange": "OTC/Private",
-    "industry": "Biological Products, (No Diagnostic Substances)",
-    "form": "10-Q",
-    "file_date": "2026-12-21",
-    "accession": "0001213900-26-131434",
-    "triggers": [
-      "event of default",
-      "going concern"
-    ],
-    "quote": "... DRCM-1) with a principal amount of $1,212,121, which was executed on September 2, 2026 and will be issued at closing. The note bears no interest (18% after an event of default), matures 12 months after closing and carries a premium of 7% of any principal repaid. It is convertible at Meteora\u2019s option at the lower of (i) a fixed price equal to the average daily volume-weighted average price for the five trading days before the initial re...",
-    "url": "https://www.sec.gov/Archives/edgar/data/2086412/000121390026131434/ea0316122-10q_drcmedicine.htm",
-    "sha256_proof": "87e8dd0cdb137509697ef58713dcaac5fa792c3458411dfe7b41eef2c50fd5b2"
-  },
-  {
-    "detected_utc": "2026-12-21T20:06:22.786878+00:00",
-    "score": 80,
-    "company": "OneMeta Inc.",
-    "ticker": "ONEI",
-    "exchange": "OTC",
-    "industry": "Services-Computer Processing & Data Preparation",
-    "form": "10-Q",
-    "file_date": "2026-12-21",
-    "accession": "0001493152-26-057575",
-    "triggers": [
-      "event of default",
-      "going concern"
-    ],
-    "quote": "...,366 . Any amount of principal or interest which is not paid when due shall bear interest at the rate of 22 % per annum from the due date. Additionally, in the event of default, the holder may convert all or any part of the outstanding and unpaid amount of this note into shares of Company\u2019s common stock with a discount rate of 35% on the lowest trading price of the common stock during the ten trading days prior to the conversion date. D...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1388295/000149315226057575/form10-q.htm",
-    "sha256_proof": "fcd62399217c44087121acaf347e05149c2c6efb59881255d3458f660f4dab83"
-  },
-  {
-    "detected_utc": "2026-12-22T02:09:51.235449+00:00",
-    "score": 70,
-    "company": "Alzamend Neuro, Inc.",
-    "ticker": "ALZN",
-    "exchange": "Nasdaq",
-    "industry": "Pharmaceutical Preparations",
-    "form": "8-K",
-    "file_date": "2026-12-21",
-    "accession": "0001214659-26-015680",
-    "triggers": [
-      "going concern"
-    ],
-    "quote": "... does not agree with the Company\u2019s proposed development plan or requires additional studies; delays in FDA interactions; the Company\u2019s ability to continue as a going concern and to obtain sufficient funding, including to conduct a Phase III trial; and the risks of clinical development generally. Forward-looking statements speak only as of the date they are made, and Alzamend undertakes no obligation to update any of them publicly in lig...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1677077/000121465926015680/ex99_1.htm",
-    "sha256_proof": "2b597ea5a484a0255ca3be11109b2e2477224e9ed97f8cc5c219469fb8b51c40"
-  },
-  {
-    "detected_utc": "2026-12-22T02:09:52.709576+00:00",
-    "score": 70,
-    "company": "R F INDUSTRIES LTD",
-    "ticker": "RFIL",
-    "exchange": "Nasdaq",
-    "industry": "Electronic Connectors",
-    "form": "8-K",
-    "file_date": "2026-12-21",
-    "accession": "0001437749-26-040448",
-    "triggers": [
-      "going concern"
-    ],
-    "quote": "...he market demand for our products, which market demand is dependent in large part on the state of the telecommunications industry; our ability to continue as a going concern; our ability to remain in compliance with our existing capital loan terms and financial covenants; our ability to raise additional capital on acceptable terms, or at all; whether plans to develop 5G networks accelerate as expected, as well as our ability to meet any...",
-    "url": "https://www.sec.gov/Archives/edgar/data/740664/000143774926040448/ex_1060179.htm",
-    "sha256_proof": "2893fff06dafca339b02e3944f90619d630f15b06aea70a19f32a5c32a7eb427"
-  },
-  {
-    "detected_utc": "2026-12-21T20:06:15.916640+00:00",
-    "score": 70,
-    "company": "XTI Aerospace, Inc.",
-    "ticker": "XTIA",
-    "exchange": "Nasdaq",
-    "industry": "Services-Computer Programming Services",
-    "form": "8-K",
-    "file_date": "2026-12-21",
-    "accession": "0001213900-26-131096",
-    "triggers": [
-      "going concern"
-    ],
-    "quote": "...d cause actual results to differ materially from those expressed or implied. Such risks include, but are not limited to, the Company\u2019s ability to continue as a going concern, the Company\u2019s ability to maintain the listing of its common stock on Nasdaq, the impact of Section 232 tariffs and other trade measures; pending regulatory inquiries and proceedings relating to the Company and its subsidiaries; potential conflicts of interest arisi...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1529113/000121390026131096/ea031607301ex99-1.htm",
-    "sha256_proof": "153dcdc9e12ac345266fb300b8f34560629733593ca5fab598d8abf857cee0b9"
   }
 ]
