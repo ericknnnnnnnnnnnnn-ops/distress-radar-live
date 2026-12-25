@@ -1,5 +1,62 @@
 [
   {
+    "detected_utc": "2026-12-23T22:40:04.325741+00:00",
+    "score": 100,
+    "company": "Ocean Power Technologies, Inc.",
+    "ticker": "OPTT",
+    "exchange": "NYSE",
+    "industry": "Electric Services",
+    "form": "10-Q",
+    "file_date": "2026-12-23",
+    "accession": "0001493152-26-058232",
+    "triggers": [
+      "event of default",
+      "going concern",
+      "waiver"
+    ],
+    "quote": "...s. However, in November 2026, the Company failed to make a required sweep payment of approximately $ 0.8 million under the Series D notes, which constituted an event of default that has not been waived. The Company also did not make the interest payment of approximately $ 28,000 due on November 2, 2026, which constituted an additional event of default that has not been waived. Both events of default occurred after the end of the quarter...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226058232/form10-q.htm",
+    "sha256_proof": "f4e783f0f47897ce9622936b4af0dc39732e747e30374bb60a2674a267ff6268"
+  },
+  {
+    "detected_utc": "2026-12-23T22:40:05.507643+00:00",
+    "score": 100,
+    "company": "MOBIX LABS, INC",
+    "ticker": "MOBX",
+    "exchange": "Nasdaq",
+    "industry": "Semiconductors & Related Devices",
+    "form": "10-K",
+    "file_date": "2026-12-23",
+    "accession": "0001493152-26-058204",
+    "triggers": [
+      "event of default",
+      "forbearance",
+      "waiver"
+    ],
+    "quote": "... Note for the Deferral Period. The Deferral Period shall end automatically, without notice, on the earliest of (i) January 31, 2027, (ii) the occurrence of any Event of Default, and (iii) any Reinstatement Event, and shall not be extended by any further extension of the Maturity Date or other amendment unless expressly provided in a written instrument signed by the Holder that references this Section 3. If any Obligations remain outstan...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1855467/000149315226058204/ex4-28.htm",
+    "sha256_proof": "bff0c7f5c87026b83de0b436936175d72b90680dd474dbdabd87a9c5c62c6cc4"
+  },
+  {
+    "detected_utc": "2026-12-23T22:40:11.728102+00:00",
+    "score": 100,
+    "company": "CITIUS ONCOLOGY, INC.",
+    "ticker": "CTOR",
+    "exchange": "Nasdaq",
+    "industry": "Pharmaceutical Preparations",
+    "form": "10-K",
+    "file_date": "2026-12-23",
+    "accession": "0001213900-26-132572",
+    "triggers": [
+      "event of default",
+      "going concern",
+      "delisting"
+    ],
+    "quote": "...perty, contains restrictive covenants and conditions additional borrowings on achieving specified milestones. The lenders could foreclose on our assets upon an event of default, and conversion of loan principal into common stock and exercise of the Lender Warrants could result in significant dilution to our stockholders. \u25cf We have a history of net losses and expect to incur losses for the foreseeable future. We may never generate signif...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1851484/000121390026132572/ea0316062-10k_citius.htm",
+    "sha256_proof": "065bbc824348a56220195092b06607f011d9187fbf87dcaf2a523bc3755b2172"
+  },
+  {
     "detected_utc": "2026-12-23T17:46:26.511078+00:00",
     "score": 100,
     "company": "Polomar Health Services, Inc.",
@@ -38,6 +95,24 @@
     "sha256_proof": "e59de6ae8ac2249582befbb2ce2bf796f920fe0fa3d26885f0dd7f92d523d0fe"
   },
   {
+    "detected_utc": "2026-12-23T22:40:10.919354+00:00",
+    "score": 80,
+    "company": "AIAI Holdings Corp",
+    "ticker": "AIAI",
+    "exchange": "Nasdaq",
+    "industry": "Services-Computer Processing & Data Preparation",
+    "form": "10-Q",
+    "file_date": "2026-12-23",
+    "accession": "0001493152-26-058213",
+    "triggers": [
+      "going concern",
+      "material weakness"
+    ],
+    "quote": "... \u25cf changes to our relationships with key customers; \u25cf our level of debt and other financial obligations; \u25cf substantial doubt about our ability to continue as a going concern, including our ability to access capital markets and additional financing, obtain additional bonding for CCCI, continue to rely on financing from our Founder, and realize the benefits of our agreements with M42, in light of the decline in the price of our Class A co...",
+    "url": "https://www.sec.gov/Archives/edgar/data/2096362/000149315226058213/form10-q.htm",
+    "sha256_proof": "ebb1cc3077212143a759ff0cc20fd3ffcb3a9dc96ec9ec4f342e7e3c10b48bee"
+  },
+  {
     "detected_utc": "2026-12-23T17:46:24.671394+00:00",
     "score": 70,
     "company": "CLEARONE INC",
@@ -70,6 +145,42 @@
     "quote": "...ions regarding the anticipated timeline of our cash, cash equivalents and short-term investments, future financial performance and our ability to continue as a going concern; material negative changes in the creditworthiness and the ability of our tenants to meet their contractual obligations; increases and volatility in interest rates; increased power, labor, equipment procurement, shipping, refurbishment or construction costs; a failu...",
     "url": "https://www.sec.gov/Archives/edgar/data/2028336/000119312526507404/nuai-ex99_1.htm",
     "sha256_proof": "53c13029a947d33e9820d4ec6ea84ced72450e4f183477b20b1cecfa89071b0e"
+  },
+  {
+    "detected_utc": "2026-12-23T22:40:04.966545+00:00",
+    "score": 60,
+    "company": "SPARTA COMMERCIAL SERVICES, INC.",
+    "ticker": "SRCO",
+    "exchange": "OTC",
+    "industry": "Services-Business Services, NEC",
+    "form": "10-Q",
+    "file_date": "2026-12-23",
+    "accession": "0001493152-26-058237",
+    "triggers": [
+      "going concern",
+      "material weakness"
+    ],
+    "quote": "...have future effective dates are not applicable or are not expected to have a significant impact on the Company\u2019s consolidated financial statements. 11 NOTE B \u2013 GOING CONCERN MATTERS The accompanying consolidated financial statements have been prepared on a going-concern basis, which contemplates the realization of assets and the satisfaction of liabilities in the normal course of business. The accompanying consolidated financial stateme...",
+    "url": "https://www.sec.gov/Archives/edgar/data/318299/000149315226058237/form10-q.htm",
+    "sha256_proof": "9088cca107206a828df8204862bff8912c299a05ed4176250d5e40a4f9fbeda3"
+  },
+  {
+    "detected_utc": "2026-12-23T22:40:08.736917+00:00",
+    "score": 60,
+    "company": "Concrete Leveling Systems Inc",
+    "ticker": "CLEV",
+    "exchange": "OTC",
+    "industry": "Misc Industrial & Commercial Machinery & Equipment",
+    "form": "10-Q",
+    "file_date": "2026-12-23",
+    "accession": "0001477932-26-007705",
+    "triggers": [
+      "going concern",
+      "material weakness"
+    ],
+    "quote": "...trospective application. The Company is currently evaluating the impact related to the adoption of ASU 2024-03 on its financial statement disclosures. NOTE 2 - GOING CONCERN The accompanying financial statements have been prepared assuming that the Company will continue as a going concern. The Company has incurred significant losses and experienced negative cash flow from operations since inception. Further, at October 31, 2026, current...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1414382/000147793226007705/clev_10q.htm",
+    "sha256_proof": "05bef78f3c8c83fe540f5f401feee1e281daa8983c46c073421cc6fed8a9f328"
   },
   {
     "detected_utc": "2026-12-23T17:46:25.096095+00:00",
@@ -643,124 +754,5 @@
     "quote": "...ny right, duty or liability would arise under a contract of sale of goods by implication of law, it may (subject to the Control of Exemption Clauses Ordinance (Chapter 71 of the Laws of Hong Kong)) be negatived or varied by express agreement, or by the course of dealing between the parties, or by usage if the usage is such as to bind both parties to the contract. Telecommunications Ordinance (Chapter 106 of the Laws of Hong Kong) (the \u2018...",
     "url": "https://www.sec.gov/Archives/edgar/data/1961847/000149315226057690/form10-k.htm",
     "sha256_proof": "6da345a3abbb84a433ebb52443e5869cf785fb1fb2814fcbce864ea626bbd203"
-  },
-  {
-    "detected_utc": "2026-12-22T02:10:10.128142+00:00",
-    "score": 100,
-    "company": "R F INDUSTRIES LTD",
-    "ticker": "RFIL",
-    "exchange": "Nasdaq",
-    "industry": "Electronic Connectors",
-    "form": "10-K",
-    "file_date": "2026-12-21",
-    "accession": "0001437749-26-040450",
-    "triggers": [
-      "event of default",
-      "going concern",
-      "material weakness"
-    ],
-    "quote": "...periodic borrowing base certifications valuing certain of our accounts receivable and inventories, as reduced by certain reserves, if any. In the absence of an Event of Default (as defined in the EBC Credit Agreement) or certain other events (including the inability of EBC to determine the secured overnight financing rate (\u201cSOFR\u201d)), borrowings under the EBC Revolving Loan Facility accrue interest at a rate of the one-month term SOFR ref...",
-    "url": "https://www.sec.gov/Archives/edgar/data/740664/000143774926040450/rfil20261031_10k.htm",
-    "sha256_proof": "acb6fe77976658720a1d3764df4bb96a6c9a952949caa1474a25621af521560c"
-  },
-  {
-    "detected_utc": "2026-12-21T20:06:09.874149+00:00",
-    "score": 100,
-    "company": "Cornerstone Building Brands, Inc.",
-    "ticker": "UNLISTED",
-    "exchange": "OTC/Private",
-    "industry": "Prefabricated Metal Buildings & Components",
-    "form": "8-K",
-    "file_date": "2026-12-21",
-    "accession": "0001104659-26-139282",
-    "triggers": [
-      "chapter 11",
-      "chapter 7",
-      "event of default",
-      "forbearance",
-      "waiver",
-      "acceleration"
-    ],
-    "quote": "...t, the Transactions shall be implemented through the Plan and commencement by the Debtors (as defined in the Restructuring Term Sheet) of voluntary cases under chapter 11 (the \u201c Chapter 11 Cases \u201d) of title 11 of the United States Code (the \u201c Bankruptcy Code \u201d) in the United States Bankruptcy Court for the Southern District of Texas, Houston Division, or any such other court having jurisdiction over the Chapter 11 Cases in the Bankruptc...",
-    "url": "https://www.sec.gov/Archives/edgar/data/883902/000110465926139282/tm2632134d1_ex10-1.htm",
-    "sha256_proof": "46a137fc674757d8352f266e6b759e74fd8e9256104c037c9cb46aed3094ddd9"
-  },
-  {
-    "detected_utc": "2026-12-21T20:06:10.927147+00:00",
-    "score": 100,
-    "company": "Liberty Capital Corp/NV",
-    "ticker": "GLIBA",
-    "exchange": "Nasdaq",
-    "industry": "Cable & Other Pay Television Services",
-    "form": "8-K/A",
-    "file_date": "2026-12-21",
-    "accession": "0002057463-26-000029",
-    "triggers": [
-      "event of default",
-      "going concern"
-    ],
-    "quote": "... customary representations and warranties, customary affirmative and negative covenants and customary events of default. At any time after the occurrence of an event of default, the lender may, among other options, declare any amounts outstanding immediately due and payable and terminate any commitment to make further loans. \u200b The annual principal maturities of debt, based on stated maturity dates, for each of the next five years is as ...",
-    "url": "https://www.sec.gov/Archives/edgar/data/2057463/000205746326000029/glbk-ex99d2.htm",
-    "sha256_proof": "dd3c878c61dccf2b864b921ad0017ad25540a0622d6504756458479a5c5e5208"
-  },
-  {
-    "detected_utc": "2026-12-21T20:06:20.975342+00:00",
-    "score": 100,
-    "company": "SOLV Energy, Inc.",
-    "ticker": "MWH",
-    "exchange": "Nasdaq",
-    "industry": "Heavy Construction Other Than Bldg Const - Contractors",
-    "form": "8-K",
-    "file_date": "2026-12-21",
-    "accession": "0001193125-26-504223",
-    "triggers": [
-      "event of default",
-      "forbearance",
-      "going concern",
-      "waiver",
-      "acceleration"
-    ],
-    "quote": "...e 2026 Incremental Revolving Lenders; (d) Each of the representations and warranties contained in Section 3 hereof shall be true and correct; (e) No Default or Event of Default shall exist, or would exist after giving effect tot eh 2026 Incremental Revolving Commitments on the Amendment No. 1 Effective Date or from the application of the proceeds therefrom; (f) The Administrative Agent shall have received a certificate attesting to the ...",
-    "url": "https://www.sec.gov/Archives/edgar/data/2065636/000119312526504223/d347439dex101.htm",
-    "sha256_proof": "55554bcdb5368c8d43b65e4d75427076ffe4f73014d0254c25a1c918c02c312c"
-  },
-  {
-    "detected_utc": "2026-12-21T20:06:23.407637+00:00",
-    "score": 100,
-    "company": "Childrens Place, Inc.",
-    "ticker": "PLCEQ",
-    "exchange": "OTC",
-    "industry": "Retail-Family Clothing Stores",
-    "form": "10-Q",
-    "file_date": "2026-12-21",
-    "accession": "0001628280-26-080630",
-    "triggers": [
-      "chapter 11",
-      "event of default",
-      "going concern",
-      "acceleration",
-      "delisting"
-    ],
-    "quote": "...ts\u201d below, on November 8, 2026 (the \u201cPetition Date\u201d), the Company and certain of its subsidiaries (collectively, the \u201cDebtors\u201d) filed voluntary petitions under chapter 11 of title 11 of the United States Code (the \u201cBankruptcy Code\u201d) in the United States Bankruptcy Court for the District of New Jersey (the \u201cBankruptcy Court\u201d), which assumed jurisdiction over substantially all of the Debtors\u2019 assets and business on that date. The proceedi...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1041859/000162828026080630/plce-20261031.htm",
-    "sha256_proof": "5aa3e45b74560941a60019af32e0b82da8ed12a7361cafb16cf33eecf6ab929d"
-  },
-  {
-    "detected_utc": "2026-12-22T02:10:04.729665+00:00",
-    "score": 80,
-    "company": "NAPC Defense, Inc.",
-    "ticker": "NAPD",
-    "exchange": "OTC",
-    "industry": "Services-Advertising",
-    "form": "10-Q",
-    "file_date": "2026-12-21",
-    "accession": "0001199835-26-000443",
-    "triggers": [
-      "event of default",
-      "going concern"
-    ],
-    "quote": "...omissory note has a due date of June 14, 2025, and bears interest at the rate of 10% per year that is convertible into shares of common stock at $0.028. In the event of default as defined in the note, the outstanding balance of the note will increase to 140% of the balance immediately prior to the occurrence of the event of default. There are additional terms and conditions contained in the note that could result in the Company being re...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1703625/000119983526000443/napc_10q.htm",
-    "sha256_proof": "4acabd80502024621b955430864508469f1c882f0f96d6015eee6832e0b2b05f"
   }
 ]
