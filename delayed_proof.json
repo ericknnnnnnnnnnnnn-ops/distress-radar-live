@@ -1,5 +1,170 @@
 [
   {
+    "detected_utc": "2026-12-29T18:36:59.754346+00:00",
+    "score": 100,
+    "company": "Onfolio Holdings, Inc",
+    "ticker": "ONFO",
+    "exchange": "Nasdaq",
+    "industry": "Services-Computer Processing & Data Preparation",
+    "form": "8-K",
+    "file_date": "2026-12-29",
+    "accession": "0001213900-26-133397",
+    "triggers": [
+      "event of default",
+      "going concern",
+      "waiver",
+      "acceleration",
+      "delisting"
+    ],
+    "quote": "...nt and such failure is not cured within five (5) business days after the Borrower\u2019s receipt of written notice thereof from the Holder, it will be considered an Event of Default (as defined in this Note) under this Note. 1.4 Method of Conversion. (a) [Intentionally Omitted] . (b) Surrender of Note Upon Conversion. Notwithstanding anything to the contrary set forth herein, upon conversion of this Note in accordance with the terms hereof, ...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1825452/000121390026133397/ea031680901ex4-1.htm",
+    "sha256_proof": "1286df3f2cdce9b0502cc63884b86981befa5ac6e629e4ee9456e078e8bea2bf"
+  },
+  {
+    "detected_utc": "2026-12-29T18:37:01.336826+00:00",
+    "score": 100,
+    "company": "CARLSMED, INC.",
+    "ticker": "CARL",
+    "exchange": "Nasdaq",
+    "industry": "Surgical & Medical Instruments & Apparatus",
+    "form": "8-K",
+    "file_date": "2026-12-29",
+    "accession": "0001794546-26-000028",
+    "triggers": [
+      "event of default",
+      "going concern",
+      "waiver",
+      "acceleration"
+    ],
+    "quote": "... as an amendment of, any right, power, or remedy of Bank under the Loan Agreement, as in effect prior to the date hereof. 5. Representations and Warranties; No Event of Default . Borrower represents and warrants that the representations and warranties contained in the Loan Agreement are true and correct as of the date of this Amendment and that no Event of Default has occurred and is continuing. 6. Conditions to Effectiveness . 6.1. As ...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1794546/000179454626000028/carl-ex10_1.htm",
+    "sha256_proof": "3adb2eefa73835e6dd24b2bf4bca66f3a9349cc7af5eb76ae9bce947dde014a4"
+  },
+  {
+    "detected_utc": "2026-12-29T18:37:02.356963+00:00",
+    "score": 75,
+    "company": "CNBX Pharmaceuticals Inc.",
+    "ticker": "CNBX",
+    "exchange": "OTC",
+    "industry": "Pharmaceutical Preparations",
+    "form": "10-Q",
+    "file_date": "2026-12-29",
+    "accession": "0001683168-26-009801",
+    "triggers": [
+      "forbearance",
+      "going concern"
+    ],
+    "quote": "...154,000 net of issuance expenses). The Convertible Promissory Note carries interest of 9 % and is due on June 15, 2023. On November 28, 2022, we entered into a forbearance agreement with the Investor relating to that certain Senior Secured Note. Pursuant to the forbearance agreement, the Investor, through December 12, 2022, agreed to forbear from exercising any rights and remedies against the Company related to the outstanding payments ...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1343009/000168316826009801/cnbx_i10q-113026.htm",
+    "sha256_proof": "86d724485f4983d2b820c105e74cc294856cca44e3bc9ac2daff25d79a134761"
+  },
+  {
+    "detected_utc": "2026-12-29T18:36:59.238246+00:00",
+    "score": 70,
+    "company": "Lunai Bioworks Inc.",
+    "ticker": "UNLISTED",
+    "exchange": "OTC/Private",
+    "industry": "Pharmaceutical Preparations",
+    "form": "8-K",
+    "file_date": "2026-12-29",
+    "accession": "0001731122-26-001567",
+    "triggers": [
+      "going concern",
+      "delisting"
+    ],
+    "quote": "...lity to successfully implement the corporate governance reforms set forth in the Stipulation and uncertainties regarding the Company\u2019s ability to continue as a going concern and fulfill its obligations under the Stipulation, as well as the other risks described in the Company\u2019s filings with the U.S. Securities and Exchange Commission. Readers are cautioned not to place undue reliance on these forward-looking statements, which speak only...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1527728/000173112226001567/e8145_8-k.htm",
+    "sha256_proof": "27f6d5c42ce1843f378312fa3fef342ed5e0f140d758b33f55751dfa8d32d35f"
+  },
+  {
+    "detected_utc": "2026-12-29T18:37:01.876843+00:00",
+    "score": 70,
+    "company": "CLEARONE INC",
+    "ticker": "CLRO",
+    "exchange": "Nasdaq",
+    "industry": "Telephone & Telegraph Apparatus",
+    "form": "8-K",
+    "file_date": "2026-12-29",
+    "accession": "0001753926-26-002511",
+    "triggers": [
+      "going concern"
+    ],
+    "quote": "...to closing are not satisfied or waived. They also include ClearOne\u2019s limited continuing operations and the substantial doubt about its ability to continue as a going concern, the risks of developing and obtaining regulatory approval for medical devices, including that the FDA may require clinical studies that are more extensive, costly or time-consuming than expected and that results of early feasibility studies may not be replicated in...",
+    "url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002511/ex991_1.htm",
+    "sha256_proof": "c92dfe045d5015aba969b8ddf79e57da7a248ce714702d9092bdd796f82a9217"
+  },
+  {
+    "detected_utc": "2026-12-29T18:37:02.812133+00:00",
+    "score": 60,
+    "company": "Outdoor Specialty Products, Inc.",
+    "ticker": "ODRS",
+    "exchange": "OTC",
+    "industry": "Sporting & Athletic Goods, NEC",
+    "form": "10-K",
+    "file_date": "2026-12-29",
+    "accession": "0001096906-26-002081",
+    "triggers": [
+      "going concern",
+      "material weakness"
+    ],
+    "quote": "...vier than water to achieve a slow sinking rate with enough overall weight to accomplish long-distance casting. Our financial statements have been prepared on a going concern basis, which contemplates the realization of assets and the satisfaction of liabilities in the normal course of business. We did not generate sufficient revenue to generate net income, we have negative working capital, and we have a limited operating history. These ...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1610718/000109690626002081/odrs-20260930_10k.htm",
+    "sha256_proof": "a763c28f3ed74fbda89a898fbe5b01ef2018c9b541879042dd385afac2d841f8"
+  },
+  {
+    "detected_utc": "2026-12-29T18:37:03.374293+00:00",
+    "score": 60,
+    "company": "TANICO Inc.",
+    "ticker": "UNLISTED",
+    "exchange": "OTC/Private",
+    "industry": "Services-Computer Programming Services",
+    "form": "10-K",
+    "file_date": "2026-12-29",
+    "accession": "0001477932-26-007786",
+    "triggers": [
+      "going concern",
+      "material weakness"
+    ],
+    "quote": "...Financial Statements September 30, 2026 F-7 Note 1 Organization and Operations F-7 Note 2 Significant and Critical Accounting Policies and Practices F-7 Note 3 Going Concern F-13 Note 4 Prepaid Expenses F-14 Note 5 Property, Plant and Equipment F-14 Note 6 Stockholder's Equity F-14 Note 7 Related Party Transactions F-14 Note 8 Concentrations, Risk and Uncertainties F-15 Note 9 Income Tax Provision F-15 Note 1 0 Subsequent Events F-16 It...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1895939/000147793226007786/tanico_10k.htm",
+    "sha256_proof": "c235aad0d57a08c94868a456950bedad44df8f4a13adfdc71e93d37dc800ca88"
+  },
+  {
+    "detected_utc": "2026-12-29T18:37:03.992846+00:00",
+    "score": 60,
+    "company": "Voip-pal.com Inc",
+    "ticker": "VPLM",
+    "exchange": "OTC",
+    "industry": "Telephone & Telegraph Apparatus",
+    "form": "10-K",
+    "file_date": "2026-12-29",
+    "accession": "0001493152-26-058573",
+    "triggers": [
+      "going concern",
+      "material weakness"
+    ],
+    "quote": "...ows for the years ended September 30, 2026 and September 30, 2025, in conformity with accounting principles generally accepted in the United States of America. Going Concern The accompanying financial statements have been prepared assuming that the Company will continue as a going concern. As discussed in Note 1 to the financial statements, the Company is in various stages of product development and continues to incur losses and, as at ...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1410738/000149315226058573/form10-k.htm",
+    "sha256_proof": "588502774c426a516932c34e0d61e56f22fdd09c4f6ac81871d7015504cb51a9"
+  },
+  {
+    "detected_utc": "2026-12-29T18:37:00.234956+00:00",
+    "score": 50,
+    "company": "TRANSUITE.ORG INC.",
+    "ticker": "TRSO",
+    "exchange": "OTC",
+    "industry": "Services-Computer Programming, Data Processing, Etc.",
+    "form": "8-K",
+    "file_date": "2026-12-29",
+    "accession": "0001640334-26-001936",
+    "triggers": [
+      "going concern"
+    ],
+    "quote": "...ment supply, installation progress, user adoption, availability of financing, market competition, regulatory changes and the Company\u2019s ability to continue as a going concern. Except as required by applicable law, the Company undertakes no obligation to update any forward-looking statements contained in this press release. Contact TRSO Investor Relations Email: ir@transuite.org Phone: +1 (775) 295-4295 2...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1758699/000164033426001936/trso_ex991.htm",
+    "sha256_proof": "2aa2696df1b607e0275a3fd1f0e2592438e7f3d54cb65e56a5f1418de62f41b3"
+  },
+  {
     "detected_utc": "2026-12-29T03:54:50.043061+00:00",
     "score": 100,
     "company": "Optimum Communications, Inc.",
@@ -572,166 +737,5 @@
     "quote": "...tments.\u201d As announced on December 8, 2026, the Company filed a Form 25 with the Securities and Exchange Commission (\u201cSEC\u201d) on December 18, 2026 relating to the delisting of its common stock and the associated preferred stock purchase rights. The last day of trading of the common stock on Nasdaq was December 24, 2026, and the delisting became effective on December 28, 2026. Stockholders are not required to take any action in connection w...",
     "url": "https://www.sec.gov/Archives/edgar/data/1505155/000150515526000093/uplandpressrelease-otcqbtr.htm",
     "sha256_proof": "af93b0e65ddcf186d16368431aefe9353b433d7dc6877bf4f840cc90e4f39f22"
-  },
-  {
-    "detected_utc": "2026-12-29T03:54:53.105218+00:00",
-    "score": 55,
-    "company": "Southland Holdings, Inc.",
-    "ticker": "SLND",
-    "exchange": "NYSE",
-    "industry": "Heavy Construction Other Than Bldg Const - Contractors",
-    "form": "8-K",
-    "file_date": "2026-12-28",
-    "accession": "0001829126-26-013861",
-    "triggers": [
-      "delisting"
-    ],
-    "quote": "...nd\u2019s Plan to Regain Compliance with Continued Listing Standards and Southland\u2019s Common Stock Will Continue to Trade on NYSE American; NYSE American to Commence Delisting Proceedings with Respect to Southland\u2019s Warrants GRAPEVINE, Texas, December 28, 2026 \u2014 Southland Holdings, Inc. (NYSE American: SLND) (\u201cSouthland\u201d) announced today that NYSE Regulation of the NYSE American LLC (\u201cNYSE American\u201d) has accepted Southland\u2019s plan to regain co...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1883814/000182912626013861/southland_ex99-1.htm",
-    "sha256_proof": "356f4ce2b2721f144cb8ea2d358ed492243a1514c4813fbfdfb2fc402bd5a8ff"
-  },
-  {
-    "detected_utc": "2026-12-29T03:54:53.743324+00:00",
-    "score": 55,
-    "company": "Azitra, Inc.",
-    "ticker": "AZTR",
-    "exchange": "NYSE",
-    "industry": "Pharmaceutical Preparations",
-    "form": "8-K",
-    "file_date": "2026-12-28",
-    "accession": "0001493152-26-058451",
-    "triggers": [
-      "delisting"
-    ],
-    "quote": "...ition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610 Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On December 23, 2026, Azitra, Inc. (the \u201cCompany\u201d) received notification (the \u201cLetter\u201d) from the NYSE American LLC (the \u201cNYSE American\u201d) stating that the Company is not in compliance with t...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1701478/000149315226058451/form8-k.htm",
-    "sha256_proof": "ae7c394cd5c091f57ec4aace6c396419a511e2f0e13750097e29c35c43427768"
-  },
-  {
-    "detected_utc": "2026-12-28T21:24:18.803921+00:00",
-    "score": 55,
-    "company": "Lite Strategy, Inc.",
-    "ticker": "LITS",
-    "exchange": "Nasdaq",
-    "industry": "Finance Services",
-    "form": "8-K",
-    "file_date": "2026-12-28",
-    "accession": "0000929638-26-004789",
-    "triggers": [
-      "delisting"
-    ],
-    "quote": "...ition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610 Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On December 22, 2026, Lite Strategy, Inc. (the \u201cCompany\u201d) received a deficiency letter from the Listing Qualifications Department (the \u201cStaff\u201d) of the Nasdaq Stock Market (\u201cNasdaq\u201d) notifyi...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1262104/000092963826004789/a8k.htm",
-    "sha256_proof": "03fddcc0340744f02b4fbcb3046ab2ec70a99ad8d53c2a197dad49ef306f6b81"
-  },
-  {
-    "detected_utc": "2026-12-28T21:24:20.227192+00:00",
-    "score": 55,
-    "company": "Newbury Street II Acquisition Corp",
-    "ticker": "NTWO",
-    "exchange": "Nasdaq",
-    "industry": "Electrical Industrial Apparatus",
-    "form": "8-K",
-    "file_date": "2026-12-28",
-    "accession": "0001185185-26-006254",
-    "triggers": [
-      "delisting"
-    ],
-    "quote": "...tion period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610 Item 3.01. Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On December 18, 2026, Newbury Street II Acquisition Corp (the \u201c Company \u201d) received a written notice (the \u201c Notice \u201d) from the Listing Qualifications Department of The Nasdaq Stock Market (...",
-    "url": "https://www.sec.gov/Archives/edgar/data/2028027/000118518526006254/ntwo28k425122326.htm",
-    "sha256_proof": "f158a9169052f1c14f4dec82a633b8be9d3aaa792de6c76a376db68745b1659d"
-  },
-  {
-    "detected_utc": "2026-12-28T21:24:12.633793+00:00",
-    "score": 50,
-    "company": "Isiah Enterprises, Inc.",
-    "ticker": "UNLISTED",
-    "exchange": "OTC/Private",
-    "industry": "Pharmaceutical Preparations",
-    "form": "8-K/A",
-    "file_date": "2026-12-28",
-    "accession": "0001493152-26-058272",
-    "triggers": [
-      "going concern"
-    ],
-    "quote": "... each of the years in the two-year period ended December 31, 2024, in conformity with accounting principles generally accepted in the United States of America. Going Concern The accompanying financial statements have been prepared assuming that the Company will continue as a going concern. As discussed in Note 2 to the financial statements, the Company suffered a net loss from operations and has a net capital deficiency, which raises su...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1622244/000149315226058272/ex99-1.htm",
-    "sha256_proof": "c2a60d2f12608dd23a3302979e530c411da8b87f55605bab67767a84d25c303b"
-  },
-  {
-    "detected_utc": "2026-12-28T21:24:17.184612+00:00",
-    "score": 50,
-    "company": "Lunai Bioworks Inc.",
-    "ticker": "UNLISTED",
-    "exchange": "OTC/Private",
-    "industry": "Pharmaceutical Preparations",
-    "form": "8-K",
-    "file_date": "2026-12-28",
-    "accession": "0001731122-26-001564",
-    "triggers": [
-      "going concern"
-    ],
-    "quote": "...Company is undertaking efforts to obtain that funding, but it may not be received when needed or at all. Without it, the Company may be unable to continue as a going concern and may be required to curtail or cease operations or seek bankruptcy protection. On October 30, 2026, the Company issued a secured convertible promissory note to Global Litigation Group ApS, of which Ole Abildgaard is Chief Executive Officer. Advances are at the ho...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1527728/000173112226001564/e8147_ex99-1.htm",
-    "sha256_proof": "3de7cd0df6b4b0af4662ccca3878f9997417c28f137f80157d9ac119a1aecbca"
-  },
-  {
-    "detected_utc": "2026-12-26T02:22:47.327693+00:00",
-    "score": 100,
-    "company": "RESMED INC",
-    "ticker": "RMD",
-    "exchange": "NYSE",
-    "industry": "Surgical & Medical Instruments & Apparatus",
-    "form": "8-K",
-    "file_date": "2026-12-23",
-    "accession": "0001193125-26-508519",
-    "triggers": [
-      "event of default",
-      "going concern",
-      "waiver",
-      "acceleration"
-    ],
-    "quote": "...rsion and Continuation of Outstanding Borrowings; Maximum Number of Interest Periods and RFR Borrowings 45 2.10. Interest Rates 46 2.11. Rates Applicable After Event of Default 47 2.12. Method of Payment 47 2.13. Evidence of Indebtedness 48 2.14. Telephonic Notices 49 2.15. Interest Payment Dates; Interest and Fee Basis 49 2.16. Notification of Borrowings, Interest Rates, Prepayments, and Commitment Reductions 50 2.17. Lending Offices 5...",
-    "url": "https://www.sec.gov/Archives/edgar/data/943819/000119312526508519/d201644dex101.htm",
-    "sha256_proof": "d7c6cabf3f1e6e3a34e7518969a4484b8d42335ab52fa67ada2e65a45b95318a"
-  },
-  {
-    "detected_utc": "2026-12-25T02:38:07.117244+00:00",
-    "score": 100,
-    "company": "FLOWERS FOODS INC",
-    "ticker": "FLO",
-    "exchange": "NYSE",
-    "industry": "Food and Kindred Products",
-    "form": "8-K",
-    "file_date": "2026-12-23",
-    "accession": "0001193125-26-508543",
-    "triggers": [
-      "event of default",
-      "going concern",
-      "waiver",
-      "acceleration"
-    ],
-    "quote": "...intment is irrevocable and coupled with an interest; provided , that the foregoing powers shall only be exercisable during the occurrence and continuance of an Event of Default. Without limiting the generality of the foregoing or of Paragraph 11 of the Master Receivables Financing Agreement, Buyer shall have the right, upon the occurrence and during the continuance of an Event of Default, with full power of substitution either in Buyer\u2019...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1128928/000119312526508543/d179234dex102.htm",
-    "sha256_proof": "1b8f959ef28c85225d6ed9b064c851758edd513853f145ab8b270c0bcf7482ad"
-  },
-  {
-    "detected_utc": "2026-12-25T02:38:09.183154+00:00",
-    "score": 100,
-    "company": "Citius Pharmaceuticals, Inc.",
-    "ticker": "CTXR",
-    "exchange": "Nasdaq",
-    "industry": "Pharmaceutical Preparations",
-    "form": "10-K",
-    "file_date": "2026-12-23",
-    "accession": "0001213900-26-132574",
-    "triggers": [
-      "event of default",
-      "going concern",
-      "delisting"
-    ],
-    "quote": "... all of its assets, contains restrictive covenants and conditions further borrowings on revenue milestones, the lenders could foreclose on those assets upon an event of default, and our ability to access Citius Oncology\u2019s cash is limited and amounts owed to us by Citius Oncology are subordinated to its senior lenders. \u25cf We have a history of net losses and expect to incur losses for the foreseeable future. We may never generate significa...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1506251/000121390026132574/ea0316059-10k_citius.htm",
-    "sha256_proof": "aaa91eb35672988f858f9e4cf7b272801a9292fa427e76e7ef021422e6d73a80"
   }
 ]
