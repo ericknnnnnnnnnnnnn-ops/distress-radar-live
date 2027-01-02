@@ -1,5 +1,160 @@
 [
   {
+    "detected_utc": "2026-12-31T23:51:05.247617+00:00",
+    "score": 100,
+    "company": "Getty Images Holdings, Inc.",
+    "ticker": "GETYQ",
+    "exchange": "OTC",
+    "industry": "Services-Business Services, NEC",
+    "form": "8-K",
+    "file_date": "2026-12-31",
+    "accession": "0001213900-26-134590",
+    "triggers": [
+      "chapter 11",
+      "going concern"
+    ],
+    "quote": "...day announced that the U.S. Bankruptcy Court in Delaware has approved its prepackaged plan of reorganization, paving the way for the Company to emerge from its Chapter 11 process in early January 2027. Under the approved plan, new equity investment of up to $533 million from the Getty Family and Koch Equity Development will support a significant reduction in Getty Images\u2019 outstanding debt, alongside the resolution of non-operating legal...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1898496/000121390026134590/ea031706801ex99-1.htm",
+    "sha256_proof": "0a0aa9f5f877681a6aedb6ba38ec59e9ebceab97ecd6c9bb936d60cd9dfb6a79"
+  },
+  {
+    "detected_utc": "2026-12-31T23:51:06.462425+00:00",
+    "score": 100,
+    "company": "Zoned Properties, Inc.",
+    "ticker": "ZDPY",
+    "exchange": "OTC",
+    "industry": "Opeators of  Nonresidential Buildings",
+    "form": "8-K",
+    "file_date": "2026-12-31",
+    "accession": "0001213900-26-134660",
+    "triggers": [
+      "event of default",
+      "going concern",
+      "acceleration"
+    ],
+    "quote": "...time before maturity, based on a pre-money valuation of $2 million. The note may be prepaid without penalty, subject to the lender\u2019s conversion rights. Upon an event of default, including nonpayment or insolvency, the lender may accelerate the outstanding balance. The note is senior to all other indebtedness of the Company, unless otherwise agreed by the lender. Skylark advanced $94,200 and $95,000 to the Company during the years ended ...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1279620/000121390026134660/ea031633101ex99-1.htm",
+    "sha256_proof": "717871490687c04d3129b7efd233a002874c38ec75c4d20ac9fe2e4412985ea0"
+  },
+  {
+    "detected_utc": "2026-12-31T23:51:06.881630+00:00",
+    "score": 100,
+    "company": "RMX INDUSTRIES, INC.",
+    "ticker": "RMXI",
+    "exchange": "OTC",
+    "industry": "Services-Computer Programming, Data Processing, Etc.",
+    "form": "8-K",
+    "file_date": "2026-12-31",
+    "accession": "0001213900-26-134651",
+    "triggers": [
+      "event of default",
+      "going concern",
+      "waiver"
+    ],
+    "quote": "... the successor transfer agent and the Company. Then, or at any time thereafter, unless cured within five (5) days, and in each and every such case, unless such Event of Default shall have been waived in writing by the Holder (which waiver shall not be deemed to be a waiver of any subsequent default) at the option of the Holder and in the Holder\u2019s sole discretion, the Holder may consider this Note immediately due and payable, without pre...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1970743/000121390026134651/ea031677801ex10-2.htm",
+    "sha256_proof": "4bfbe7946e42def8a76c5c7db9355fa08acd555a52ee84bca202ac02b42be8fa"
+  },
+  {
+    "detected_utc": "2026-12-31T23:51:07.355168+00:00",
+    "score": 100,
+    "company": "AMERICAS CARMART INC",
+    "ticker": "CRMTQ",
+    "exchange": "OTC",
+    "industry": "Retail-Auto Dealers & Gasoline Stations",
+    "form": "8-K",
+    "file_date": "2026-12-31",
+    "accession": "0001171843-26-008328",
+    "triggers": [
+      "chapter 11",
+      "chapter 7",
+      "acceleration",
+      "delisting"
+    ],
+    "quote": "... the Company's Securities As previously disclosed, on November 24, 2026, the Company and certain of its subsidiaries filed voluntary petitions for relief under chapter 11 of the Bankruptcy Code in the United States Bankruptcy Court for the Southern District of Texas (the \"Bankruptcy Court\") (Case No. 26-90834 (CML)) (the \"Bankruptcy Proceedings\"). Trading of the Company\u2019s common stock on Nasdaq has been suspended since December 2, 2026....",
+    "url": "https://www.sec.gov/Archives/edgar/data/799850/000117184326008328/exh_997.htm",
+    "sha256_proof": "adc7a2f345ea5dd4e0b7b9e1562babb1f8e9bb6a53c0440cd018b04b45aa2f74"
+  },
+  {
+    "detected_utc": "2026-12-31T23:51:07.869766+00:00",
+    "score": 100,
+    "company": "VIP Play, Inc.",
+    "ticker": "VIPZ",
+    "exchange": "OTC",
+    "industry": "Retail-Miscellaneous Retail",
+    "form": "8-K",
+    "file_date": "2026-12-31",
+    "accession": "0001493152-26-059130",
+    "triggers": [
+      "event of default",
+      "going concern",
+      "waiver",
+      "acceleration",
+      "delisting"
+    ],
+    "quote": "... hereof in accordance with the terms and conditions of this Note. If, at any time, the Borrower does not maintain the Reserved Amount, it will be considered an Event of Default (as defined in this Note) under this Note. 1.4 Method of Conversion. (a) [Intentionally Omitted]. (b) Surrender of Note Upon Conversion. Notwithstanding anything to the contrary set forth herein, upon conversion of this Note in accordance with the terms hereof, t...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1832161/000149315226059130/ex4-1.htm",
+    "sha256_proof": "045d3a314b51d500d32db63ee566f62411eda14eaa59d38c06289d81a425b790"
+  },
+  {
+    "detected_utc": "2026-12-31T23:51:08.289831+00:00",
+    "score": 100,
+    "company": "INTEGRATED BIOPHARMA INC",
+    "ticker": "INBP",
+    "exchange": "OTC",
+    "industry": "Pharmaceutical Preparations",
+    "form": "8-K",
+    "file_date": "2026-12-31",
+    "accession": "0001437749-26-040970",
+    "triggers": [
+      "event of default",
+      "going concern",
+      "waiver",
+      "acceleration"
+    ],
+    "quote": "...ay to extend the due date of any such payment. Upon maturity, whether by acceleration, demand or otherwise, and at the Bank\u2019s option upon the occurrence of any Event of Default (as hereinafter defined) and during the continuance thereof, amounts outstanding under this Note shall bear interest at the Default Rate. The Default Rate shall continue to apply whether or not judgment shall be entered on this Note. Both the Late Charge and the ...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1016504/000143774926040970/ex_1063609.htm",
+    "sha256_proof": "958558441b88e4a12abbd6bf76dc55ed29cd8d36b784f57f3a87e42db4203737"
+  },
+  {
+    "detected_utc": "2026-12-31T23:51:08.783019+00:00",
+    "score": 100,
+    "company": "ARBOR REALTY TRUST INC",
+    "ticker": "ABR",
+    "exchange": "NYSE",
+    "industry": "Real Estate Investment Trusts",
+    "form": "8-K",
+    "file_date": "2026-12-31",
+    "accession": "0001253986-26-000072",
+    "triggers": [
+      "event of default",
+      "delisting"
+    ],
+    "quote": "...bligations with the Securities and Exchange Commission (the \u201cSEC\u201d). The Company believes that the receipt of this Notice does not conflict with or result in an event of default under any of its material agreements. Under Section 802.01C of the NYSE Listed Company Manual, the Company has six months following receipt of the Notice to regain compliance with the Price Criteria. The Company can regain compliance if, on the last trading day o...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1253986/000125398626000072/abr-20261229.htm",
+    "sha256_proof": "a4ed681c616d7328966809015e8b19a3cca999ad9ec07cb14c1f07799ba438d9"
+  },
+  {
+    "detected_utc": "2026-12-31T23:51:09.322788+00:00",
+    "score": 100,
+    "company": "Adapti, Inc.",
+    "ticker": "UNLISTED",
+    "exchange": "OTC/Private",
+    "industry": "Services-Amusement & Recreation Services",
+    "form": "10-K",
+    "file_date": "2026-12-31",
+    "accession": "0001493152-26-059104",
+    "triggers": [
+      "event of default",
+      "going concern",
+      "material weakness",
+      "acceleration"
+    ],
+    "quote": "...g the Revolving Loan also secure the 2278 loan, and the 2278 loan agreement treats Mr. Ballengee ceasing to direct the management of 2278 or of Ballengee as an event of default. If 2278 failed to pay its loan, Ballengee Group would be required to pay it, including the balloon payment of approximately $1.7 million due in November 2030. Interest payments are required on such indebtedness until February 28, 2027, at which time all principa...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1420924/000149315226059104/form10-k.htm",
+    "sha256_proof": "fb55f5d90ad92a8525e4b03e3ad86a767d6bec3da39d7e5620bbbbe48f1f6390"
+  },
+  {
     "detected_utc": "2026-12-31T18:29:40.345770+00:00",
     "score": 100,
     "company": "Genvor Inc",
@@ -17,6 +172,24 @@
     "quote": "...mon stock at $ 1.00 per share, or 80 % of the lowest volume-weighted average price during the five trading days preceding conversion upon the occurrence of any event of default; provided, however, that the holder may not convert the Notes to the extent that such conversion would result in the holder\u2019s beneficial ownership of the Company\u2019s common stock being in excess of 4.99 % of the Company\u2019s issued and outstanding common stock. At Sep...",
     "url": "https://www.sec.gov/Archives/edgar/data/1792941/000121390026134171/ea0316723-10k_genvor.htm",
     "sha256_proof": "2b861ccd5f64c050c0db10f6f00feb0f402c4a105a51efa8a04bc0488e62275e"
+  },
+  {
+    "detected_utc": "2026-12-31T23:51:05.695069+00:00",
+    "score": 95,
+    "company": "KBS Real Estate Investment Trust III, Inc.",
+    "ticker": "KBSR",
+    "exchange": "OTC",
+    "industry": "Real Estate Investment Trusts",
+    "form": "8-K",
+    "file_date": "2026-12-31",
+    "accession": "0001482430-26-000058",
+    "triggers": [
+      "event of default",
+      "going concern"
+    ],
+    "quote": "...e on the underlying collateral. Moreover, KBS REIT III\u2019s loan agreements contain cross default provisions whereby the occurrence of (or a demand following) an \u201cevent of default\u201d under one or more of its debt facilities may trigger a default under certain other debt facilities and the guaranty obligations in respect thereof, thereby giving lenders a right to accelerate the relevant debt obligations and exercise their enforcement rights w...",
+    "url": "https://www.sec.gov/Archives/edgar/data/1482430/000148243026000058/kbsriii-20261231.htm",
+    "sha256_proof": "3b8b53fc5792a5e2131346323bf787e1521eef8ef470875764f4fb82ca4f2854"
   },
   {
     "detected_utc": "2026-12-30T23:54:20.086318+00:00",
@@ -582,165 +755,5 @@
     "quote": "...CEN, N-CSR, or the transition report or portion thereof, could not be filed within the prescribed time period. Goodvision AI Holding Limited (the \u201cCompany\u201d) is unable to file its Annual Report on Form 10-K for the fiscal year ended September 30, 2026 (the \u201cAnnual Report\u201d) within the prescribed time period without unreasonable effort or expense. Given the timing of the Company\u2019s business combination with Goodvision AI Inc., which was con...",
     "url": "https://www.sec.gov/Archives/edgar/data/2026767/000149315226058620/formnt10-k.htm",
     "sha256_proof": "0b5147f280eca0594b6b5117d884e0e8c6e4d6e05bb490ecf082680eb10cc3d3"
-  },
-  {
-    "detected_utc": "2026-12-29T23:56:40.363171+00:00",
-    "score": 95,
-    "company": "cbdMD, Inc.",
-    "ticker": "YCBD",
-    "exchange": "NYSE",
-    "industry": "Perfumes, Cosmetics & Other Toilet Preparations",
-    "form": "NT 10-K",
-    "file_date": "2026-12-29",
-    "accession": "0001437749-26-040826",
-    "triggers": [
-      "unable to file",
-      "unreasonable effort"
-    ],
-    "quote": "...orm 10-K, 11-K, 20-F, 10-Q, N-SAR or the transition report portion thereof could not be filed within the prescribed time period. cbdMD, Inc. (the \u201cCompany\u201d) is unable to file its Annual Report on Form 10-K for the fiscal year ended September 30, 2026 (the \u201cForm 10-K\u201d) within the prescribed time period without unreasonable effort or expense. The Company requires additional time to complete its financial statements and related disclosures...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1644903/000143774926040826/ycbd20261228_nt10k.htm",
-    "sha256_proof": "2fc94f3abfdb3ecd1ca4f57a656718efeef85335ecbc27e856cfb187d107a389"
-  },
-  {
-    "detected_utc": "2026-12-29T23:56:28.228369+00:00",
-    "score": 90,
-    "company": "Local Bounti Corporation/DE",
-    "ticker": "LOCL",
-    "exchange": "NYSE",
-    "industry": "Agricultural Production-Crops",
-    "form": "8-K",
-    "file_date": "2026-12-29",
-    "accession": "0001628280-26-081436",
-    "triggers": [
-      "going concern",
-      "delisting"
-    ],
-    "quote": "...among others, could cause actual results to differ materially from those described in these forward-looking statements: Local Bounti\u2019s ability to continue as a going concern and the risk that Local Bounti will fail to obtain additional necessary capital when needed on acceptable terms or at all; Local Bounti\u2019s ability to generate significant revenue; restrictions and covenants contained in Local Bounti\u2019s debt facility agreements with Ca...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1840780/000162828026081436/ex991delistingpr.htm",
-    "sha256_proof": "d737797ad9149b74cd0a11141da51b909f00903238804a61108619297ef6b211"
-  },
-  {
-    "detected_utc": "2026-12-29T23:56:35.505108+00:00",
-    "score": 80,
-    "company": "CIMG Inc.",
-    "ticker": "CIMG",
-    "exchange": "OTC",
-    "industry": "Retail-Miscellaneous Retail",
-    "form": "10-K",
-    "file_date": "2026-12-29",
-    "accession": "0001493152-26-058619",
-    "triggers": [
-      "going concern",
-      "material weakness",
-      "delisting"
-    ],
-    "quote": "...nd product commercialization, as well as the funds necessary to ensure our continued operations; \u25cf our ability to obtain additional financing and continue as a going concern; \u25cf the accuracy of our estimates regarding expenses, future revenue, capital requirements and needs for additional financing; \u25cf our expectations regarding the effects of the suspension of trading of our Common Stock on Nasdaq, its quotation on the OTC market, and fu...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1527613/000149315226058619/form10-k.htm",
-    "sha256_proof": "3034f5178c25c3e4eb0891608befc4f6e4b2df16b66dcb29e26c49207fc4168a"
-  },
-  {
-    "detected_utc": "2026-12-29T18:37:02.356963+00:00",
-    "score": 75,
-    "company": "CNBX Pharmaceuticals Inc.",
-    "ticker": "CNBX",
-    "exchange": "OTC",
-    "industry": "Pharmaceutical Preparations",
-    "form": "10-Q",
-    "file_date": "2026-12-29",
-    "accession": "0001683168-26-009801",
-    "triggers": [
-      "forbearance",
-      "going concern"
-    ],
-    "quote": "...154,000 net of issuance expenses). The Convertible Promissory Note carries interest of 9 % and is due on June 15, 2023. On November 28, 2022, we entered into a forbearance agreement with the Investor relating to that certain Senior Secured Note. Pursuant to the forbearance agreement, the Investor, through December 12, 2022, agreed to forbear from exercising any rights and remedies against the Company related to the outstanding payments ...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1343009/000168316826009801/cnbx_i10q-113026.htm",
-    "sha256_proof": "86d724485f4983d2b820c105e74cc294856cca44e3bc9ac2daff25d79a134761"
-  },
-  {
-    "detected_utc": "2026-12-29T23:56:29.541750+00:00",
-    "score": 70,
-    "company": "Alaunos Therapeutics, Inc.",
-    "ticker": "TCRT",
-    "exchange": "Nasdaq",
-    "industry": "Pharmaceutical Preparations",
-    "form": "8-K/A",
-    "file_date": "2026-12-29",
-    "accession": "0001193125-26-513654",
-    "triggers": [
-      "going concern"
-    ],
-    "quote": "...0-Q for the quarter ended September 30, 2026. The independent auditors of Velaris have expressed substantial doubt about its ability to continue operating as a going concern. The independent auditors of Velaris have expressed substantial doubt about Velaris\u2019s ability to continue as a going concern. On October 13, 2026, Velaris was acquired by the Company and is therefore dependent on the Company to fund its operations. In addition, on O...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1107421/000119312526513654/d218249d8ka.htm",
-    "sha256_proof": "73f8d87304d6b942499da780495e009aea3536d5cff9885fe35bbfbcd602135e"
-  },
-  {
-    "detected_utc": "2026-12-29T23:56:30.319683+00:00",
-    "score": 70,
-    "company": "Werewolf Therapeutics, Inc.",
-    "ticker": "HOWL",
-    "exchange": "Nasdaq",
-    "industry": "Pharmaceutical Preparations",
-    "form": "8-K",
-    "file_date": "2026-12-29",
-    "accession": "0001193125-26-513492",
-    "triggers": [
-      "going concern"
-    ],
-    "quote": "...valuation allowance for deferred tax assets. Actual results may differ materially from these estimates under different assumptions or conditions. Liquidity and Going Concern Assessment The Company has experienced net operating losses and negative cash flows from operations since September 4, 2024 (\u201cInception\u201d). As of September 30, 2026, the Company had an accumulated deficit of approximately $71.3 million. The Company has not establishe...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526513492/d215333dex994.htm",
-    "sha256_proof": "c49c71d8766abd7d2920c4064ee86e51034b54a13d8568b604bdc76487c2b165"
-  },
-  {
-    "detected_utc": "2026-12-29T18:36:59.238246+00:00",
-    "score": 70,
-    "company": "Lunai Bioworks Inc.",
-    "ticker": "UNLISTED",
-    "exchange": "OTC/Private",
-    "industry": "Pharmaceutical Preparations",
-    "form": "8-K",
-    "file_date": "2026-12-29",
-    "accession": "0001731122-26-001567",
-    "triggers": [
-      "going concern",
-      "delisting"
-    ],
-    "quote": "...lity to successfully implement the corporate governance reforms set forth in the Stipulation and uncertainties regarding the Company\u2019s ability to continue as a going concern and fulfill its obligations under the Stipulation, as well as the other risks described in the Company\u2019s filings with the U.S. Securities and Exchange Commission. Readers are cautioned not to place undue reliance on these forward-looking statements, which speak only...",
-    "url": "https://www.sec.gov/Archives/edgar/data/1527728/000173112226001567/e8145_8-k.htm",
-    "sha256_proof": "27f6d5c42ce1843f378312fa3fef342ed5e0f140d758b33f55751dfa8d32d35f"
-  },
-  {
-    "detected_utc": "2026-12-29T18:37:01.876843+00:00",
-    "score": 70,
-    "company": "CLEARONE INC",
-    "ticker": "CLRO",
-    "exchange": "Nasdaq",
-    "industry": "Telephone & Telegraph Apparatus",
-    "form": "8-K",
-    "file_date": "2026-12-29",
-    "accession": "0001753926-26-002511",
-    "triggers": [
-      "going concern"
-    ],
-    "quote": "...to closing are not satisfied or waived. They also include ClearOne\u2019s limited continuing operations and the substantial doubt about its ability to continue as a going concern, the risks of developing and obtaining regulatory approval for medical devices, including that the FDA may require clinical studies that are more extensive, costly or time-consuming than expected and that results of early feasibility studies may not be replicated in...",
-    "url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002511/ex991_1.htm",
-    "sha256_proof": "c92dfe045d5015aba969b8ddf79e57da7a248ce714702d9092bdd796f82a9217"
-  },
-  {
-    "detected_utc": "2026-12-29T23:56:32.602153+00:00",
-    "score": 60,
-    "company": "Matternet, Inc.",
-    "ticker": "MTTN",
-    "exchange": "OTC",
-    "industry": "Aircraft",
-    "form": "10-K",
-    "file_date": "2026-12-29",
-    "accession": "0001213900-26-133549",
-    "triggers": [
-      "going concern",
-      "material weakness"
-    ],
-    "quote": "...t of current and future laws and regulations, especially those related to the drone delivery industry; \u25cf our ability to achieve profitability and continue as a going concern; \u25cf changes in domestic and foreign business, market, financial, political and legal conditions; \u25cf our ability to protect and enforce our intellectual property rights and the scope and duration of such rights; \u25cf our reliance on third-parties, including suppliers, lic...",
-    "url": "https://www.sec.gov/Archives/edgar/data/2075109/000121390026133549/ea0316191-10k_matternet.htm",
-    "sha256_proof": "4b51ad49701f202bd7b5e440afa926e787fd0890c19846e55a3a564073446d9f"
   }
 ]
